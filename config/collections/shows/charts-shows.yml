@@ -1,0 +1,33 @@
+templates:
+  Chart:
+    sort_title: '!020_<<collection_name>>'
+    sync_mode: sync
+    collection_order: custom
+
+collections:
+  Trending Shows:
+    template:
+      name: Chart
+    tmdb_trending_weekly: 50
+    summary: Die Serien, die diese Woche auf TMDb am stärksten im Trend liegen. Die Liste wechselt jede Woche.
+    filters:
+      original_language: en, de
+      tmdb_type.not: documentary, news, reality, talk_show
+      tmdb_genre.not: Dokumentarfilm, Documentary, Reality, Talk, News, Soap, Kids
+      tvdb_genre.not: Documentary, Reality, Talk Show, News
+      tmdb_vote_count.gte: 20
+      tmdb_vote_average.gte: 6
+      first_episode_aired.after: 01/01/2025
+
+  Best New Shows:
+    template:
+      name: Chart
+    mdblist_list: https://mdblist.com/lists/linaspurinis/best-new-shows
+    summary: Gut bewertete neue Serien, nach einer MDBList-Liste. Sie ändert sich, sobald neue Serien erscheinen.
+    filters:
+      original_language: en, de
+      tmdb_type.not: documentary, news, reality, talk_show
+      tmdb_genre.not: Dokumentarfilm, Documentary, Reality, Talk, News, Soap, Kids
+      tvdb_genre.not: Documentary, Reality, Talk Show, News
+      tmdb_vote_count.gte: 20
+      tmdb_vote_average.gte: 6

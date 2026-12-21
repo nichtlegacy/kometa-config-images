@@ -1,0 +1,26 @@
+templates:
+  Best of Year:
+    imdb_search:
+      type: movie
+      release.after: <<key>>-01-01
+      release.before: <<key>>-12-31
+      votes.gte: 25000
+      genre.not: documentary
+      runtime.gte: 60
+      sort_by: rating.desc
+      limit: 60
+    sort_title: '!O_Best of <<key>>'
+    summary: Die bestbewerteten Filme des Jahres <<key>> auf IMDb, mit genug Stimmen, damit einzelne Ausreißer
+      nicht zählen. Solange das Jahr läuft, kommen neue Filme dazu.
+    collection_order: custom
+    sync_mode: sync
+
+dynamic_collections:
+  Best of Year:
+    type: number
+    data:
+      starting: current_year-2
+      ending: current_year
+    title_format: Best of <<key_name>>
+    template: Best of Year
+    sync: false

@@ -1,0 +1,142 @@
+templates:
+  selected_genre:
+    optional:
+    - summary
+    summary: <<summary>>
+    smart_filter:
+      all:
+        genre: <<value>>
+      sort_by:
+      - audience_rating.desc
+      - title.asc
+
+  selected_network:
+    summary: <<summary>>
+    optional:
+    - summary
+    smart_filter:
+      all:
+        network: <<value>>
+      sort_by:
+      - audience_rating.desc
+      - title.asc
+
+  selected_decade:
+    smart_filter:
+      all:
+        year.gte: <<start>>
+        year.lte: <<end>>
+      sort_by:
+      - audience_rating.desc
+      - title.asc
+
+dynamic_collections:
+  Top 10 Genres:
+    type: genre
+    include:
+    - Drama
+    - Komödie
+    - Animation
+    - Krimi
+    - Action
+    - Mystery
+    - Adventure
+    - Familie
+    - Science Fiction
+    - Anime
+    title_format: Genre - <<key_name>>
+    template: selected_genre
+    template_variables:
+      summary:
+        Drama: Serien, die auf Figuren, Konflikte und Beziehungen setzen. Hier stehen Entscheidungen und ihre
+          Folgen im Mittelpunkt, nicht der Spezialeffekt.
+        Komödie: 'Serien, die zum Lachen gedacht sind: Sitcoms mit festem Ensemble, Satiren und Comedy ohne
+          Lachband. Die Gags entstehen aus Figuren, Familien und Büroalltag.'
+        Animation: 'Gezeichnete oder am Computer erzeugte Serien: von Familiensatire über Abenteuer bis zu
+          Erwachsenenhumor. Animation erlaubt Welten und Gags, die vor einer Kamera nicht funktionieren würden.'
+        Krimi: 'Serien um Verbrechen und ihre Aufklärung: Ermittler, Verdächtige und Spuren. Mal ein Fall pro
+          Folge, mal ein Rätsel über eine ganze Staffel.'
+        Action: Serien mit Verfolgungsjagden, Schießereien und Einsätzen, bei denen es schnell zur Sache geht.
+          Agenten, Soldaten und Einzelgänger, deren Fälle Folge für Folge eskalieren.
+        Mystery: Serien, die mit Rätseln und unerklärlichen Ereignissen arbeiten. Hinweise werden gestreut,
+          Geheimnisse nach und nach aufgedeckt, oft mit einer Prise Übernatürlichem.
+        Adventure: Serien über Reisen, Expeditionen und Entdeckungen. Figuren verlassen ihre gewohnte Umgebung,
+          meist auf der Suche nach etwas, und treffen auf Orte und Gefahren, mit denen sie nicht gerechnet
+          haben.
+        Familie: 'Serien, die sich an die ganze Familie richten oder um sie kreisen: Eltern, Kinder, Geschwister
+          und Haushalte. Meist ohne harte Gewalt, mit Alltag, Humor und kleinen Lektionen.'
+        Science Fiction: Serien über Zukunft, Raumfahrt, Technologie und fremde Welten. Gedankenspiele über
+          das, was möglich wäre, oft mit gesellschaftlichen Fragen darunter.
+        Anime: Japanische Animationsserien, vom Action-Abenteuer bis zum ruhigen Alltag. Anime erzählt oft
+          eine Geschichte über viele Folgen und folgt häufig einer Manga- oder Romanvorlage.
+
+  Top 10 Networks:
+    type: network
+    include:
+    - ABC
+    - CBS
+    - FOX
+    - HBO
+    - NBC
+    - The CW
+    - Nickelodeon
+    - TV Tokyo
+    - BBC One
+    - FX
+    title_format: Network - <<key_name>>
+    template: selected_network
+    template_variables:
+      summary:
+        ABC: Serien des US-Senders ABC, einem der großen Networks. Familiensitcoms, Krankenhaus- und Dramaserien
+          mit durchgehenden Handlungsbögen, dazu Mystery wie Lost.
+        CBS: Serien von CBS, einem der großen US-Networks. Bekannt für klassische Sitcoms mit Studiopublikum
+          und Krimiserien mit Fall der Woche.
+        FOX: Serien von FOX, einem der großen US-Networks. Vom Zeichentrick für Erwachsene bis zu Dramen und
+          Thrillern.
+        HBO: Serien von HBO, dem Sender, der Fernsehen mit großem Budget, langen Erzählbögen und wenig Rücksicht
+          auf Familienprogramm gemacht hat. Vom Mafiadrama über Satire bis zur Fantasy.
+        NBC: Serien von NBC, einem der großen US-Networks. Prägend sind Sitcoms von Seinfeld bis The Office,
+          dazu Krimi- und Arztserien.
+        The CW: Serien des US-Senders The CW, der sich an ein junges Publikum richtet. Superhelden, Teenagerdramen
+          und Übernatürliches.
+        Nickelodeon: 'Serien des Kindersenders Nickelodeon: Zeichentrick und Sitcoms für Kinder und Jugendliche,
+          von SpongeBob bis iCarly.'
+        TV Tokyo: Serien von TV Tokyo, einem japanischen Fernsehsender mit starkem Anime-Programm, etwa Naruto
+          und Pokémon.
+        BBC One: Serien von BBC One, dem Hauptsender der BBC. Britisches Fernsehen von Krimi und Drama bis
+          Comedy, etwa Doctor Who und Sherlock.
+        FX: 'Serien des US-Kabelsenders FX: anspruchsvolle Dramen, Krimiserien und schwarzer Humor mit eigener
+          Handschrift, von Fargo bis American Horror Story.'
+
+collections:
+  Decade - 1990s:
+    summary: Sitcoms mit Studiopublikum, Krimiserien mit Fall der Woche und Zeichentrick am Samstagmorgen.
+      Fernsehen, bevor Streaming die Staffeln kürzer und die Bögen länger gemacht hat.
+    template:
+      name: selected_decade
+      start: 1990
+      end: 1999
+
+  Decade - 2000s:
+    summary: 'Die Zeit der Qualitätsserie: Kabelsender entdecken lange Erzählbögen, dazu Reality-TV, Castingshows
+      und Krimis mit Labor. Ein Staffelfinale ist plötzlich ein Ereignis.'
+    template:
+      name: selected_decade
+      start: 2000
+      end: 2009
+
+  Decade - 2010s:
+    summary: 'Streaming verändert das Fernsehen: ganze Staffeln auf einmal, Prestige-Dramen mit Kinobudget
+      und Fantasy im Großformat. Daneben Anthologien, Miniserien und Comedy mit Anti-Held.'
+    template:
+      name: selected_decade
+      start: 2010
+      end: 2019
+
+  Decade - 2020s:
+    summary: 'Serien im Streaming-Zeitalter: kurze Staffeln, internationale Produktionen aus Korea, Spanien
+      und Skandinavien und Franchises, die ihre Welten in Spin-offs ausbauen. Viel Miniserie und Binge-Format.'
+    template:
+      name: selected_decade
+      start: 2020
+      end: 2029

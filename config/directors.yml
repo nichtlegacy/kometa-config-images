@@ -1,54 +1,226 @@
 templates:
   Director:
-    smart_filter:
-      all:
-        director: tmdb
-      sort_by: title.asc
+    tmdb_director: <<person>>
     tmdb_person: <<person>>
-    sort_title: "!200_<<collection_name>>"
-    url_poster: https://theposterdb.com/api/assets/<<poster>>
+    sort_title: '!X_<<collection_name>>'
     sync_mode: sync
-    summary: <<collection_name>>'s Films
-    collection_mode: hide_items
+    collection_order: alpha
+    collection_mode: hide
 
   Writer:
-    smart_filter:
-      all:
-        writer: tmdb
-      sort_by: title.asc
+    tmdb_writer: <<person>>
     tmdb_person: <<person>>
-    sort_title: "!200_<<collection_name>>"
-    url_poster: https://theposterdb.com/api/assets/<<poster>>
+    sort_title: '!X_<<collection_name>>'
     sync_mode: sync
-    summary: <<collection_name>>'s Films
-    collection_mode: hide_items    
+    collection_order: alpha
+    collection_mode: hide
 
 collections:
   John Carpenter:
-    template: {name: Director, person: 11770, poster: 56450}
+    summary: 'Beklemmung mit wenig Geld: lange Kamerafahrten, Breitbild und ein Synthesizer-Soundtrack, den
+      er meist selbst schreibt. Carpenter erzählt Horror und Science-Fiction oft als Belagerung, mit Außenseitern
+      gegen eine Übermacht.'
+    template:
+      name: Director
+      person: 11770
+
   Wes Craven:
-    template: {name: Director, person: 5140, poster: 355110}    
+    summary: 'Albträume, die in den Alltag eindringen: ein Killer in den Träumen von Teenagern, Kleinstadtjugend,
+      die die Regeln des Horrors kennt. Craven drehte Horror mit Humor und einer Meta-Ebene, die das Genre
+      selbst kommentiert.'
+    template:
+      name: Director
+      person: 5140
+
   Christopher Nolan:
-    template: {name: Director, person: 525, poster: 47425}
+    summary: 'Nolan spielt mit Zeit und Erzählreihenfolge: rückwärts erzählt, ineinander verschachtelt, auf
+      mehreren Zeitebenen gleichzeitig. Dazu praktische Effekte, wo andere Computer nehmen, und Musik, die
+      nicht zur Ruhe kommt.'
+    template:
+      name: Director
+      person: 525
+
   Quentin Tarantino:
-    template: {name: Director, person: 138, poster: 47468}
+    summary: Dialoge, die länger dauern, als das Genre erlaubt, und Gewalt, die plötzlich kommt. Tarantino
+      mischt Pulp, Western, Kriegsfilm und Kung-Fu, erzählt in Kapiteln und lässt Figuren über Nebensächliches
+      reden.
+    template:
+      name: Director
+      person: 138
+
   Steven Spielberg:
-    template: {name: Director, person: 488, poster: 47477}
+    summary: 'Staunen als Erzählprinzip: Kinder, die etwas Unfassbares entdecken, Abenteuer mit Humor, Kriegsfilme,
+      die hinschauen. Spielberg arbeitet mit beweglicher Kamera, Gegenlicht und der Musik von John Williams.'
+    template:
+      name: Director
+      person: 488
+
   Michael Bay:
-    template: {name: Director, person: 865, poster: 47463}  
+    summary: 'Bay inszeniert Action als Überwältigung: Explosionen, Zeitlupe und Kameras, die um die Helden
+      kreisen, oft in warmem Abendlicht. Schnelle Schnitte, Militärgerät und Szenen, die selten ohne weitere
+      Eskalation auskommen.'
+    template:
+      name: Director
+      person: 865
+
   Martin Scorsese:
-    template: {name: Director, person: 1032, poster: 47460}  
+    summary: 'New Yorker Straßen, Schuld und Katholizismus: Scorsese erzählt von Männern, die aufsteigen und
+      sich dabei verrennen. Die Kamera fährt mit, der Schnitt treibt, und Rock- und Popsongs setzen den Ton.'
+    template:
+      name: Director
+      person: 1032
+
   Peter Jackson:
-    template: {name: Director, person: 108, poster: 165687}          
+    summary: Neuseeländische Landschaft als Mittelerde, dazu Modelle, Maskenbild und Computer, die ineinandergreifen.
+      Jackson kam vom Splatterfilm und erzählt Fantasy mit Tempo und Liebe zum Detail.
+    template:
+      name: Director
+      person: 108
+
   Stanley Kubrick:
-    template: {name: Director, person: 240, poster: 47475}     
+    summary: Genau komponierte Bilder, Symmetrie, lange Kamerafahrten und klassische Musik. Kubrick wechselte
+      von Genre zu Genre, Kriegsfilm, Horror, Science-Fiction, und machte aus jedem eine kühle Studie über
+      Menschen unter Zwang.
+    template:
+      name: Director
+      person: 240
+
   Ridley Scott:
-    template: {name: Director, person: 578, poster: 47470}    
+    summary: 'Welten voller Nebel, Rauch und Staub, vom Weltraum-Horror über Science-Fiction bis zum Historienfilm.
+      Scott kam aus der Werbung, und das merkt man an der Bildgestaltung: Licht und Atmosphäre sind bei ihm
+      Handlung.'
+    template:
+      name: Director
+      person: 578
+
   David Fincher:
-    template: {name: Director, person: 7467, poster: 47439}    
+    summary: Kalte, dunkle Farben, exakt geplante Kamera und Figuren, die sich an Details festbeißen. Fincher
+      dreht Thriller über Besessenheit, Medien und Systeme, oft in sehr vielen Takes.
+    template:
+      name: Director
+      person: 7467
+
   Denis Villeneuve:
-    template: {name: Director, person: 137427, poster: 326125}      
+    summary: 'Große Räume und große Stille: Science-Fiction und Thriller, in denen Figuren vor Fragen stehen,
+      die sich kaum beantworten lassen. Villeneuve arbeitet mit Wüstenlicht, Nebel, schwerer Musik und langsamem
+      Tempo.'
+    template:
+      name: Director
+      person: 137427
+
   Makoto Shinkai:
-    template: {name: Director, person: 74091, poster: 364190}         
+    summary: 'Anime über Entfernung und Sehnsucht: Himmel, Regen, Züge und Licht, in fast fotografischer Detailfülle
+      gezeichnet. Shinkai verbindet Alltagsgefühl mit Fantasy und erzählt von Menschen, die schwer zueinander
+      finden.'
+    template:
+      name: Director
+      person: 74091
+
+  Alfred Hitchcock:
+    summary: 'Spannung entsteht durch Wissen: Das Publikum sieht die Bombe, die Figur nicht. Hitchcock erzählte
+      von falsch Beschuldigten, Schuld und Voyeurismus, mit Montage und Musik, die an den Nerven zerren.'
+    template:
+      name: Director
+      person: 2636
+
+  Akira Kurosawa:
+    summary: Samurai, Bauern und Banditen in Filmen, die Wind, Regen und Staub ins Bild holen. Kurosawa erzählte
+      von Ehre, vom Blick auf dieselbe Tat aus verschiedenen Perspektiven und von Menschen unter Druck. Er
+      prägte Western und Science-Fiction.
+    template:
+      name: Director
+      person: 5026
+
+  Francis Ford Coppola:
+    summary: 'Familien, Macht und Wahn: Coppola erzählt von Mafia-Dynastien und vom Krieg in langen Szenen,
+      mit dunklem Licht und großen Schauspielern. Er drehte auch kleinere, eigenwilligere Filme und riskierte
+      dafür viel.'
+    template:
+      name: Director
+      person: 1776
+
+  David Lynch:
+    summary: 'Traumlogik statt Handlung: Kleinstädte mit dunklem Untergrund, Räume mit rotem Vorhang, Geräusche,
+      die Unruhe machen. Lynch mischte Alltag und Albtraum und ließ vieles bewusst offen.'
+    template:
+      name: Director
+      person: 5602
+
+  George Lucas:
+    summary: Märchen, Mythen und Fortsetzungsabenteuer, gemischt zu Weltraumoper. Für die Umsetzung gründete
+      Lucas Industrial Light & Magic, eine Tricktechnikfirma, die das Kino verändert hat.
+    template:
+      name: Director
+      person: 1
+
+  James Cameron:
+    summary: 'Technik als Erzählwerkzeug: Cameron treibt Tricktechnik, Unterwasserdrehs und 3D voran und erzählt
+      damit von Menschen gegen Maschinen und Natur. Starke Heldinnen, klare Gefühle, sehr große Kulissen.'
+    template:
+      name: Director
+      person: 2710
+
+  Guillermo del Toro:
+    summary: 'Monster mit Seele: Del Toro dreht Märchen und Horror, in denen die Kreaturen oft menschlicher
+      sind als die Menschen. Handgemachte Masken, warme Farben und viel Gotik.'
+    template:
+      name: Director
+      person: 10828
+
+  Paul Thomas Anderson:
+    summary: 'Figuren, die zu viel wollen: Ölbarone, Sektenführer, Modeschöpfer. Anderson dreht lange Einstellungen
+      mit nervöser Energie, große Ensembles und arbeitet oft mit der Musik von Jonny Greenwood.'
+    template:
+      name: Director
+      person: 4762
+
+  George Miller:
+    summary: 'Miller erzählt in Bewegung: Verfolgungsjagden mit echten Fahrzeugen, wenig Dialog, viel Bild.
+      Der Australier wechselt zwischen Wüsten-Action in „Mad Max“ und Animationsfilm wie „Happy Feet“.'
+    template:
+      name: Director
+      person: 20629
+
+  Bong Joon-ho:
+    summary: 'Genre als Gesellschaftsstudie: Krimi, Monsterfilm, Science-Fiction und Familiendrama, in denen
+      oben und unten, arm und reich eine Rolle spielen. Bong kippt oft mitten in der Szene von Komik in Schrecken.'
+    template:
+      name: Director
+      person: 21684
+
+  Hayao Miyazaki:
+    summary: 'Handgezeichnete Welten mit Wind, Wald und Flügeln: Mädchen als Hauptfiguren, Natur gegen Technik,
+      und Gegner, die selten nur böse sind. Miyazaki lässt Szenen Zeit, einfach nur zu schauen.'
+    template:
+      name: Director
+      person: 608
+
+  Wes Anderson:
+    summary: Symmetrische Bilder, Pastellfarben, Schauplätze wie Puppenhäuser und Familien, die sich schwer
+      verstehen. Anderson erzählt trocken und liebevoll, mit Kapiteln, Landkarten und immer wieder denselben
+      Schauspielern.
+    template:
+      name: Director
+      person: 5655
+
+  Park Chan-wook:
+    summary: 'Rache, Begehren und schwarzer Humor: Park inszeniert Gewalt formal streng. Kamerafahrten, Tapeten
+      und Kostüme sind komponiert, und die Moral bleibt unruhig.'
+    template:
+      name: Director
+      person: 10099
+
+  Tim Burton:
+    summary: 'Außenseiter in grellen Vorstädten und schiefen Märchenwelten: Gotik, harte Kontraste und ein
+      Hang zu Skeletten, Streifen und Spiralen. Burton erzählt mit Humor und Wehmut von Figuren, die nicht
+      dazugehören.'
+    template:
+      name: Director
+      person: 510
+
   Stephen King:
-    template: {name: Writer, person: 3027, poster: 47476}
+    summary: Verfilmungen nach Stephen King, vom Horror in amerikanischen Kleinstädten bis zu Gefängnis- und
+      Freundschaftsdramen. Das Grauen kommt bei ihm oft aus ganz normalen Leuten.
+    template:
+      name: Writer
+      person: 3027

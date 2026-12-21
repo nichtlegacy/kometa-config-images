@@ -1,0 +1,104 @@
+# Adapted from Kometa defaults by Yozora, Bullmoose20 and Sohjiro. See THIRD_PARTY_NOTICES.md.
+external_templates:
+  file: /config/templates/universe.yml
+
+dynamic_collections:
+  Universe Collections:
+    type: custom
+    data:
+      dcu: DC Extended Universe
+      mcu: Marvel Cinematic Universe
+      middle: Middle Earth
+      trek: Star Trek
+      star: Star Wars Universe
+      pokemon: Pokémon Universe
+      monster: MonsterVerse
+      apes: Planet of the Apes
+      jckass: Jackass
+      jwick: John Wick
+      arrow: Arrowverse
+      wdead: The Walking Dead Universe
+      dexter: Dexter Universe
+      got: Game of Thrones Universe
+      marvelanimated: Marvel Animated Universe
+      dca: DC Animated Universe
+      nickel: Nickelodeon Sitcom Universe
+      bbt: The Big Bang Theory Universe
+      sponge: SpongeBob Universe
+      mcutv: Marvel Cinematic Universe - Marvel Television
+      mcustudios: Marvel Cinematic Universe - Marvel Studios
+    template: universe
+    template_variables:
+      tmdb_url:
+        dcu: https://www.themoviedb.org/list/8712391
+        mcu: https://www.themoviedb.org/list/8712414
+        middle: https://www.themoviedb.org/list/8712417
+        trek: https://www.themoviedb.org/list/8712442
+        star: https://www.themoviedb.org/list/8712438
+        pokemon: https://www.themoviedb.org/list/8712427
+        monster: https://www.themoviedb.org/list/8712420
+        apes: https://www.themoviedb.org/list/8712375
+        jckass: https://www.themoviedb.org/list/8712406
+        jwick: https://www.themoviedb.org/list/8712408
+        arrow: https://www.themoviedb.org/list/8712377
+        wdead: https://www.themoviedb.org/list/8712443
+        dexter: https://www.themoviedb.org/list/8712392
+        got: https://www.themoviedb.org/list/8712400
+        marvelanimated: https://www.themoviedb.org/list/8712411
+        dca: https://www.themoviedb.org/list/8712390
+        nickel: https://www.themoviedb.org/list/8712423
+        bbt: https://www.themoviedb.org/list/8712382
+        sponge: https://www.themoviedb.org/list/8712437
+        mcutv: https://www.themoviedb.org/list/8712416
+        mcustudios: https://www.themoviedb.org/list/8712415
+      summary:
+        dcu: Die Verfilmungen von DC-Comics in einer gemeinsamen Welt, von Supermans Ankunft bis zur Justice
+          League. Die Filme legen Wert auf Mythos, düstere Bilder und Figuren, die sich ihrer Rolle erst stellen
+          müssen.
+        mcu: 'Marvel-Filme und -Serien in einem gemeinsamen Zusammenhang: Einzelgeschichten, die auf Crossovers
+          zulaufen. Figuren bekommen erst eigene Filme und treffen dann aufeinander.'
+        middle: 'Tolkiens Mittelerde in Filmen und Serien: Hobbits, Zwerge, Elben und ein Ring, der Macht verspricht.
+          Es geht um Verlockung, Verantwortung und kleine Leute, die Entscheidendes leisten.'
+        trek: Utopische Zukunft, in der Menschen mit Aliens Föderationen bilden und das All erforschen. Folgen
+          mit ethischen Dilemmata, Diplomatie und technischen Rätseln, über viele Serien und Besatzungen hinweg.
+        star: Rebellen, Jedi und ein Imperium in einer weit entfernten Galaxis. Filme, Serien und Animation
+          um Macht, Familie und die Frage, wie man dem Sog der dunklen Seite widersteht.
+        pokemon: 'Der Pokémon-Kosmos als Serie: ein junger Trainer reist mit seinem Pokémon durch Regionen
+          und tritt in Arenen an. Filme und Specials ergänzen die Reise, jede Generation mit neuen Gefährten.'
+        monster: Godzilla, Kong und andere Titanen, die lange im Verborgenen lebten und nun mit Menschen und
+          Behörden kollidieren. Monsterfilme, die auf Zerstörung im großen Maßstab und auf Rivalität unter
+          den Kolossen setzen.
+        apes: Eine Welt, in der Affen herrschen und Menschen sprachlos sind. Die Reihe nutzt dieses Gedankenspiel,
+          um Macht, Vorurteile und Zivilisation zu betrachten, in Filmen, Serien und mehreren Neustarts.
+        jckass: Eine Gruppe aus Stuntmen und Freunden, die sich Mutproben, Streiche und Schmerzen ausdenkt
+          und alles filmt. Eine Mischung aus Slapstick, Skate-Kultur und dem Versprechen, dass keiner ungeschoren
+          davonkommt.
+        jwick: Ein Auftragsmörder im Ruhestand, eine Unterwelt mit eigenen Hotels, Münzen und Regeln. Die Reihe
+          lebt von lang choreografierten Kämpfen, in denen die Kamera dranbleibt und selten schneidet.
+        arrow: Die DC-Serien des Senders The CW, die ab Arrow in einer gemeinsamen Welt spielen. Mit jährlichen
+          Crossovers, in denen Figuren aus verschiedenen Serien aufeinandertreffen, und einem Hang zu Familien-
+          und Teamdramen.
+        wdead: Eine Zombie-Apokalypse, in der die Untoten die kleinere Gefahr sind. Die Serien zeigen Gruppen,
+          die Gemeinschaft aufbauen, und was Menschen tun, wenn Gesetze keine Rolle mehr spielen.
+        dexter: Ein Serienmörder, der nach einem eigenen Kodex nur andere Mörder jagt und tagsüber als Spurensicherer
+          arbeitet. Der Erzähler kommentiert alles aus dem Off, die Serie bleibt nah an seinem Kopf.
+        got: Westeros, wo Adelshäuser um den Eisernen Thron kämpfen. Dynastien, Verrat und Intrigen, mit Fantasy-Elementen
+          im Hintergrund, die immer näher rücken. Mehrere Serien erzählen verschiedene Epochen.
+        marvelanimated: 'Marvel-Figuren im Zeichentrick: Spider-Man, X-Men, Avengers und andere über Jahrzehnte
+          hinweg. Viele Serien erzählen Herkunftsgeschichten neu, andere bleiben eigenständig neben den Comics.'
+        dca: 'Zeichentrickserien und Filme von DC, die ab Batman: The Animated Series eine gemeinsame Welt
+          bilden. Düsterer Look im Art-déco-Stil und ernst genommene Figuren, mit Stoff, der auch Erwachsene
+          anspricht.'
+        nickel: Sitcoms und Jugendserien von Nickelodeon, mit Teenagern als Hauptfiguren und Schul- oder Familienalltag.
+          Lachband, Spielhandlung in wenigen Kulissen und Gags, die auf Kinder und Jugendliche zielen.
+        bbt: Physiker, Nerds und ihre Nachbarin in einer Sitcom über Freundschaft, Besessenheit und soziale
+          Unbeholfenheit. Spin-offs und Ableger erzählen von den Figuren in anderen Lebensphasen.
+        sponge: Ein Schwamm, ein Seestern und eine Stadt unter Wasser. Die Serie lebt von absurdem Humor, grellen
+          Figuren und Alltagsproblemen im Fast-Food-Restaurant, mit Filmen und Ablegern im selben Meer.
+        mcutv: Serien, die Marvel Television für Netzwerke und Streaming produzierte und die eine eigene Ebene
+          neben den Filmen bilden. Düsterer, straßennäher und stärker auf einzelne Figuren fokussiert.
+        mcustudios: Serien von Marvel Studios, die Figuren und Handlung der Filme weiterführen und vertiefen.
+          Sie erzählen in Staffeln, was im Kino keinen Platz hat, und knüpfen an gemeinsame Ereignisse an.
+      collection_order:
+        default: custom
+    title_format: <<key_name>>

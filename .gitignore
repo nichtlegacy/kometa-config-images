@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+.venv/
+.env
+/runtime/
+/config/*.cache*
+/config/logs/
+/config/overlays/* Original Posters/
+/config/overlays/temp.jpg
+
+/dist/
+/config/overlays/fonts/*.ttf
+/config/overlays/fonts/*.otf

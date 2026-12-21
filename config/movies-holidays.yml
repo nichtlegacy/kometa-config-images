@@ -1,57 +1,74 @@
 templates:
-  #####################################
-  #    Holiday Movie Collections      #
-  #####################################
   Holiday:
-    smart_label: title.asc
-    summary: "A collection of <<holiday>> movies and other movies that may relate to the holiday."
-    sort_title: "!B"
+    sort_title: '!B'
     run_again: false
-    visible_home: true
-    visible_shared: true
     sync_mode: sync
+    collection_order: alpha
 
 collections:
   Halloween Movies:
-    sort_title: "!AB"
-    template: { name: Holiday, holiday: Halloween }
+    summary: 'Filme zum 31. Oktober: Geister, Monster, Hexen und Spuk, von kindgerecht bis richtig gruselig.
+      Dazu Titel, die einfach in die Jahreszeit passen.'
+    sort_title: '!AB'
+    template:
+      name: Holiday
     imdb_list:
-      - https://www.imdb.com/list/ls050722485/
-      - https://www.imdb.com/list/ls003790985/
-      - https://www.imdb.com/list/ls000091321/
-      - https://www.imdb.com/list/ls066094292/
+    - ls050722485
+    - ls003790985
+    - ls000091321
+    - ls066094292
+    mdblist_list: https://mdblist.com/lists/hdlists/halloween-movies-the-best-of-all-time
+    filters:
+      title.isnot:
+      - Batman Forever
+      - The Batman
+      - Harry Potter und der Gefangene von Askaban
+      - Kikis kleiner Lieferservice
+      - Das Schweigen der Lämmer
 
   Christmas Movies:
-    sort_title: "!AB"
-    template: { name: Holiday, holiday: Christmas }
+    summary: 'Filme zur Weihnachtszeit: Familienbesuche, Schnee, Wunder in letzter Minute und Figuren, die
+      erst über Umwege zum Fest finden. Von Kinderklassikern bis zu Komödien über verkorkste Familienfeiern.'
+    sort_title: '!AB'
+    template:
+      name: Holiday
     imdb_list:
-      - https://www.imdb.com/list/ls000096828/
-      - https://www.imdb.com/list/ls097394442/
-      - https://www.imdb.com/list/ls068976997/
-      - https://www.imdb.com/list/ls027567380/
-      - https://www.imdb.com/list/ls000096828/
-      - https://www.imdb.com/list/ls063874720/
-      - https://www.imdb.com/list/ls566244283/
-      - https://www.imdb.com/list/ls025976544/
+    - ls000096828
+    - ls097394442
+    - ls068976997
+    - ls027567380
+    - ls063874720
+    - ls566244283
+    - ls025976544
+    tmdb_list: https://www.themoviedb.org/list/8712372
 
   Valentine Movies:
-    sort_title: "!AB"
-    template: { name: Holiday, holiday: Valentine }
+    summary: 'Filme für den Valentinstag: Liebesgeschichten, Verabredungen, Missverständnisse und Komödien
+      über die Suche nach dem passenden Menschen. Meist romantisch, manchmal schiefgegangen.'
+    sort_title: '!AB'
+    template:
+      name: Holiday
     imdb_list:
-      - https://www.imdb.com/list/ls000094398/
-      - https://www.imdb.com/list/ls057783436/
-      - https://www.imdb.com/list/ls064427905/
+    - ls000094398
+    - ls057783436
+    - ls064427905
 
   Independence Movies:
-    sort_title: "!AB"
-    template: { name: Holiday, holiday: Independence }
+    summary: 'Filme zum amerikanischen Unabhängigkeitstag am 4. Juli: Patriotismus, Gründungsgeschichte und
+      große Action, die zum Feiertag passt. Eine bunte, laute Mischung.'
+    sort_title: '!AB'
+    template:
+      name: Holiday
     imdb_list:
-      - https://www.imdb.com/list/ls068664510/
-      - https://www.imdb.com/list/ls080925875/
+    - ls068664510
+    - ls080925875
 
   Easter Movies:
-    sort_title: "!AB"
-    template: { name: Holiday, holiday: Easter }
+    summary: 'Filme zu Ostern: Hasen, Eier und Frühling, aber auch Geschichten rund um Glauben, Familie und
+      Neubeginn. Meist leichter und kindgerechter als Weihnachtsfilme.'
+    sort_title: '!AB'
+    template:
+      name: Holiday
     imdb_list:
-      - https://www.imdb.com/list/ls062665509/
-      - https://www.imdb.com/list/ls051733651/ 
+    - ls062665509
+    - ls051733651

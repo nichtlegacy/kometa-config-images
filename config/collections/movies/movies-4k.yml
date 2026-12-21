@@ -1,0 +1,12 @@
+collections:
+  4K Dolby Vision:
+    summary: Filme in 4K mit Dolby Vision, einem HDR-Format, das Helligkeit und Farben Szene für Szene anpasst.
+    plex_search:
+      any:
+        resolution: 4k
+      sort_by: title.asc
+    filters:
+      has_dolby_vision: true
+    sort_title: '!120_+4K Dolby Vision'
+    minimum_items: 1
+    collection_order: alpha

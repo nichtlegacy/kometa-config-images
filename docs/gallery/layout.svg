@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="555" viewBox="0 0 1000 555" role="img" aria-labelledby="title description">
+  <title id="title">Movie overlay placement</title>
+  <desc id="description">The same landscape as clean artwork and with a resolution in the upper left, source format in the upper right and a new release label below.</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#18455e"/><stop offset=".54" stop-color="#f8a978"/><stop offset="1" stop-color="#f6ce8b"/>
+    </linearGradient>
+    <linearGradient id="shade" x2="0" y2="1">
+      <stop stop-color="#08161f" stop-opacity=".85"/><stop offset=".3" stop-color="#08161f" stop-opacity="0"/>
+    </linearGradient>
+    <g id="cover">
+      <rect width="300" height="450" fill="url(#sky)"/>
+      <circle cx="185" cy="205" r="52" fill="#ffe2a6"/>
+      <path d="M0 230L40 175 66 190 104 168 160 219 196 199 226 221 261 181 300 145V450H0" fill="#96605f"/>
+      <path d="M0 183L53 208 89 249 122 236 173 267 219 230 241 220 300 188V450H0" fill="#44384a"/>
+      <path d="M0 218L65 253 100 284 154 294 194 263 231 255 300 205V450H0" fill="#132c38"/>
+      <path d="M145 290Q175 305 139 320T152 350Q92 335 128 316T145 290" fill="#f3a277"/>
+      <text x="155" y="118" font-size="32" fill="#fff3df" font-weight="700" letter-spacing="9" text-anchor="middle">RIDGE</text>
+    </g>
+  </defs>
+  <rect width="1000" height="555" rx="14" fill="#0c141c"/>
+  <g font-family="system-ui,sans-serif" fill="#fff">
+    <g text-anchor="middle" font-size="17" font-weight="600">
+      <text x="198" y="45">Original artwork</text><text x="538" y="45">With movie overlays</text>
+    </g>
+    <use href="#cover" x="48" y="72"/>
+    <use href="#cover" x="388" y="72"/>
+    <rect x="388" y="72" width="300" height="450" fill="url(#shade)"/>
+    <g fill="#111827" fill-opacity=".92">
+      <rect x="403" y="87" width="53" height="28" rx="5"/>
+      <rect x="596" y="87" width="77" height="28" rx="5"/>
+      <rect x="512" y="479" width="52" height="28" rx="5"/>
+    </g>
+    <g font-size="14" font-weight="700" text-anchor="middle">
+      <text x="430" y="106">4K</text><text x="634" y="106">REMUX</text><text x="538" y="498">NEU</text>
+    </g>
+    <g fill="none" stroke="#f7be78" stroke-width="1.6">
+      <path d="M681 101H722"/><path d="M462 101H483V140H706V182H722"/><path d="M572 493H722"/>
+    </g>
+    <g font-size="17" font-weight="600">
+      <text x="738" y="106">Source format</text><text x="738" y="187">Resolution</text><text x="738" y="499">Recently added</text>
+    </g>
+    <g font-size="14" fill="#b9c9d4">
+      <text x="738" y="131">One match per movie</text><text x="738" y="212">Kometa default</text><text x="738" y="473">First 14 days</text>
+    </g>
+  </g>
+</svg>

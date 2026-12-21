@@ -1,5 +1,6 @@
 templates:
   warning:
+    allowed_library_types: movie
     plex_all: true
     filters:
       filepath.regex: '(?i)\b<<simple_regex>>\b'
@@ -8,7 +9,6 @@ templates:
       file: /config/overlays/images/cam.png
       group: warning
       weight: <<weight>>
-    allowed_library_types: movie
 overlays:
   CAM:
     variables: {simple_regex: "(HQ|HD)?CAM", weight: 4}

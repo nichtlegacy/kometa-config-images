@@ -1,23 +1,22 @@
-#####################################
-#     Person Collections            #
-#####################################
 templates:
   Person:
-    sort_title: "!199_<<collection_name>>"
+    sort_title: '!W_<<collection_name>>'
     sync_mode: sync
 
 collections:
-
   BeHaind Top 70:
-    template: { name: Person }
+    template:
+      name: Person
     imdb_list:
-      - https://www.imdb.com/list/ls591852436
-    summary: "BeHaind/David Hain Top 70 Filme"
-    collection_order: custom   
+    - ls591852436
+    summary: Die Top-Filme von BeHaind (David Hain), als IMDb-Liste in der Reihenfolge, die er dort festgelegt
+      hat.
+    collection_order: custom
 
   BelYves Top 20:
-    template: { name: Person }
+    template:
+      name: Person
     imdb_list:
-      - https://www.imdb.com/list/ls591858091
-    summary: "BelYves Top 20 Filme"
-    collection_order: custom       
+    - ls591858091
+    summary: Die Top-Filme von BelYves, als IMDb-Liste in der Reihenfolge der Liste.
+    collection_order: custom

@@ -1,479 +1,696 @@
-#####################################
-#     Custom Movie Lists            #
-#####################################
 templates:
   Special Genre:
-    sort_title: "!C <<collection_name>>"
-    collection_order: release
+    sort_title: '!C <<collection_name>>'
+    collection_order: audience_rating.desc
     collection_mode: hide
 
 collections:
-  90 Minute Movies:
-      sort_title: "!C <<collection_name>>"
-      sync_mode: sync
-      summary: "A random selection of 100 unwatched movies from 1980 or later, under 97 minutes, with a critic rating of 6.0 or higher, excluding Documentary, Horror and Musical titles."
-      smart_filter:
-        all:
-          resolution: 1080p
-          duration.lte: 97
-          title.not:
-            - Pokémon
-            - Pokemon
-          year.gte: 1980
-          rating.gte: 6.0
-          genre.not:
-            - Documentary
-            - Horror
-            - Musical
-          unplayed: true
-        sort: random
-        limit: 100
-
   95%+ Rated Movies:
-    sort_title: "!C <<collection_name>>"
-    sync_mode: sync
-    summary: "A selection of movies with a critic rating of 9.5 or higher."
+    sort_title: '!C 95%+ Rated Movies'
+    summary: Filme, deren Kritikerwertung in Plex bei 9,5 oder höher liegt. Die Reihenfolge wird bei jedem
+      Aufruf neu gemischt.
     smart_filter:
       all:
-        rating.gte: 9.5
-      sort: random 
+        critic_rating.gte: 9.5
+      sort_by: random
 
   100% Rated Movies:
-    sort_title: "!C <<collection_name>>"
-    sync_mode: sync
-    summary: "A selection of movies with a critic rating of 10."
+    sort_title: '!C 100% Rated Movies'
+    summary: Filme mit der Höchstwertung 10 bei der Kritikerwertung in Plex. Die Reihenfolge wird bei jedem
+      Aufruf neu gemischt.
     smart_filter:
       all:
-        rating.gte: 10
-      sort: random   
-
-  Animated Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls027345371/
-      - https://www.imdb.com/list/ls051688785/
-    trakt_list:
-      - https://trakt.tv/users/movistapp/lists/animation?sort=rank,asc
-    summary: "A choice of 189 of the best animated movies released between 2000 and 2025"   
-    collection_order: alpha
-
-  Anime Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/csbarker/lists/anime-movies?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls001855112/
-      - https://www.imdb.com/list/ls026128329/
-    collection_order: alpha
-
-  Apocalyptic & Post-Apocalyptic Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/maxtrontv/lists/apocalyptic-post-apocalyptic-movies?sort=released,asc
-    collection_order: alpha
-
-  Based on Books Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/movies-based-on-books?sort=rank,asc
-    collection_order: alpha
-
-  Based on Comics Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/movies-based-on-comics?sort=rank,asc 
-    collection_order: alpha
-
-  Based on True Events Movies:   
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/benfranklin/lists/based-on-a-true-story?sort=rank,asc
-      - https://trakt.tv/users/hdlists/lists/based-on-or-inspired-by-a-true-story?sort=rank,asc
-    summary: "Movies based on true events"
-    collection_order: alpha
-
-  Based on Video Games Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/movies-based-on-video-games?sort=rank,asc  
-    collection_order: alpha 
-
-  Biopic Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls069101453/
-      - https://www.imdb.com/list/ls063513546/
-      - https://www.imdb.com/list/ls068070566/
-    collection_order: alpha
-
-  Car Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls051642922/
-      - https://www.imdb.com/list/ls064778755/
-      - https://www.imdb.com/list/ls003667158/
-    trakt_list:
-      - https://trakt.tv/users/omegaforce696/lists/car-movies?sort=rank,asc
-    summary: "Best Car Movies of all time"   
-    collection_order: alpha
-
-  Coming-of-Age Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls024933763/
-      - https://www.imdb.com/list/ls051428446/
-      - https://www.imdb.com/list/ls002609132/
-    summary: "Best Coming-of-Age Movies of all time."   
-    collection_order: alpha
-
-  Dark Comedy Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls066399600/
-      - https://www.imdb.com/list/ls052772888/
-    summary: "Best Dark Comedy movies of all time."   
-    collection_order: alpha
-
-  Disaster Movies:
-    template: { name: Special Genre }
-    mdblist_list:
-      - https://mdblist.com/lists/showtime416/disaster-movies
-    trakt_list:
-      - https://trakt.tv/users/sflixkd/lists/disaster-films?sort=popularity,asc
-      - https://trakt.tv/users/jiehad/lists/disaster-movie?sort=released,asc
-    summary: "A disaster film or disaster movie is a film genre that has an impending or ongoing disaster as its subject and primary plot device."   
-    collection_order: alpha
-
-  Documentary Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/rjchignell/lists/best-of-documentary?sort=rank,asc
-    collection_order: alpha
-
-  Entrepreneurship Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/benfranklin/lists/let-s-talk-business-movies-4-entrepreneurs?sort=rank,asc
-      - https://trakt.tv/users/majeed_pk/lists/movies-about-business-70?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls080399485/
-    summary: "The Best Movies About Entrepreneurship"
-    collection_order: alpha 
-
-  Family Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/mah_entaddikt/lists/best-family-films 
-      - https://trakt.tv/users/pants42/lists/movies-family?sort=rank,asc
-      - https://trakt.tv/users/k0meta/lists/family-favorites?sort=rank,asc
-    summary: "Best Rated Family Movies of all time"   
-    collection_order: alpha
-
-  Fantasy Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/hdlists/lists/best-fantasy-movies-of-all-time?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls020144005/
-    collection_order: alpha
-
-  Fight Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls055460275/
-      - https://www.imdb.com/list/ls008633159/
-    trakt_list:
-      - https://trakt.tv/users/rontraub/lists/fight-movies?sort=rank,asc
-    summary: "Best Fight Movies of all time"   
-    collection_order: alpha 
-
-  Found Footage Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/piinkie/lists/the-found-footage-list?sort=rank,asc
-      - https://trakt.tv/users/sp1ti/lists/extensive-found-footage-films-list-by-tdwillis-26273?sort=released,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls063914804/
-    summary: "Best Found Footage Movies of all time"   
-    collection_order: alpha
-
-  Gangster Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/gangster-mafia-movies?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls066176690/
-    summary: "Best Gangster movies of all time."   
-    collection_order: alpha
-
-  Hacker Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/rzepkowski/lists/hacker-movies?sort=rank,asc
-    collection_order: alpha
-
-  Heist Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/hdlists/lists/best-heist-movies-of-all-time?sort=released,asc
-      - https://trakt.tv/users/mantero/lists/robbery-movies?sort=released,asc
-      - https://trakt.tv/users/ilium/lists/great-heist-movies?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls021434413/ 
-      - https://www.imdb.com/list/ls086639673/
-    summary: "Best Heist Movies of all time"   
-    collection_order: alpha
-
-  Historical Epic Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls095246868/
-      - https://www.imdb.com/list/ls063414075/
-      - https://www.imdb.com/list/ls047154491/
-    summary: "Best Historical Epic movies of all time."   
-    collection_order: alpha
-
-  Horror Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/movistapp/lists/horror?sort=rank,asc
-      - https://trakt.tv/users/ttaggart/lists/horror-movies-to-watch?sort=rank,asc
-      - https://trakt.tv/users/mattrizzo/lists/horror-mania?sort=released,asc
-      - https://trakt.tv/users/majeed_pk/lists/best-supernatural-horror-movies-and-tv?sort=rank,asc
-    summary: "Best Horror Movies of all time"   
-    collection_order: alpha
-
-  Mafia Movies:
-    template: { name: Special Genre }
-    trakt_list:    
-      - https://trakt.tv/users/media-rumor/lists/mafia-movies?sort=popularity,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls068980300/
-    summary: "Best Mafia & Gangster Movies of all time"   
-    collection_order: alpha
+        critic_rating.gte: 10
+      sort_by: random
 
   Mindfuck Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/hdlists/lists/mindfuck-movies
-      - https://trakt.tv/users/benfranklin/lists/best-mindfucks
-      - https://trakt.tv/users/kageshii/lists/mindfuckfest
-      - https://trakt.tv/users/lish408/lists/mindfuck?sort=popularity,asc
-    summary: "A collection of Movies that will mess with your mind!"
-    collection_order: alpha
-
-  Movies with a Twist:   
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/hdlists/lists/crazy-plot-twists?sort=rank,asc
-      - https://trakt.tv/users/agusb_1101/lists/plot-twist-movies?sort=rank,asc
-    summary: "Movies with a Twist"
-    collection_order: alpha
-
-  Movies You Must See Before You Die:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/maxtrontv/lists/movies-you-must-see-before-you-die?page=4&sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls039101558/
-    summary: "Movies You Must See Before You Die."   
-    collection_order: alpha
-
-  Music Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/maxtrontv/lists/music-movies?sort=rank,asc
-      - https://trakt.tv/users/startec1690/lists/musical-movies?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls066191116/
-    summary: "Best Music/Musical movies of all time."   
-    collection_order: alpha 
-
-  Mystery Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/hdlists/lists/latest-hd-mystery-movies-top-rated-from-1980-to-today?sort=rank,asc
-      - https://trakt.tv/users/galacticboy/lists/top-250-mystery-movies?sort=rank,asc
-    summary: "Best Rated Mystery Movies of all time"   
-    collection_order: alpha
-
-  Nostalgia Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/80s-90s-nostalgia-movies?sort=rank,asc
-    collection_order: alpha
-
-  One Actor Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/rzepkowski/lists/one-actor-movies?sort=released,asc
-    collection_order: alpha
-
-  One Man Army Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls076649490/
-      - https://www.imdb.com/list/ls099860390/
-      - https://www.imdb.com/list/ls022345978/
-    summary: "Best Rated One Man Army Movies of all time"   
-    collection_order: alpha
-
-  Parody Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls021746010/
-      - https://www.imdb.com/list/ls063238644/
-      - https://www.imdb.com/list/ls567404864/
-      - https://www.imdb.com/list/ls054484229/
-      - https://www.imdb.com/list/ls061358718/
-    trakt_list:
-      - https://trakt.tv/users/majeed_pk/lists/spoof-parody-films?sort=rank,asc
-      - https://trakt.tv/users/kodi-c881832b-f962-4cc7-b587-ed15aed31a9c/lists/parody-spoof-movies?sort=added,asc    
-    summary: "Best Parody Movies of all time"   
-    collection_order: alpha
-
-  Pet Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/lists/1727526
-      - https://trakt.tv/lists/2223890
-      - https://trakt.tv/lists/1722478
-    imdb_list:
-      - https://www.imdb.com/list/ls076750554/
-      - https://www.imdb.com/list/ls507065059/
-      - https://www.imdb.com/list/ls055993600/
-      - https://www.imdb.com/list/ls021279991/
-    summary: "A collection of Movies around Dogs, Cats and Animals in general!"
-    collection_order: alpha
-
-  Romantic Comedy Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls058479560/
-    trakt_list:
-      - https://trakt.tv/users/29zombies/lists/romantic-comedies?sort=title,asc
-    summary: "Best Romantic Comedy Movies of all time"   
-    collection_order: alpha
-
-  Serial Killers Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/ximphrambugle/lists/serial-killer-movies?sort=rank,asc
-      - https://trakt.tv/users/littlenonni75/lists/tv-movies-serial-killers?sort=released,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls063841856/
-      - https://www.imdb.com/list/ls008127108/
-    summary: "Best Serial Killers movies of all time."   
-    collection_order: alpha
-
-  Slasher Horrors Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/rizreflects/lists/slasher-movies?sort=rank,asc
-      - https://trakt.tv/users/drachenplatinum/lists/slashers?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls029703473/ 
-    summary: "Best Slasher Horrors of all time"
-    collection_order: alpha
-
-  Slasher Movies 1990s-2000s:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls063156587/
-    summary: "Best 90s/2000s Slasher Horrors"
-    collection_order: alpha 
-
-  Sport Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/hdlists/lists/150-best-sports-movies-of-all-time?sort=rank,asc
-    collection_order: alpha
-
-  Spy Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/donxy/lists/spy-films-1465050?sort=popularity,asc
-      - https://trakt.tv/users/maxtrontv/lists/spy-movies?sort=released,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls066367722/
-    summary: "Best Spy movies of all time."   
-    collection_order: alpha
-
-  Stoner Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/vikypl/lists/stoner-s-classics?sort=collected,desc
-      - https://trakt.tv/users/jarvis-1144833/lists/stoner-movies?sort=rank,asc
-      - https://trakt.tv/users/dough13/lists/stoner-movies?sort=added,asc
-      - https://trakt.tv/users/pikota/lists/best-stoner-movies?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls075204988/
-      - https://www.imdb.com/list/ls059809313/
-      - https://www.imdb.com/list/ls076799034/
-      - https://www.imdb.com/list/ls036810850/
-      - https://www.imdb.com/list/ls083546886/
-    summary: "Best Stoner Movies of all time"   
-
-  Time Loop Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/rzepkowski/lists/time-loop-groundhog-day?sort=popularity,asc
-    collection_order: alpha
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712260
+    summary: 'Filme, die mit der Wahrnehmung spielen: unzuverlässige Erzähler, Realitätsebenen, die ineinanderfallen,
+      und Wendungen, die alles Bisherige umdeuten. Meist lohnt sich ein zweites Ansehen.'
 
   Time Travel Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/lists/3940186
-      - https://trakt.tv/lists/20709447
-      - https://trakt.tv/lists/2729898
-      - https://trakt.tv/lists/2729898
-      - https://trakt.tv/lists/4297290
-      - https://trakt.tv/lists/2652307
+    template:
+      name: Special Genre
     imdb_list:
-      - https://www.imdb.com/list/ls068617191/
-      - https://www.imdb.com/list/ls004426453/
-    summary: "A collection of Movies that include time travel."
-    collection_order: alpha
+    - ls068617191
+    - ls004426453
+    summary: Figuren reisen in die Vergangenheit oder Zukunft und merken, dass jeder Eingriff Folgen hat. Es
+      geht um Paradoxa, geschlossene Zeitschleifen und die Frage, ob sich Geschichte überhaupt ändern lässt.
+
+  Pet Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls076750554
+    - ls507065059
+    - ls055993600
+    - ls021279991
+    summary: Hunde, Katzen und andere Tiere, die zu Begleitern, Rettern oder Mittelpunkt der Familie werden.
+      Erzählt wird von Bindung, Verlust und Treue, mal als Komödie, mal als Tränendrücker.
+
+  Stoner Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712171
+    imdb_list:
+    - ls075204988
+    - ls059809313
+    - ls076799034
+    - ls036810850
+    - ls083546886
+    summary: Komödien über Leute, die mit Gras beginnen und mit einem Chaos enden, das keiner geplant hat.
+      Die Handlung ist oft eine einzige Odyssee durch eine Nacht, getragen von Slapstick und Dialogen, die
+      ins Leere laufen.
+
+  Stoner Movies Top:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712063
+    summary: 'Die Auswahl der bekanntesten Stoner-Komödien: Kiffer-Duos, verlorene Autos, Fast-Food-Touren.
+      Gedacht als Kern des Genres, ohne die Randtitel der großen Sammlung.'
+
+  Horror Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712204
+    summary: Übernatürliche Bedrohung, Monster, Besessenheit und Mörder, die nicht aufhören. Das Genre reicht
+      von langsamem Grusel mit Andeutungen bis zu direktem Schrecken, der körperlich werden darf.
+
+  Entrepreneurship Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712261
+    imdb_list:
+    - ls080399485
+    summary: Gründer, die aus einer Idee ein Unternehmen machen wollen, gegen Geldnot, Konkurrenz und eigene
+      Fehler. Gezeigt werden Aufstieg, Risiko und der Preis, den Ehrgeiz kostet.
+
+  Heist Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712262
+    imdb_list:
+    - ls021434413
+    - ls086639673
+    summary: Ein Plan, ein Team, ein Ziel, das eigentlich nicht zu knacken ist. Filme über Vorbereitung, Täuschung
+      und den Moment, in dem etwas nicht nach Plan läuft.
+
+  Zombie Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712263
+    imdb_list:
+    - ls000058536
+    summary: Eine Seuche oder ein Fluch macht Tote zu hungrigen Wandlern, und eine Handvoll Überlebender sucht
+      einen sicheren Ort. Meist ist die größere Gefahr, wie die Lebenden miteinander umgehen.
+
+  Found Footage Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712264
+    imdb_list:
+    - ls063914804
+    summary: 'Der Film gibt sich als gefundenes Material aus: Handkamera, Überwachungsbilder, Videotagebuch.
+      Das wackelige, ungeschnittene Bild macht das Grauen unmittelbar und lässt vieles im Off.'
+
+  Mafia Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712265
+    imdb_list:
+    - ls068980300
+    summary: Familien, die ihre Geschäfte mit Loyalität, Schweigen und Gewalt führen. Im Mittelpunkt stehen
+      Rangordnung, Verrat und der Preis, den ein Leben in der Organisation von den Angehörigen verlangt.
+
+  Family Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712266
+    summary: 'Geschichten, die Kinder und Erwachsene gleichzeitig ansprechen: Abenteuer, Humor und Gefühl,
+      ohne dass eine Seite sich langweilt. Geeignet für gemeinsame Abende mit mehreren Generationen.'
+
+  Mystery Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712267
+    summary: Ein Verbrechen, ein Verschwinden oder ein gut gehütetes Geheimnis, dem jemand Schritt für Schritt
+      nachgeht. Hinweise werden gelegt, Verdächtige gewechselt, die Auflösung kommt spät.
+
+  One Man Army Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls076649490
+    - ls099860390
+    - ls022345978
+    summary: Ein einzelner Kämpfer stellt sich einer Übermacht entgegen, oft allein in einem Gebäude, einer
+      Stadt oder hinter feindlichen Linien. Der Reiz liegt in Einfallsreichtum, Ausdauer und sehr direkter
+      Action.
+
+  War Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls024001687
+    tmdb_list: https://www.themoviedb.org/list/8712268
+    summary: Kampf, Alltag der Soldaten und was Krieg mit Menschen macht, vom Schützengraben bis zum Luftkampf.
+      Die Perspektive reicht von der Front bis zur Zivilbevölkerung.
+
+  Romantic Comedy Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls058479560
+    tmdb_list: https://www.themoviedb.org/list/8712269
+    summary: Zwei Menschen, die nicht zusammenpassen sollten, und die Missverständnisse, Zufälle und peinlichen
+      Momente, die sie trotzdem zueinander führen. Leicht erzählt, mit Dialogen, die vom Zusammenspiel leben.
+
+  Fight Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls055460275
+    tmdb_list: https://www.themoviedb.org/list/8712270
+    summary: Zweikämpfe, Turniere und Kampfsport als Kern der Handlung, vom Hinterhof bis zum großen Ring.
+      Es geht um Training, Rivalität und darum, was ein Kämpfer sich selbst beweisen will.
+
+  Car Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls051642922
+    - ls064778755
+    - ls003667158
+    tmdb_list: https://www.themoviedb.org/list/8712271
+    summary: Autos, Rennen und Verfolgungsjagden als Antrieb der Handlung, von Straßenrennen bis zur Rennstrecke.
+      Dazu Tuning, Fahrerrivalitäten und das Gefühl, dass eine Maschine zur Persönlichkeit gehört.
+
+  Disaster Movies:
+    template:
+      name: Special Genre
+    mdblist_list:
+    - https://mdblist.com/lists/showtime416/disaster-movies
+    tmdb_list: https://www.themoviedb.org/list/8712272
+    summary: Ein Erdbeben, eine Flut, ein Brand oder ein Einschlag bedroht Menschen, die sich eben noch um
+      ganz andere Dinge gesorgt haben. Meist begleitet ein Ensemble die Katastrophe von der ersten Warnung
+      bis zur Flucht.
+
+  Animated Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls051688785
+    tmdb_list: https://www.themoviedb.org/list/8712202
+    summary: Zeichentrick, Computeranimation und Puppenfilm aus verschiedenen Ländern und Jahrzehnten. Die
+      Auswahl zeigt, wie unterschiedlich animiertes Erzählen sein kann, für Kinder wie für Erwachsene.
+
+  Parody Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls021746010
+    - ls063238644
+    - ls567404864
+    - ls054484229
+    - ls061358718
+    tmdb_list: https://www.themoviedb.org/list/8712273
+    summary: Filme, die Genres, bekannte Reihen und Kinoklischees aufs Korn nehmen. Gespielt wird mit Anspielungen,
+      Slapstick und Szenen, die ihr Vorbild bis zur Übertreibung nachstellen.
+
+  Historical Epic Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls095246868
+    - ls063414075
+    - ls047154491
+    summary: Schlachten, Herrscher und Zeitenwenden auf großer Leinwand, mit aufwendigen Kulissen und vielen
+      Statisten. Meist geht es um Macht, Eroberung und einzelne Figuren, die in der Geschichte untergehen oder
+      sie prägen.
+
+  Western Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712274
+    imdb_list:
+    - ls003680383
+    - ls002124326
+    - ls066568329
+    summary: Weite Landschaften, Revolverhelden, Gesetzeshüter und eine Grenze, an der das Recht erst entsteht.
+      Erzählt wird von Rache, Einsamkeit und einer Zivilisation, die nach Westen wandert.
+
+  Dark Comedy Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls066399600
+    - ls052772888
+    summary: 'Humor an Stellen, an denen er eigentlich nicht hingehört: Tod, Verbrechen, Krankheit, Scheitern.
+      Die Komik kommt aus dem Kontrast zwischen ernsten Anlässen und der trockenen Art, wie davon erzählt wird.'
+
+  Gangster Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712275
+    imdb_list:
+    - ls066176690
+    summary: Aufstieg und Fall von Verbrechern, die Reichtum und Macht erreichen wollen und dafür andere opfern.
+      Gezeigt wird die Welt der Banden, Clubs und Straßenecken, in der Erfolg selten lange hält.
+
+  Spy Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712276
+    imdb_list:
+    - ls066367722
+    summary: Agenten, Doppelagenten und Geheimdienste, die in Hinterzimmern und auf fremdem Gebiet arbeiten.
+      Mal als Thriller voller Misstrauen, mal als Abenteuer mit Gadgets und Verfolgungsjagden.
+
+  Serial Killers Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712277
+    imdb_list:
+    - ls063841856
+    - ls008127108
+    summary: Ermittler jagen jemanden, der wiederholt tötet, und kommen dem Täter nur über Muster und Fehler
+      näher. Manche Filme folgen der Polizei, andere dem Mörder selbst.
+
+  Music Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712278
+    imdb_list:
+    - ls066191116
+    summary: Bands, Sänger, Orchester und Aufnahmesitzungen stehen im Mittelpunkt, vom ersten Auftritt bis
+      zum Streit hinter der Bühne. Dazu gehören Musikerporträts, Konzertfilme und Geschichten, die vom Takt
+      der Musik getragen werden.
+
+  Movies You Must See Before You Die:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712207
+    summary: Eine kuratierte Auswahl von Filmen, die als Pflichtprogramm für Filmfans gelten. Quer durch Genres
+      und Jahrzehnte, vom Klassiker bis zum Publikumsliebling.
+
+  Coming-of-Age Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls051428446
+    - ls002609132
+    tmdb_list: https://www.themoviedb.org/list/8712279
+    summary: 'Jugendliche und junge Erwachsene auf der Schwelle: erste Liebe, Freundschaften, die auseinandergehen,
+      und die Frage, wer man sein will. Meist spielt eine einzelne Zeitspanne, etwa ein Sommer oder ein Schuljahr.'
+
+  Slasher Horrors Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712280
+    imdb_list:
+    - ls029703473
+    summary: Ein maskierter oder unerbittlicher Killer verfolgt eine Gruppe meist junger Leute und erledigt
+      sie nacheinander. Regeln, wer überlebt, gehören zum Genre genauso wie die letzte Verfolgungsjagd.
+
+  Slasher Movies 1990s-2000s:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls063156587
+    summary: Slasher aus den 90ern und frühen 2000ern, als das Genre sich selbst zitierte und ironisch brach.
+      Typisch sind Teenager-Ensembles, Telefonanrufe, Masken und Auflösungen mit Täterwechsel.
+
+  Movies with a Twist:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712281
+    summary: 'Filme, die an einer Stelle alles umdrehen: Eine Figur ist anders als gedacht, ein Ort anders
+      als gezeigt. Danach sieht man die frühen Szenen mit anderen Augen.'
+
+  Based on True Events Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712282
+    summary: 'Geschichten nach tatsächlichen Ereignissen: Verbrechen, Skandale, Rettungen, Aufstände. Die Filme
+      erfinden Dialoge und straffen den Ablauf, bleiben aber an dem, was wirklich passiert ist.'
 
   Top 50 Grossing Films of All-Time:
-    template: { name: Special Genre }
-    tmdb_list: 
-      - https://www.themoviedb.org/list/10
+    template:
+      name: Special Genre
+    tmdb_list:
+    - https://www.themoviedb.org/list/10
+    summary: Die Filme mit den höchsten Einspielergebnissen aller Zeiten an den Kinokassen, nach einer TMDb-Liste.
+      Sie zeigt, was weltweit am meisten Publikum angezogen hat, nicht, was am besten bewertet wurde.
     collection_order: custom
 
   Top Grossing Films Annually:
-    template: { name: Special Genre }
+    template:
+      name: Special Genre
     imdb_list:
-      - https://www.imdb.com/list/ls568936874/    
+    - ls568936874
+    summary: Die Kassenhits der einzelnen Kinojahre, nach einer IMDb-Liste, neueste zuerst. Ein Querschnitt
+      dessen, was das Publikum in welchem Jahr am liebsten sehen wollte.
     collection_order: release.desc
 
-  War Movies:
-    template: { name: Special Genre }
-    imdb_list:
-      - https://www.imdb.com/list/ls024001687/
-    trakt_list:
-      - https://trakt.tv/users/maxwelldeux/lists/101-war-movies-you-must-see-before-you-die?sort=rank,asc
-      - https://trakt.tv/users/babakhan23/lists/war-movies?sort=rank,asc     
-    summary: "Best Rated War Movies of all time"   
-    collection_order: alpha
+  Based on Video Games Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712283
+    summary: 'Verfilmungen von Spielen: Figuren, Welten und Handlungen, die ursprünglich mit dem Controller
+      erlebt wurden. Die Reihe reicht von Prügelspielen über Horror bis zu Fantasy-Abenteuern.'
 
-  Western Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/maxtrontv/lists/western-movies?sort=rank,asc
-    imdb_list:
-      - https://www.imdb.com/list/ls003680383/
-      - https://www.imdb.com/list/ls002124326/
-      - https://www.imdb.com/list/ls066568329/
-    summary: "Best Western movies of all time."   
-    collection_order: alpha
+  Based on Comics Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712284
+    summary: Comics und Graphic Novels als Vorlage, nicht nur Superhelden, auch Krimi, Satire und Autobiografisches.
+      Gemeinsam ist der Bezug zum gezeichneten Original, das Bildaufbau und Figuren prägt.
 
-  Zombie Movies:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/zompari/lists/the-best-zombie-movies?sort=released,desc
-      - https://trakt.tv/users/kuratchikingu/lists/zombie-movies-shows?sort=rank,asc
+  Based on Books Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712285
+    summary: Romane, Erzählungen und andere literarische Vorlagen, vom Klassiker bis zum Bestseller. Die Filme
+      müssen entscheiden, was sie aus Seiten voller Text auf die Leinwand holen.
+
+  Nostalgia Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712286
+    summary: 'Filme, die an die 80er und 90er erinnern: Videotheken, Synthesizer, Kinderabenteuer auf Fahrrädern
+      und Figuren, die zum Zeitgefühl gehören. Mal aus der Zeit selbst, mal später im Rückblick gedreht.'
+
+  Biopic Movies:
+    template:
+      name: Special Genre
     imdb_list:
-      - https://www.imdb.com/list/ls000058536/
-    summary: "Best Zombie Movies of all time"   
-    collection_order: alpha
+    - ls069101453
+    - ls063513546
+    - ls068070566
+    summary: Lebensgeschichten echter Menschen aus Kunst, Politik, Sport und Wissenschaft, meist um einen Wendepunkt
+      gebaut. Im Mittelpunkt steht der Konflikt zwischen Begabung, Umfeld und eigenem Anspruch.
+
+  Anime Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712287
+    summary: 'Japanische Animationsfilme: zuerst die Top 100 der Anime-Filme auf Letterboxd in Reihenfolge,
+      danach weitere ausgewählte Titel. Von Fantasy und Science-Fiction bis zu stillen Alltagsgeschichten.'
+    collection_order: custom
+    sync_mode: sync
+
+  Fantasy Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712288
+    imdb_list:
+    - ls020144005
+    summary: Magie, Fabelwesen und Welten mit eigenen Regeln, in die Figuren hineingezogen werden oder in denen
+      sie leben. Meist steht eine Reise oder ein Kampf zwischen Gut und Böse im Zentrum.
+
+  Sport Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712289
+    summary: Sportler und Teams, die sich auf ein Spiel, einen Kampf oder eine Saison vorbereiten. Gezeigt
+      werden Training, Rückschläge und der Moment, in dem sich entscheidet, ob es gereicht hat.
+
+  Hacker Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712308
+    summary: Figuren, die in Netzwerke eindringen, Systeme umgehen oder sich im Netz verlieren. Es geht um
+      Wissen als Machtmittel, um Überwachung und darum, was passiert, wenn ein Rechner mehr kann als sein Besitzer.
+
+  Time Loop Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712309
+    summary: Eine Figur erlebt denselben Tag oder Zeitabschnitt immer wieder und muss herausfinden, wie sich
+      die Schleife durchbrechen lässt. Aus Wiederholung werden Komik, Verzweiflung oder Wandlung.
+
+  One Actor Movies:
+    template:
+      name: Special Genre
+    tmdb_movie:
+    - 26388
+    - 42430
+    - 32686
+    - 85414
+    - 332567
+    - 49047
+    - 17431
+    - 6479
+    - 8358
+    - 22792
+    - 50838
+    - 286217
+    - 210479
+    - 44115
+    - 87827
+    - 3021
+    - 152747
+    summary: Ein einziger Darsteller trägt den Film, oft in einem engen Raum oder in völliger Isolation. Kamera
+      und Ton müssen ersetzen, was sonst durch Gegenspieler und Nebenfiguren entsteht.
+
+  Apocalyptic & Post-Apocalyptic Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712290
+    summary: Die Zivilisation bricht zusammen, durch Seuche, Krieg, Klima oder Einschlag, und die Überlebenden
+      müssen sich neu einrichten. Schauplatz sind verlassene Städte, Ödland und kleine Gruppen mit knappen
+      Vorräten.
+
+  Teenie Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712291
+    imdb_list:
+    - ls062061258
+    - ls057525138
+    summary: Highschool, Cliquen, Abschlussbälle, erste Verabredungen und die Sorge, dazuzugehören. Meist leicht
+      erzählt, mit Komik, Herzklopfen und Eltern, die kaum etwas mitbekommen.
+
+  Disney Channel Original Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712292
+    summary: 'Fernsehfilme des Disney Channel: jugendliche Hauptfiguren, Schulalltag, Familie, Musik und etwas
+      Fantasy oder Abenteuer. Gemacht für ein junges Publikum, oft mit Liedern und einer klaren Botschaft.'
+
+  Superhero Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712294
+    imdb_list:
+    - ls053353971
+    - ls008583762
+    summary: Menschen mit außergewöhnlichen Kräften oder Hightech-Rüstungen, die gegen Schurken antreten und
+      dabei mit ihrer Rolle ringen. Das Genre reicht von Ensemblefilmen bis zu düsteren Einzelgeschichten.
+
+  Sci-Fi Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712295
+    summary: 'Zukunft, Technik, fremde Planeten und die Fragen, die sie aufwerfen: Was macht Menschen aus,
+      was bringt der Fortschritt? Die Auswahl hält sich an Titel, die als stilbildend oder gut bewertet gelten.'
+
+  Revenge Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712296
+    imdb_list:
+    - ls074063111
+    - ls592226788
+    summary: Jemand wurde verletzt oder hat etwas verloren und macht sich auf, es heimzuzahlen. Im Zentrum
+      stehen Planung und Gewalt, aber auch die Frage, was die Rache mit dem Rächer macht.
+
+  Survival Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712297
+    imdb_list:
+    - ls033958690
+    - ls021287483
+    summary: 'Wildnis, Wüste, Meer, Eis oder ein Unglück ohne Hilfe von außen: Die Figuren haben wenig und
+      müssen improvisieren. Es geht um Ausdauer, Entscheidungen unter Druck und darum, wie weit jemand für
+      das Überleben geht.'
+
+  Prison & Escape Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712298
+    imdb_list:
+    - ls055859064
+    summary: Haft, Gefangenschaft und die Frage, wie man dort lebt oder herauskommt. Mal Gefängnisdrama über
+      Gemeinschaft und Hierarchie, mal minutiös geplante Flucht.
+
+  Con Artist Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls024745685
+    - ls059040552
+    - ls074954388
+    summary: Hochstapler, Trickbetrüger und Fälscher, die ihre Opfer mit Charme und Rollenspiel um Geld oder
+      Besitz bringen. Der Reiz liegt im Spiel mit dem Zuschauer, der erst spät merkt, wer wen hereingelegt
+      hat.
+
+  Conspiracy Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712299
+    summary: Ein Journalist, ein Agent oder ein Außenstehender stößt auf Hinweise, dass Mächtige etwas verbergen.
+      Misstrauen, Verfolgung und die Frage, wem noch zu trauen ist, tragen die Handlung.
+
+  Space Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712300
+    summary: Raumfahrt, Raumstationen und Reisen zu anderen Himmelskörpern, mit Besatzungen, die weit weg von
+      allem arbeiten. Gezeigt werden Technik, Stille und die Gefahr, wenn etwas an Bord nicht funktioniert.
+
+  Pirate Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls052618513
+    - ls006074759
+    - ls009645370
+    summary: Segelschiffe, Meuterei, vergrabener Schatz und Kapitäne, die ihre eigenen Gesetze machen. Meist
+      als Abenteuer mit Degen und Kanonen erzählt, oft mit Humor und einer Prise Fantasy.
+
+  Dystopian Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712301
+    summary: Gesellschaften, die auf Kontrolle, Ungleichheit oder Überwachung gebaut sind und in denen Einzelne
+      zu zweifeln beginnen. Die Filme zeigen ein Zukunftsbild, das aus heutigen Ängsten gewachsen ist.
+
+  Samurai & Ninja Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712302
+    summary: Schwertkämpfer, Ronin und Schattenkrieger im feudalen Japan, zwischen Ehre, Pflicht und Rache.
+      Bewegung und Stille wechseln sich ab, und der Zweikampf wird oft als Entscheidung des Films inszeniert.
+
+  Cult Classics:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712303
+    summary: Filme, die bei Erscheinen oft wenig Beachtung fanden und über Mitternachtsvorstellungen, Videokassetten
+      und Zitate ihre Anhänger gewonnen haben. Eigenwillig, schräg oder anders, als man es gewohnt ist.
+
+  Treasure Hunt Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712304
+    summary: Karten, Hinweise, Artefakte und Rätsel führen zu einem verborgenen Schatz, den auch andere suchen.
+      Meist Abenteuer mit Höhlen, Fallen und Verfolgern, die Wissen und Einfallsreichtum belohnen.
+
+  Friendship & Bromance Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712305
+    imdb_list:
+    - ls027811750
+    summary: Zwei oder mehr Freunde, die sich necken, aufeinander verlassen und zusammen in Schwierigkeiten
+      geraten. Ungleiche Paare, Buddy-Teams und enge Männerfreundschaften, meist mit viel Humor.
+
+  Movies About Movies:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls000027500
+    - ls073251039
+    summary: 'Das Kino als Thema: Dreharbeiten, Schauspieler, Regisseure, Studios und die Menschen hinter der
+      Leinwand. Mal als Hommage, mal als Satire auf die Branche.'
+
+  Dance Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712306
+    summary: Tanz als Mittelpunkt der Handlung, von der Tanzschule über den Wettbewerb bis zur Bühne. Choreografie,
+      Training und Musik tragen die Geschichte, oft verbunden mit Ehrgeiz und Selbstfindung.
+
+  Alien & First Contact Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712307
+    imdb_list:
+    - ls595173449
+    - ls091092238
+    summary: Außerirdische tauchen auf, als Besucher, Eindringlinge oder Rätsel, und die Menschheit muss reagieren.
+      Das Genre fragt, wie Verständigung gelingen kann, oder zeigt, was bei einer Invasion passiert.
+
+  Sunday Movies:
+    template:
+      name: Special Genre
+    collection_order: random
+    summary: 'Filme für einen Sonntag ohne Pläne: Komödien, Feel-Good und leichte Action aus mehreren kuratierten
+      Listen. Nichts, was anstrengt.'
+    sync_mode: sync
+    minimum_items: 10
+    show_missing: false
+    ignore_blank_results: true
+    tmdb_list: https://www.themoviedb.org/list/8712310
+    mdblist_list:
+    - https://mdblist.com/lists/nicoleshea0/sunday-movies
+    - https://mdblist.com/lists/cenunix/comfort-feel-good
+    - https://mdblist.com/lists/arad36/comfort-movies
+    imdb_list:
+    - ls534452916
+    filters:
+      title.isnot:
+      - Die Verurteilten
+      - Into the Wild
+      - Kes
+      - The Banshees of Inisherin
+      - Shoplifters - Familienbande
+      - Y Tu Mama Tambien - Lust for Life
+      - Die Reise des jungen Che
+      - Still Walking
+
+  Letterboxd Top 500:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712205
+    summary: Die bestbewerteten Filme auf Letterboxd, in der Reihenfolge der Seite. Die Community dort mag
+      Arthouse, Weltkino und Klassiker etwas mehr als IMDb, deshalb sieht die Liste anders aus.
+    collection_order: custom
+    sync_mode: sync
+
+  Girly Classics:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712203
+    summary: 'Mädchenfreundschaft, Liebe und Selbstfindung: Teenie-Komödien, Romanzen, Kostümfilme und Arthouse-Titel,
+      die mit Ästhetik und Gefühl arbeiten. Verspielt, aber nicht nur süß.'
+    sync_mode: sync
+
+  Y2K Vibes:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712209
+    summary: 'Der Look und die Themen um die Jahrtausendwende: Techno-Thriller, Virtual Reality, Zukunftsangst
+      und Science-Fiction mit Chrom und kühlen Farben. Filme, die zeigen, wie die Zeit sich die Zukunft vorgestellt
+      hat.'
+    sync_mode: sync
+
+  Lost in Your 20s:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712206
+    summary: 'Menschen Anfang zwanzig, die nicht wissen, wohin: Beziehungen, die nicht halten, Jobs, die nicht
+      passen, Nächte ohne Ziel. Meist ruhig und beobachtend erzählt, oft aus dem Weltkino.'
+    sync_mode: sync
+
+  Visually Insane:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712208
+    summary: 'Filme, bei denen die Bildsprache vorgeht: grelle Farben, surreale Szenen, Animation und Montage,
+      die ungewohnt sind. Handlung und Genre treten zurück hinter Look und Einfallsreichtum.'
+    sync_mode: sync

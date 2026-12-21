@@ -1,61 +1,68 @@
-external_templates:
-  git: PMM/templates
-  template_variables:
-    collection_section: "01"
-
 collections:
   Best of 1960s:
-    sort_title: !02 +31
-    summary: Best Movies of the 1960's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/1960.jpg
+    sort_title: '!O_Best of 1960s'
+    summary: 'Gut bewertete Filme der Sechziger: Nouvelle Vague, Italowestern und Spätphase des Studiosystems,
+      Farbfilm als Standard und erste Bruchstellen im klassischen Erzählen. Viel Kino, das Kamera und Schnitt
+      neu gedacht hat.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/gary-lydement/lists/best-movies-of-the-60-s?sort=popularity,asc           
+    tmdb_list: https://www.themoviedb.org/list/8712365
 
   Best of 1970s:
-    sort_title: !02 +32
-    summary: Best Movies of the 1970's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/1970.jpg
+    sort_title: '!O_Best of 1970s'
+    summary: 'Gut bewertete Filme der Siebziger, dem Jahrzehnt des New Hollywood: Antihelden, offene Enden
+      und Drehs auf der Straße statt im Studio. Daneben Paranoiathriller, Katastrophenfilme und die ersten
+      Blockbuster.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/dinkysniff/lists/decades-rotten-tomatoes-the-140-essential-1970s-movies?sort=rank,asc
+    tmdb_list: https://www.themoviedb.org/list/8712366
 
   Best of 1980s:
-    sort_title: !02 +33
-    summary: Best Movies of the 1980's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/1980.jpg
+    sort_title: '!O_Best of 1980s'
+    summary: 'Gut bewertete Filme der Achtziger: Actionhelden, Teenagerkomödien, Synthesizer-Scores und Effekte
+      aus Puppen, Miniaturen und Make-up. Das Heimkino kam auf, und mit ihm Videotheken und Fortsetzungen.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/hdlists/lists/rottentomatoes-com-s-best-of-the-80s
+    tmdb_list: https://www.themoviedb.org/list/8712367
 
   Best of 1990s:
-    sort_title: !02 +34
-    summary: Best Movies of the 1990's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/1990.jpg
+    sort_title: '!O_Best of 1990s'
+    summary: 'Gut bewertete Filme der Neunziger: das Independent-Kino drängt in die Kinos, erste Computertricks
+      mischen sich mit Handarbeit. Viel Thriller, Gangsterfilm und Komödie, oft mit verschachtelter Erzählweise.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/hdlists/lists/rottentomatoes-com-s-best-of-the-90s
+    tmdb_list: https://www.themoviedb.org/list/8712368
 
   Best of 2000s:
-    sort_title: !02 +35
-    summary: Best Movies of the 2000's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/2000.jpg
+    sort_title: '!O_Best of 2000s'
+    summary: 'Gut bewertete Filme der Nullerjahre: Fantasy-Trilogien, Comicverfilmungen, ein Wechsel von Film
+      zu Digital und CGI als Normalfall. Daneben Dramen und Thriller mit schnellem Schnitt und entsättigten
+      Farben.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/hdlists/lists/best-of-the-00s
+    tmdb_list: https://www.themoviedb.org/list/8712369
 
   Best of 2000s Comedy:
-    sort_title: !02 +36
-    summary: Best Comedy Movies of the 2000's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/2000.jpg
+    sort_title: '!O_Best of 2000s Comedy'
+    summary: 'Gut bewertete Komödien der Nullerjahre: Improvisationshumor, Peinlichkeitskomik und Ensemblefilme
+      um Freundeskreise und Familien. Die Gags kommen oft aus Alltagssituationen, die aus dem Ruder laufen.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/arad36/lists/2000s-comedys
+    tmdb_list: https://www.themoviedb.org/list/8712370
 
   Best of 2010s:
-    sort_title: !02 +37
-    summary: Best Movies of the 2010's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/2010.jpg
+    sort_title: '!O_Best of 2010s'
+    summary: 'Gut bewertete Filme der 2010er: Superhelden-Universen, Franchises und Streaming als neuer Mitspieler.
+      Dazu Horror mit Anspruch, internationale Erfolge und Dramen mit Blick auf soziale Fragen.'
     collection_order: custom
-    trakt_list: https://trakt.tv/users/hdlists/lists/best-of-the-2010s
+    tmdb_list: https://www.themoviedb.org/list/8712371
 
   Best of 2020s:
-    sort_title: !02 +38
-    summary: Best Movies of the 2020's
-    url_poster: https://raw.githubusercontent.com/Kometa-Team/Default-Images/refs/heads/master/year/best/2020.jpg
+    sort_title: '!O_Best of 2020s'
+    summary: Die bestbewerteten Filme des laufenden Jahrzehnts nach IMDb, mit genug Stimmen, damit einzelne
+      Ausreißer nicht zählen. Dokumentarfilme sind ausgenommen, die Liste wächst mit jedem Jahr.
     collection_order: custom
-    trakt_list: https://trakt.tv/users/siskourso/lists/best-of-2020s-movies?sort=rank,asc
+    sync_mode: sync
+    imdb_search:
+      type: movie
+      release.after: 2020-01-01
+      release.before: 2029-12-31
+      votes.gte: 100000
+      genre.not: documentary
+      runtime.gte: 60
+      sort_by: rating.desc
+      limit: 180

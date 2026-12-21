@@ -1,0 +1,7 @@
+overlays:
+  Episode gradient:
+    builder_level: episode
+    plex_all: true
+    overlay:
+      name: episode_gradient
+      file: /config/overlays/images/gradients/gradient_episode_top.png

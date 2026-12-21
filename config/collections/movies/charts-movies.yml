@@ -1,0 +1,22 @@
+templates:
+  Chart:
+    sort_title: '!020_<<collection_name>>'
+    sync_mode: sync
+    collection_order: custom
+
+collections:
+  Trending Movies:
+    template:
+      name: Chart
+    summary: Filme, die auf TMDb im Lauf der Woche besonders viel Aufmerksamkeit bekommen.
+    tmdb_trending_weekly: 100
+
+  Best New Movies:
+    template:
+      name: Chart
+    mdblist_list:
+      url: https://mdblist.com/lists/linaspurinis/new-movies
+      sort_by: score.desc
+      limit: 100
+    summary: Gut bewertete neue Filme, nach einer MDBList-Liste und nach Score sortiert. Mit neuen Veröffentlichungen
+      verändert sich die Auswahl.

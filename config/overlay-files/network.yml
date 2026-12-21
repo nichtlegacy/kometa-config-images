@@ -1,0 +1,93 @@
+templates:
+  network:
+    ignore_blank_results: true
+    plex_search:
+      validate: false
+      any:
+        network: <<overlay_name>>
+    overlay:
+      name: <<overlay_name>>
+      file: /logos/network/shadow/<<overlay_name>>.png
+      group: network
+      weight: <<weight>>
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: top
+      vertical_offset: 50
+overlays:
+  Netflix:
+    template:
+      name: network
+      weight: 100
+  Prime Video:
+    template:
+      name: network
+      weight: 99
+  Disney+:
+    template:
+      name: network
+      weight: 98
+  Apple TV+:
+    template:
+      name: network
+      weight: 97
+  HBO:
+    template:
+      name: network
+      weight: 96
+  HBO Max:
+    template:
+      name: network
+      weight: 95
+  Max:
+    template:
+      name: network
+      weight: 94
+  Hulu:
+    template:
+      name: network
+      weight: 93
+  Paramount+:
+    template:
+      name: network
+      weight: 92
+  AMC:
+    template:
+      name: network
+      weight: 91
+  ABC:
+    template:
+      name: network
+      weight: 90
+  BBC One:
+    template:
+      name: network
+      weight: 89
+  CBS:
+    template:
+      name: network
+      weight: 88
+  FOX:
+    template:
+      name: network
+      weight: 87
+  NBC:
+    template:
+      name: network
+      weight: 86
+  The CW:
+    template:
+      name: network
+      weight: 85
+  Nickelodeon:
+    template:
+      name: network
+      weight: 84
+  TV Tokyo:
+    template:
+      name: network
+      weight: 83
+  FX:
+    template:
+      name: network
+      weight: 82

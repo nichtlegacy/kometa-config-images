@@ -1,0 +1,14 @@
+overlays:
+  Demo:
+    plex_all: true
+    overlay:
+      name: text(DEMO)
+      font_size: 48
+      font_color: '#FFFFFF'
+      back_color: '#111827E6'
+      back_radius: 15
+      back_padding: 15
+      horizontal_align: right
+      horizontal_offset: 50
+      vertical_align: top
+      vertical_offset: 50

@@ -1,0 +1,20 @@
+collections:
+  TMDb Popular Shows:
+    tmdb_popular: 100
+    sync_mode: sync
+    collection_order: custom
+    summary: Die Serien, die auf TMDb gerade am beliebtesten sind, nach dem Popularitätswert der Seite. Die
+      Liste ändert sich laufend.
+
+  TMDb Top Rated Shows:
+    tmdb_top_rated: 100
+    sync_mode: sync
+    collection_order: custom
+    summary: Die bestbewerteten Serien auf TMDb, in der Reihenfolge der Seite. Grundlage sind die Wertungen
+      der dortigen Community.
+
+  TMDb Airing Today:
+    tmdb_airing_today: 100
+    sync_mode: sync
+    collection_order: custom
+    summary: Serien, von denen heute auf TMDb eine neue Folge ausgestrahlt wird. Die Liste wechselt täglich.

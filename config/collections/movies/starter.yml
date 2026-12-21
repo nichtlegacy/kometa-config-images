@@ -1,0 +1,30 @@
+collections:
+  90 Minute Movies:
+    sort_title: '!C 90 Minute Movies'
+    collection_filtering: user
+    summary: Ungesehene Filme ab 1980 mit höchstens 90 Minuten Laufzeit und solider Kritikerwertung. Die Auswahl
+      wechselt zufällig, Horrorfilme und Musicals bleiben außen vor.
+    smart_filter:
+      all:
+        resolution: 1080p
+        duration.lte: 90
+        title.not:
+        - Pokémon
+        - Pokemon
+        year.gte: 1980
+        critic_rating.gte: 6.0
+        genre.not:
+        - Horror
+        - Musical
+        unplayed: true
+      limit: 100
+      sort_by: random
+
+  Directorial Debuts:
+    sort_title: '!C Directorial Debuts'
+    summary: Erste Langfilme aus einer Auswahl von Emma Tolkin auf Letterboxd. Manche zeigen schon die Bildsprache
+      und die Themen, die später ganze Filmografien prägen.
+    tmdb_list: https://www.themoviedb.org/list/8730414
+    sync_mode: sync
+    collection_mode: hide
+    collection_order: release

@@ -1,214 +1,316 @@
 templates:
-  Special Genre:
-    sort_title: "!C <<collection_name>>"
+  Curated Show Collections:
+    sort_title: '!C <<collection_name>>'
     collection_order: release
     collection_mode: hide
 
-  Holiday Episodes:
+  Curated Episode Collections:
     builder_level: episode
-    sort_title: "!E <<collection_name>>"
+    sort_title: '!E <<collection_name>>'
     collection_mode: hide
 
-  # Top Episodes by IMDB Rating
-  Top Episodes IMDB:
+  Chronological Episode Collections:
     builder_level: episode
-    smart_filter:
-      all:
-        title: <<title>>
-      sort_by:
-        - audience_rating.desc
-        - critic_rating.desc
-      limit: <<limit>>
-    summary: The top <<limit>> episodes of <<title>>, sorted by IMDb rating. 
-    sort_title: " !AC<<title>>"
-    collection_mode: hide 
+    sort_title: '!AD <<collection_name>>'
+    collection_mode: hide
 
-  # Custom iCarly Collection due to a bug with the 2021 iCarly Show
-  Custom iCarly:
-    builder_level: episode
+  Top Rated Episodes:
+    optional:
+    - year_lt
     smart_filter:
+      type: episode
       all:
-        title: <<title>>
-        year.lt: 2015
+        title: <<show_title>>
+        year.lt: <<year_lt>>
       sort_by:
-        - audience_rating.desc
-        - critic_rating.desc
+      - audience_rating.desc
+      - critic_rating.desc
       limit: <<limit>>
-    summary: The top <<limit>> episodes of <<title>>, sorted by IMDb rating. 
-    sort_title: " !AC<<title>>"
-    collection_mode: hide     
-
-  # Chronological TV Episode Collections
-  Chronological-Episode-Level Genre:
-    builder_level: episode
-    sort_title: "!AD <<collection_name>>"
+    sort_title: '!AC<<show_title>>'
     collection_mode: hide
 
 collections:
-  # Chronological TV Episode Collections
   Star Wars The Clone Wars Chronological Order:
-    template: { name: Chronological-Episode-Level Genre }
-    trakt_list:
-      - https://trakt.tv/users/fs-corrupt/lists/star-wars-the-clone-wars-chronological-episode-order?sort=rank,asc
-    summary: "Star Wars: The Clone Wars Chronological Episode Order"
-    collection_order: custom  
-    sort_title: " !AD<<title>>"
+    template:
+      name: Chronological Episode Collections
+    text_file: /config/lists/clone-wars-chronological.txt
+    summary: The Clone Wars in der Reihenfolge der Handlung statt der Ausstrahlung. Die Serie springt in der
+      Zeit, so ergeben die Handlungsbögen mehr Sinn.
+    collection_order: custom
+    sort_title: '!ADStar Wars The Clone Wars Chronological Order'
 
-  # Custom Collections
   All Time Favorite Sitcoms:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/nichtlegacy/lists/all-time-favorites?sort=rank,asc
-    summary: "Personal favorites from all time"
-    collection_order: alpha    
-    sort_title: " !AA<<title>>"
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712448
+    summary: 'Sitcoms, die immer wieder laufen können: persönliche Favoriten, alphabetisch sortiert. Alltag,
+      Familie und Freundeskreis, mit Lachen im Takt.'
+    collection_order: alpha
+    sort_title: '!AAAll Time Favorite Sitcoms'
 
   All Time Favorite Nickelodeon Shows:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/thelagacyminer/lists/all-time-favorite-nickelodeon-shows?sort=rank,asc
-    summary: "Personal favorites from all time"
-    collection_order: alpha    
-    sort_title: " !AA<<title>>"
-
-  Based on Video Games Shows:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/shows-based-on-video-games?sort=rank,asc
-    summary: "Shows Based on Video Games"
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712449
+    summary: 'Persönliche Lieblingsserien aus dem Kinder- und Jugendprogramm: Zeichentrick und Teenie-Sitcoms,
+      alphabetisch sortiert.'
     collection_order: alpha
-    sort_title: " !AA<<title>>"
+    sort_title: '!AAAll Time Favorite Nickelodeon Shows'
 
-  Based on Comics Shows:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/shows-based-on-comics
-    summary: "Shows Based on Comics"
-    collection_order: alpha
-    sort_title: " !AA<<title>>"
-
-  Based on Books Shows:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/shows-based-on-books?sort=rank,asc
-    summary: "Shows Based on Books"
-    collection_order: alpha
-    sort_title: " !AA<<title>>"
-
-  Based on True Events Shows:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/shows-based-on-true-stories?sort=rank,asc
-    summary: "Shows Based on True Events"
-    collection_order: alpha
-    sort_title: " !AA<<title>>"    
-
-  Nostalgia Shows:
-    template: { name: Special Genre }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/nostalgia-shows?sort=rank,asc
-    summary: "Nostalgia Shows"
-    collection_order: alpha
-    sort_title: " !AA<<title>>"   
-
-  # Holiday TV Episodes
   Halloween TV Episodes:
-    template: { name: Holiday Episodes}
-    trakt_list:
-      - https://trakt.tv/users/efreakiel/lists/halloween-tv-episodes?sort=title,asc
-      - https://trakt.tv/users/finniefoo/lists/halloween-episodes?sort=rank,asc
-    summary: "Halloween television episodes"
-    collection_order: random    
-    sort_title: " !AB<<title>>"  
+    template:
+      name: Curated Episode Collections
+    text_file: /config/lists/halloween-tv-episodes.txt
+    summary: Folgen aus verschiedenen Serien, die an Halloween spielen. Kostüme, Spukhäuser und Gruselgeschichten
+      mitten im Serienalltag.
+    sort_title: '!ABHalloween TV Episodes'
 
   Christmas TV Episodes:
-    template: { name: Holiday Episodes }
-    trakt_list:
-      - https://trakt.tv/users/philrivers/lists/christmas-episodes
-      - https://trakt.tv/users/somedude69/lists/wikipedia-christmas-episodes-sitcoms
-    summary: "Christmas television episodes"
-    collection_order: random
-    sort_title: " !AB<<title>>"     
+    template:
+      name: Curated Episode Collections
+    text_file: /config/lists/christmas-tv-episodes.txt
+    summary: Weihnachtsfolgen aus verschiedenen Serien, handverlesen. Geschenke, Familienbesuch und Chaos,
+      nicht nur im Dezember zu sehen.
+    sort_title: '!ABChristmas TV Episodes'
 
-  # Custom Top XX Collections
+  Weed TV Episodes:
+    template:
+      name: Curated Episode Collections
+    imdb_list:
+      list_id: ls544341940
+      limit: 0
+      sort_by: custom.asc
+    filters:
+      show_title.not:
+      - Disjointed
+      - Koala Man
+    sync_mode: sync
+    summary: Folgen aus verschiedenen Serien, in denen Kiffen und der 420-Tag eine Rolle spielen, nach der
+      IMDb-Liste „Weed Episodes“.
+    sort_title: '!ABWeed TV Episodes'
 
-  # German Spongebob
-  Spongebob Schwammkopf Top 100:
+  Based on Video Games Shows:
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712450
+    summary: Serien nach Videospielen, als Realserie oder Animation. Sie übertragen Welten, Figuren und Konflikte
+      der Vorlage ins Fernsehen, mal sehr nah am Spiel, mal mit eigener Handlung.
+    collection_order: alpha
+    sort_title: '!AABased on Video Games Shows'
+
+  Based on Comics Shows:
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712451
+    summary: 'Serien nach Comics, Manga und Graphic Novels: von Superhelden bis Endzeit und Krimi. Die Vorlage
+      liefert Figuren und Welt, die Serie erzählt oft ausführlicher, als es ein Heft konnte.'
+    collection_order: alpha
+    sort_title: '!AABased on Comics Shows'
+
+  Based on Books Shows:
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712452
+    summary: Serien nach Romanen und Buchreihen, vom Fantasyzyklus bis zum Krimi. Die Länge einer Serie lässt
+      Platz für Nebenfiguren und Handlungsstränge, die in einem Film wegfallen würden.
+    collection_order: alpha
+    sort_title: '!AABased on Books Shows'
+
+  Based on True Events Shows:
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712453
+    summary: 'Serien nach wahren Begebenheiten: Verbrechen, Skandale, politische Ereignisse und Katastrophen.
+      Manche bleiben nah an den Fakten, andere verdichten und erfinden dazu.'
+    collection_order: alpha
+    sort_title: '!AABased on True Events Shows'
+
+  Nostalgia Shows:
+    template:
+      name: Curated Show Collections
+    tmdb_list: https://www.themoviedb.org/list/8712454
+    summary: Serien, die für viele nach Kindheit, Jugend und Fernsehabend zu Hause klingen. Altbekannte Gesichter,
+      Titelmelodien und Formate, die man mit einer bestimmten Zeit verbindet.
+    collection_order: alpha
+    sort_title: '!AANostalgia Shows'
+
+  SpongeBob SquarePants Top 100:
+    summary: Die beliebtesten Folgen von SpongeBob Schwammkopf, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Kurze Geschichten aus Bikini Bottom, die sich ohne Reihenfolge schauen lassen.
     collection_order: custom
     builder_level: episode
     plex_search:
-      type: episodes
+      type: episode
       sort_by: audience_rating.desc
       limit: 100
       all:
-        title.is: "Spongebob Schwammkopf"      
-    sort_title: " !AC<<title>>"    
+        title.ends: Schwammkopf
+    sort_title: '!ACSpongeBob SquarePants Top 100'
 
-  # The Middle (Custom due to a bug with "Malcolm in the Middle")
   The Middle Top 50:
+    summary: Die beliebtesten Folgen von The Middle, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Familienalltag der Hecks in Indiana, fast jede Folge ist in sich abgeschlossen.
     collection_order: custom
     builder_level: episode
     plex_search:
-      type: episodes
+      type: episode
       sort_by: audience_rating.desc
       limit: 50
       all:
-        title.is: "The Middle"
-    sort_title: " !AC<<title>>"
+        title.is: The Middle
+    sort_title: '!ACThe Middle Top 50'
 
-  # Malcolm in the Middle (Custom due to a bug with "The Middle")
   Malcolm mittendrin Top 50:
+    summary: Die beliebtesten Folgen von Malcolm mittendrin, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Chaos in einer Familie mit zu vielen Söhnen, die meisten Folgen funktionieren einzeln.
     collection_order: custom
     builder_level: episode
     plex_search:
-      type: episodes
+      type: episode
       sort_by: audience_rating.desc
       limit: 50
       all:
-        title.is: "Malcolm mittendrin"
-    sort_title: " !AC<<title>>"
+        title.is: Malcolm mittendrin
+    sort_title: '!ACMalcolm mittendrin Top 50'
 
-  # House (Custom due to the german title "Dr. House")
   Dr. House Top 50:
+    summary: Die beliebtesten Folgen von Dr. House, sortiert nach Publikumswertung, dann Kritikerwertung. Meist
+      ein rätselhafter Fall pro Folge, die Rahmenhandlung läuft nebenher.
     collection_order: custom
     builder_level: episode
     plex_search:
-      type: episodes
+      type: episode
       sort_by: audience_rating.desc
       limit: 50
       all:
-        title.is: "Dr. House"
-    sort_title: " !AC<<title>>"    
+        title.is: Dr. House
+    sort_title: '!ACDr. House Top 50'
 
-  # Top XX Collections via template
-  Simpsons Top 100:
-    template: {name: Top Episodes IMDB, limit: 100, title: "The Simpsons"}
+  Love, Death & Robots Top 10:
+    summary: Die beliebtesten Folgen von Love, Death & Robots, sortiert nach Publikumswertung in Plex. Jede
+      Folge ist eine eigene Geschichte, die Auswahl lässt sich ohne Vorwissen schauen.
+    collection_order: custom
+    builder_level: episode
+    plex_search:
+      type: episode
+      sort_by: audience_rating.desc
+      limit: 10
+      all:
+        title.ends: Robots
+    sort_title: '!ACLove, Death & Robots Top 10'
 
-  Family Guy Top 100:
-    template: {name: Top Episodes IMDB, limit: 100, title: "Family Guy"}    
+  Simpsons Top 250 (S05+):
+    summary: Die beliebtesten Folgen der Simpsons ab der fünften Staffel, sortiert nach Publikumswertung, dann
+      Kritikerwertung. Die ersten vier Staffeln sind nicht dabei.
+    collection_order: custom
+    builder_level: episode
+    plex_search:
+      type: episode
+      sort_by:
+      - audience_rating.desc
+      - critic_rating.desc
+      all:
+        title: The Simpsons
+    filters:
+      season_title.regex: (Season|Staffel) (5|6|7|8|9|1[0-9]|[2-9][0-9])$
+    limit: 250
+    collection_mode: hide
+    sort_title: '!ACSimpsons Top 250 (S05+)'
+
+  Family Guy Top 250 (S03-S23):
+    summary: Die beliebtesten Folgen von Family Guy von der dritten bis zur 23. Staffel, sortiert nach Publikumswertung.
+      Die ersten beiden Staffeln sind nicht dabei.
+    sync_mode: sync
+    collection_order: custom
+    builder_level: episode
+    plex_search:
+      type: episode
+      sort_by: audience_rating.desc
+      all:
+        title: Family Guy
+    filters:
+      season_title.regex: (Season|Staffel) (3|4|5|6|7|8|9|1[0-9]|2[0-3])$
+    limit: 250
+    collection_mode: hide
+    sort_title: '!ACFamily Guy Top 250 (S03-S23)'
 
   The Office (US) Top 50:
-    template: {name: Top Episodes IMDB, limit: 50, title: "The Office (US)"} 
+    summary: Die beliebtesten Folgen von The Office (US), sortiert nach Publikumswertung, dann Kritikerwertung.
+      Büroalltag bei Dunder Mifflin, die meisten Folgen funktionieren auch einzeln.
+    template:
+      name: Top Rated Episodes
+      show_title: The Office (US)
+      limit: 50
 
-  How I Met Your Mother Top 50:
-    template: {name: Top Episodes IMDB, limit: 50, title: "How I Met Your Mother"}   
+  How I Met Your Mother Top 75:
+    summary: Die beliebtesten Folgen von How I Met Your Mother, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Die meisten Folgen funktionieren einzeln, auch wenn die Rahmenhandlung mitläuft.
+    template:
+      name: Top Rated Episodes
+      show_title: How I Met Your Mother
+      limit: 75
 
   Two and a Half Men Top 50:
-    template: {name: Top Episodes IMDB, limit: 50, title: "Two and a Half Men"}     
+    summary: Die beliebtesten Folgen von Two and a Half Men, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Sitcom-Folgen mit klarer Pointe, die auch ohne Zusammenhang funktionieren.
+    template:
+      name: Top Rated Episodes
+      show_title: Two and a Half Men
+      limit: 50
 
-  Black Mirror Top 5:
-    template: {name: Top Episodes IMDB, limit: 5, title: "Black Mirror"}     
+  Black Mirror Top 15:
+    summary: Die beliebtesten Folgen von Black Mirror, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Jede Folge erzählt eine eigene Geschichte, die Auswahl lässt sich ohne Vorwissen schauen.
+    template:
+      name: Top Rated Episodes
+      show_title: Black Mirror
+      limit: 15
 
   Phineas and Ferb Top 25:
-    template: {name: Top Episodes IMDB, limit: 25, title: "Phineas and Ferb"}
+    summary: Die beliebtesten Folgen von Phineas und Ferb, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Jeder Sommertag ein neues Großprojekt der Brüder, jede Folge in sich abgeschlossen.
+    template:
+      name: Top Rated Episodes
+      show_title: Phineas and Ferb
+      limit: 25
 
   South Park Top 50:
-    template: {name: Top Episodes IMDB, limit: 50, title: "South Park"}
+    summary: Die beliebtesten Folgen von South Park, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Satire aus der Kleinstadt in Colorado, einige Folgen gehören zu mehrteiligen Geschichten.
+    template:
+      name: Top Rated Episodes
+      show_title: South Park
+      limit: 50
 
   Rick and Morty Top 25:
-    template: {name: Top Episodes IMDB, limit: 25, title: "Rick and Morty"}   
+    summary: Die beliebtesten Folgen von Rick and Morty, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Abenteuer quer durch Dimensionen, meist abgeschlossen, manche knüpfen an die Rahmenhandlung an.
+    template:
+      name: Top Rated Episodes
+      show_title: Rick and Morty
+      limit: 25
 
-  # iCarly (2007)
   iCarly Top 30:
-    template: {name: Custom iCarly, limit: 30, title: "iCarly"}        
+    summary: Die beliebtesten Folgen von iCarly aus der Originalserie, sortiert nach Publikumswertung, dann
+      Kritikerwertung. Das Revival ist nicht enthalten.
+    template:
+      name: Top Rated Episodes
+      show_title: iCarly
+      limit: 30
+      year_lt: 2015
 
+  The Big Bang Theory Top 50:
+    summary: Die beliebtesten Folgen von The Big Bang Theory, sortiert nach Publikumswertung, dann Kritikerwertung.
+      Physiker, Comics und Nachbarschaft, fast jede Folge funktioniert für sich.
+    template:
+      name: Top Rated Episodes
+      show_title: The Big Bang Theory
+      limit: 50
+
+  Futurama Top 50:
+    summary: Die beliebtesten Folgen von Futurama, sortiert nach Publikumswertung, dann Kritikerwertung. Science-Fiction-Comedy
+      im 31. Jahrhundert, die meisten Folgen stehen für sich.
+    template:
+      name: Top Rated Episodes
+      show_title: Futurama
+      limit: 50

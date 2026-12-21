@@ -1,52 +1,12 @@
-##############################################################################
-#                            Universe Collections                            #
-#                 Created by Yozora, Bullmoose20, & Sohjiro                  #
-#                              Edited by nichtlegacy                         #
-##############################################################################
-
+# Adapted from Kometa defaults by Yozora, Bullmoose20 and Sohjiro. See THIRD_PARTY_NOTICES.md.
 external_templates:
-  default: templates
-  template_variables:
-    collection_section: "040"
-
-templates:
-  universe:
-    conditionals:
-      mdblist_list:
-        conditions:
-          - trakt_list_<<key>>.exists: false
-            imdb_list_<<key>>.exists: false
-            mdblist_list_<<key>>.exists: false
-            value: <<mdblist_url>>
-      trakt_list:
-        conditions:
-          - trakt_list_<<key>>.exists: false
-            imdb_list_<<key>>.exists: false
-            mdblist_list_<<key>>.exists: false
-            value: <<trakt_url>>
-    default:
-      mdblist_list_<<key>>: <<mdblist_list>>
-      trakt_list_<<key>>: <<trakt_list>>
-      name_mapping_<<key>>: <<name_mapping>>
-      minimum_items: 2
-    optional:
-      - name_mapping
-      - trakt_list_<<key>>
-      - imdb_list_<<key>>
-      - mdblist_url
-      - trakt_url
-    minimum_items: <<minimum_items>>
-    name_mapping: <<name_mapping_<<key>>>>
-    imdb_list: <<imdb_list_<<key>>>>
-    trakt_list: <<trakt_list_<<key>>>>
-    mdblist_list: <<mdblist_list_<<key>>>>
+  file: /config/templates/universe.yml
 
 dynamic_collections:
   Universe Collections:
     type: custom
     data:
       avp: Alien / Predator
-      dca: DC Animated Universe
       dcu: DC Extended Universe
       fast: Fast & Furious
       marvel: In Association With Marvel
@@ -62,7 +22,7 @@ dynamic_collections:
       jbond: James Bond
       terminator: Terminator
       spider: Spider-Verse
-      monster: MonsterVerse
+      monster: Godzilla & MonsterVerse
       resi: Resident Evil
       sman: Superman
       batm: Batman
@@ -73,6 +33,7 @@ dynamic_collections:
       saw: Saw
       jckass: Jackass
       chchong: Cheech & Chong
+      wg: Wallace & Gromit
       friday: Freddy & Jason Universe
       askew: Jay & Silent Bob
       prge: The Purge
@@ -97,80 +58,338 @@ dynamic_collections:
       texaschainsaw: Texas Chainsaw Massacre
       apie: American Pie
       wturn: Wrong Turn
-      ## Shows
+      muppets: The Muppets
+      spark: South Park
+      pactivity: Paranormal Activity
+      insidious: Insidious Universe
+      avatar: Avatar Universe
+      dune: Dune Universe
+      narnia: The Chronicles of Narnia
+      landbeforetime: In einem Land vor unserer Zeit
+      onepiece: One Piece
+      conan: Detektiv Conan
+      evilbong: Evil Bong
+      hellraiser: Hellraiser
+      asterix: Asterix & Obelix
+      tremors: Tremors
+      mummy: Die Mumie & The Scorpion King
+      shrek: Shrek & Der gestiefelte Kater
+      despicable: Ich – Einfach unverbesserlich & Minions
+      romero: George A. Romero's Dead
+      umonsters: Universal Monsters
       wdead: The Walking Dead Universe
-    template:
-      - universe
-      - arr
-      - custom
-      - shared
+    template: universe
     template_variables:
-      allowed_libraries:
-        avp: movie
-        wizard: movie
-        fast: movie
-        rocky: movie
-        mummy: movie
-      # check1
-      trakt_url:
-        marvel: https://trakt.tv/users/vancityguy/lists/in-association-with-marvel?sort=title,asc
-        mcu: https://trakt.tv/users/donxy/lists/marvel-cinematic-universe
-        avp: https://trakt.tv/users/fs-corrupt/lists/alien-predator-timeline?sort=rank,asc
-        trek: https://trakt.tv/users/jmfslayer/lists/star-trek-chronology-updated?sort=rank,asc
-        middle: https://trakt.tv/users/oya-kesh/lists/middle-earth
-        star: https://trakt.tv/users/nichtlegacy/lists/star-wars-universe?sort=watched,desc #Everything in library, Shows + Movies + Family Guy + Robot Chicken + Project 4KXX
-        pokemon: https://trakt.tv/users/yoru14/lists/pokemon?sort=released,desc
-        wizard: https://trakt.tv/users/mcawesomevilles/lists/wizarding-world-chronological-order?sort=rank,asc
-        mimpossible: https://trakt.tv/lists/official/mission-impossible-collection?sort=rank,asc
-        terminator: https://trakt.tv/lists/official/the-terminator-collection?sort=rank,asc
-        spider: https://trakt.tv/users/rzepkowski/lists/spider-man-movies?sort=rank,asc
-        monster: https://trakt.tv/users/journey-over/lists/the-monsterverse?sort=rank,asc
-        resi: https://trakt.tv/users/krissykk/lists/resident-evil-collection?sort=rank,desc
-        sman: https://trakt.tv/users/rzepkowski/lists/superman-movies?sort=rank,asc
-        batm: https://trakt.tv/users/rzepkowski/lists/batman-movies?sort=rank,asc
-        pirate: https://trakt.tv/users/rzepkowski/lists/pirates-of-the-caribbean-movies?sort=rank,asc
-        indi: https://trakt.tv/lists/official/indiana-jones-collection?sort=rank,asc
-        apes: https://trakt.tv/users/bruinschris/lists/planet-of-the-apes?sort=rank,asc
-        hween: https://trakt.tv/users/rzepkowski/lists/halloween-movies?sort=rank,asc
-        saw: https://trakt.tv/users/rzepkowski/lists/saw-movies?sort=rank,asc
-        jckass: https://trakt.tv/users/behead974/lists/jackass?sort=rank,asc
-        chchong: https://trakt.tv/users/siskourso/lists/cheech-chong?sort=released,desc
-        friday: https://trakt.tv/users/rzepkowski/lists/friday-the-13th-and-a-nightmare-on-elm-street-movies?sort=rank,asc
-        askew: https://trakt.tv/users/wikid82/lists/the-view-askewniverse?sort=released,desc
-        prge: https://trakt.tv/users/rzepkowski/lists/the-purge-movies?sort=rank,asc
-        cornet: https://trakt.tv/lists/official/three-flavours-cornetto-trilogy-db5dc796-e810-4a5c-b6f9-2c43fddb9feb?sort=rank,asc
-        tformers: https://trakt.tv/users/strangerer/lists/transformers?sort=released,desc
-        scream: https://trakt.tv/lists/official/scream-collection?sort=rank,asc
-        scarymovie: https://trakt.tv/users/jmpichardo/lists/scary-movie?sort=released,desc
-        jpark: https://trakt.tv/lists/official/jurassic-park-collection?sort=rank,asc
-        dhard: https://trakt.tv/users/dinkysniff/lists/collection-the-die-hard-series?sort=released,desc
-        bfuture: https://trakt.tv/lists/official/back-to-the-future-collection?sort=rank,asc
-        rambo: https://trakt.tv/users/arachn0id/lists/rambo?sort=released,desc
-        mblack: https://trakt.tv/users/rzepkowski/lists/men-in-black-movies?sort=rank,asc
-        fdestination: https://trakt.tv/lists/official/final-destination-collection?sort=rank,asc
-        hgames: https://trakt.tv/lists/official/the-hunger-games-collection?sort=rank,asc
-        jwick: https://trakt.tv/lists/official/john-wick-collection?sort=rank,asc
-        matrix: https://trakt.tv/lists/official/the-matrix-collection?sort=rank,asc
-        conjurig: https://trakt.tv/users/arachn0id/lists/the-conjuring-universe?sort=released,desc
-        ghostbusters: https://trakt.tv/users/rzepkowski/lists/ghostbusters-movies?sort=rank,asc
-        bourne: https://trakt.tv/lists/official/the-bourne-collection?sort=rank,asc
-        mmax: https://trakt.tv/lists/official/mad-max-collection?sort=rank,asc
-        chucky: https://trakt.tv/users/rzepkowski/lists/child-s-play-movies?sort=rank,asc
-        texaschainsaw: https://trakt.tv/users/rzepkowski/lists/the-texas-chainsaw-massacre-movies?sort=rank,asc    
-        apie: https://trakt.tv/users/elieser49ers/lists/american-pie-franchise-chronological-order?sort=rank,asc
-        wturn: https://trakt.tv/users/bruinschris/lists/wrong-turn-1-7?sort=rank,asc
-        ## Shows
-        wdead: https://trakt.tv/users/fs-corrupt/lists/the-walking-dead-universe?sort=rank,asc
-      # check2
+      collection_order:
+        default: custom
+        spider: release
+        batm: release
+        wg: release
+        friday: release
+        apie: release
+        dune: release
+        hellraiser: release
+        asterix: release
+        tremors: release
+        mummy: release
+        shrek: release
+        despicable: release
+        romero: release
+        umonsters: release
+        monster: release
+      tmdb_coll:
+        hellraiser: 8917
+        asterix:
+        - 2396
+        - 94039
+        tremors: 91799
+        mummy:
+        - 1733
+        - 116669
+        shrek:
+        - 2150
+        - 94602
+        despicable:
+        - 86066
+        - 544669
+        romero: 261590
+        umonsters:
+        - 218406
+        - 221539
+        - 259027
+        - 259401
+        - 221537
+        - 221544
+        monster:
+        - 374509
+        - 374511
+        - 374512
+        - 535790
+        - 1474814
+      tmdb_mov:
+        romero:
+        - 13025
+        - 29426
+        monster: 315011
+      filter_title_not:
+        dune:
+        - Jodorowsky's Dune
+        onepiece:
+        - The One Piece Podcast Goes To Japan
+        - Dream 9 Toriko x One Piece x Dragon Ball Z Super Collaboration Special!!
+      tmdb_url:
+        marvel: https://www.themoviedb.org/list/8712410
+        mcu: https://www.themoviedb.org/list/8712414
+        avp: https://www.themoviedb.org/list/8712380
+        trek: https://www.themoviedb.org/list/8712442
+        middle: https://www.themoviedb.org/list/8712417
+        star: https://www.themoviedb.org/list/8712438
+        pokemon: https://www.themoviedb.org/list/8712427
+        wizard: https://www.themoviedb.org/list/8712445
+        mimpossible: https://www.themoviedb.org/list/8712418
+        terminator: https://www.themoviedb.org/list/8712439
+        spider: https://www.themoviedb.org/list/8712436
+        monster: https://www.themoviedb.org/list/8712420
+        resi: https://www.themoviedb.org/list/8712430
+        sman: https://www.themoviedb.org/list/8712434
+        batm: https://www.themoviedb.org/list/8712381
+        pirate: https://www.themoviedb.org/list/8712426
+        indi: https://www.themoviedb.org/list/8712403
+        apes: https://www.themoviedb.org/list/8712374
+        hween: https://www.themoviedb.org/list/8712402
+        saw: https://www.themoviedb.org/list/8712431
+        jckass: https://www.themoviedb.org/list/8712405
+        chchong: https://www.themoviedb.org/list/8712385
+        wg: https://www.themoviedb.org/list/8712444
+        friday: https://www.themoviedb.org/list/8712398
+        askew: https://www.themoviedb.org/list/8712378
+        prge: https://www.themoviedb.org/list/8712428
+        cornet: https://www.themoviedb.org/list/8712389
+        tformers: https://www.themoviedb.org/list/8712441
+        scream: https://www.themoviedb.org/list/8712433
+        scarymovie: https://www.themoviedb.org/list/8712432
+        jpark: https://www.themoviedb.org/list/8712407
+        dhard: https://www.themoviedb.org/list/8712393
+        bfuture: https://www.themoviedb.org/list/8712383
+        rambo: https://www.themoviedb.org/list/8712429
+        mblack: https://www.themoviedb.org/list/8712413
+        fdestination: https://www.themoviedb.org/list/8712397
+        hgames: https://www.themoviedb.org/list/8712401
+        jwick: https://www.themoviedb.org/list/8712408
+        matrix: https://www.themoviedb.org/list/8712412
+        conjurig: https://www.themoviedb.org/list/8712388
+        ghostbusters: https://www.themoviedb.org/list/8712399
+        bourne: https://www.themoviedb.org/list/8712384
+        mmax: https://www.themoviedb.org/list/8712419
+        chucky: https://www.themoviedb.org/list/8712386
+        texaschainsaw: https://www.themoviedb.org/list/8712440
+        apie: https://www.themoviedb.org/list/8712376
+        wturn: https://www.themoviedb.org/list/8712446
+        muppets: https://www.themoviedb.org/list/8712421
+        spark: https://www.themoviedb.org/list/8712435
+        pactivity: https://www.themoviedb.org/list/8712425
+        insidious: https://www.themoviedb.org/list/8712404
+        avatar: https://www.themoviedb.org/list/8712379
+        dune: https://www.themoviedb.org/list/8712394
+        narnia: https://www.themoviedb.org/list/8712422
+        landbeforetime: https://www.themoviedb.org/list/8712409
+        onepiece: https://www.themoviedb.org/list/8712424
+        conan: https://www.themoviedb.org/list/8712387
+        evilbong: https://www.themoviedb.org/list/8712395
+        wdead: https://www.themoviedb.org/list/8712443
+        dcu: https://www.themoviedb.org/list/8712391
+        fast: https://www.themoviedb.org/list/8712396
+        xmen: https://www.themoviedb.org/list/8712447
       mdblist_url:
-        arrow: https://mdblist.com/lists/k0meta/external/15113
-        dca: https://mdblist.com/lists/k0meta/external/15405
-        dcu: https://mdblist.com/lists/k0meta/external/15107
-        fast: https://mdblist.com/lists/k0meta/external/9246
-        mummy: https://mdblist.com/lists/k0meta/external/9249
         rocky: https://mdblist.com/lists/k0meta/external/9248
-        xmen: https://mdblist.com/lists/k0meta/external/9244
         jbond: https://mdblist.com/lists/hdlists/james-bond-movies
-      # check3
-      image:
-        default: universe/<<key>>
+      summary:
+        avp: 'Zwei Science-Fiction-Reihen im selben Gruselkosmos: der Xenomorph, der Menschen in engen Raumschiffen
+          jagt, und der Predator, ein außerirdischer Jäger, der sich Menschen als Beute sucht. Dazu Filme,
+          in denen beide aufeinandertreffen.'
+        dcu: 'Superhelden aus dem Verlag DC auf der Leinwand: Superman, Batman, Wonder Woman, Aquaman und die
+          Justice League. Die Verfilmungen reichen vom Comic-Pathos der Siebziger bis zu düsteren, ernsten
+          Großstadtmythen.'
+        fast: Aus illegalen Straßenrennen in Los Angeles wurde eine Reihe um eine Crew, die sich Familie nennt,
+          und ihre Raubzüge, Spionageaufträge und Rettungsaktionen. Die Autostunts werden mit jedem Teil größer
+          und unwahrscheinlicher.
+        marvel: 'Marvel-Figuren in Filmen, die nicht zum Marvel Cinematic Universe gehören: X-Men, Spider-Man,
+          Fantastic Four, Blade, Daredevil und Hulk. Entstanden bei anderen Studios, meist vor dem heutigen
+          Marvel-Kino.'
+        mcu: 'Superheldenfilme, die in einer gemeinsamen Welt spielen: Einzelabenteuer und Teamfilme greifen
+          ineinander, Figuren tauchen in fremden Handlungen auf. In Reihenfolge der Veröffentlichung sieht
+          man, wie die Erzählstränge zusammenwachsen.'
+        middle: 'Tolkiens Mittelerde in zwei Filmreihen: die Reise zum Schicksalsberg und, Jahrzehnte früher,
+          Bilbos Weg zum Einsamen Berg. Beide beginnen im Auenland mit einem Hobbit, der lieber zu Hause geblieben
+          wäre.'
+        rocky: 'Der Außenseiter Rocky Balboa und später Adonis Creed, den er trainiert: Boxdramen, in denen
+          es weniger um den Titel geht als um Training, Herkunft und Familie. Der Sport ist der Rahmen, erzählt
+          wird eine Aufsteigergeschichte.'
+        trek: Besatzungen der Sternenflotte, die im All fremde Welten erforschen und Kontakt mit neuen Zivilisationen
+          suchen. Science-Fiction mit optimistischem Blick, in der Diplomatie, Wissenschaft und moralische
+          Dilemmata oft wichtiger sind als der Kampf.
+        star: Eine Galaxie, in der Jedi und Sith um die Macht ringen und eine Rebellion gegen ein Imperium
+          antritt. Märchenstoff mit Raumschiffen, Laserschwertern und Wüstenplaneten, der von Heldenreisen,
+          Familie und Versuchung handelt.
+        pokemon: Ein Trainer reist mit seinem Pikachu durch eine Welt, in der Taschenmonster gefangen, trainiert
+          und im Kampf gegeneinander eingesetzt werden. Die Filme erzählen Abenteuer um einzelne Pokémon, alte
+          Legenden und Freundschaft.
+        wizard: 'Die Zaubererwelt nach Rowling: ein Internat für Magie, ein dunkler Zauberer, der zurückkehrt,
+          und Jahrzehnte früher ein Magizoologe in New York. Der Ton beginnt wie ein Kinderbuch und wird mit
+          den Gegnern zunehmend düsterer.'
+        xmen: Mutanten, die mit besonderen Kräften geboren werden und in einer Gesellschaft leben, die sie
+          fürchtet. Die Reihe erzählt von Außenseitern, Vorurteilen und zwei Anführern, die sehr verschiedene
+          Antworten darauf haben.
+        mimpossible: Ein Agententeam der IMF bekommt Aufträge, von denen die Regierung im Zweifel nichts wissen
+          will. Verkleidungen, Technik und Stunts, die Tom Cruise meist selbst ausführt, prägen die Reihe.
+        jbond: Ein britischer Geheimagent mit Lizenz zum Töten, Schurken mit Weltherrschaftsplänen und Schauplätze
+          rund um den Globus. Die Reihe wechselt über die Jahrzehnte Hauptdarsteller und Ton, vom augenzwinkernden
+          Spion bis zum verletzlichen Profi.
+        terminator: Maschinen aus einer Zukunft, in der künstliche Intelligenz die Menschheit bekämpft, schicken
+          Killer in die Gegenwart, und der Widerstand schickt Beschützer hinterher. Science-Fiction-Action
+          über Schicksal und die Frage, ob sich die Zukunft ändern lässt.
+        spider: 'Spider-Man auf der Leinwand: Peter Parker in mehreren Besetzungen und Verfilmungen, dazu die
+          Animationsfilme mit Miles Morales und Spinnenhelden aus anderen Welten. Ein junger Mann mit Alltagssorgen,
+          der nebenbei seine Stadt beschützt.'
+        monster: 'Riesenmonster aus Japan und ihre amerikanischen Gegenstücke: Godzilla, später auch im Kampf
+          gegen King Kong. Mal Sinnbild für Atomangst und Katastrophe, mal reines Monster-Spektakel mit Städten
+          als Kulisse.'
+        resi: Ein Pharmakonzern, ein Virus, das Menschen in Untote verwandelt, und wenige Überlebende zwischen
+          Labor und Stadt. Die Filme übertragen die Videospielreihe in eine Mischung aus Horror und Action.
+        sman: 'Ein Außerirdischer, der als Journalist Clark Kent unter Menschen lebt und seine Kräfte für sie
+          einsetzt. Die Filme erzählen vom Urbild des Superhelden: Güte als Stärke, aber auch die Last, immer
+          helfen zu können.'
+        batm: 'Ein Milliardär, der Gotham City als maskierter Rächer beschützt, ohne Superkräfte, mit Technik,
+          Detektivarbeit und Angst als Waffe. Die Reihe wechselt Regisseure und Ton: vom Gothic-Märchen über
+          Camp bis zum düsteren Krimi.'
+        pirate: Piraten, verfluchte Schätze und eine Karibik, in der Marine, Handelsgesellschaft und Geisterschiffe
+          mitmischen. Der unberechenbare Captain Jack Sparrow hält die Reihe zusammen, die auf einer Disneyland-Attraktion
+          beruht.
+        indi: 'Ein Archäologieprofessor, der zwischen Hörsaal und Abenteuer pendelt: auf der Jagd nach Relikten,
+          gegen Nazis und andere Schurken, mit Peitsche und Hut. Die Filme sind eine Verbeugung vor den Abenteuerserien
+          früherer Kinotage.'
+        apes: Eine Welt, in der Affen sprechen und herrschen und Menschen die Unterlegenen sind. Science-Fiction
+          mit Gesellschaftskritik, die Macht, Vorurteile und Wissenschaft aus verkehrter Perspektive betrachtet.
+        hween: 'Ein maskierter Killer, der in der Kleinstadt Haddonfield an Halloween Jagd auf Jugendliche
+          macht. Die Reihe hat den Slasher geprägt: langsame Bedrohung, eine schlichte Maske und eine Musik,
+          die man sofort erkennt.'
+        saw: 'Ein Killer sperrt Menschen in ausgeklügelte Fallen und stellt sie vor eine Wahl: sich selbst
+          verletzen oder sterben. Horror mit Rätselcharakter, drastischen Szenen und Rückblenden, die Zusammenhänge
+          erst spät offenlegen.'
+        jckass: Eine Truppe von Freunden, die Stunts, Streiche und schmerzhafte Mutproben filmt, ohne Handlung
+          und ohne Scheu vor Peinlichkeit. Der Humor ist derb und körperlich und stammt aus einer Sendung von
+          MTV.
+        chchong: 'Ein Komikerduo, das in den Siebzigern und Achtzigern die Kifferkomödie prägte: zwei Kumpel,
+          die immer wieder in Ärger geraten. Lose Episoden, Improvisation und ein Humor aus der Gegenkultur.'
+        wg: Ein erfinderischer Käsefreund und sein stummer Hund Gromit, in Knetanimation von Aardman gedreht.
+          Trockener britischer Humor, detailverliebte Apparate und ein Hund, der meist mehr versteht als sein
+          Herr.
+        friday: 'Zwei Slasher-Reihen: Freddy Krueger, der Jugendliche in ihren Träumen angreift, und Jason
+          Voorhees, der am Camp Crystal Lake mordet. Beide treffen in einem gemeinsamen Film aufeinander, dazu
+          Neuverfilmungen.'
+        askew: 'Kevin Smiths gemeinsames Filmuniversum um zwei Dealer, die vor einem Laden herumstehen: Jay
+          redet ununterbrochen, Silent Bob fast nie. Viele Dialoge, Popkultur-Verweise und derber Humor, dazu
+          Nebenfiguren, die von Film zu Film wiederkehren.'
+        prge: Eine Nacht im Jahr, in der in den USA alle Verbrechen straffrei bleiben. Die Reihe nutzt diese
+          Idee als Horror-Szenario und als Kommentar zu Klassenunterschieden und Gewalt.
+        cornet: 'Edgar Wright, Simon Pegg und Nick Frost parodieren drei Genres: Zombiefilm, Polizeifilm und
+          Alieninvasion. Lose verbunden durch wiederkehrende Gags, einen Pub und ein Eis am Stiel.'
+        tformers: 'Außerirdische Roboter, die sich in Fahrzeuge verwandeln, tragen ihren Krieg auf die Erde:
+          Autobots gegen Decepticons. Die Reihe stammt von Spielzeug und Zeichentrick und setzt auf große Effekte
+          und viel Zerstörung.'
+        scream: Ein maskierter Killer ruft an und stellt Fragen zu Horrorfilmen. Die Reihe kennt die Regeln
+          des Slashers, spricht sie aus und spielt damit.
+        scarymovie: 'Die Reihe nimmt Horrorfilme und gerade erfolgreiche Kinohits auseinander: Bekannte Szenen
+          werden nachgestellt und ins Absurde gedreht. Slapstick und derbe Gags in hohem Tempo, eher Masse
+          als feine Pointe.'
+        jpark: Dinosaurier, aus DNA zurückgeholt, und Menschen, die glauben, sie kontrollieren zu können. Abenteuer
+          und Tierhorror mit einer Warnung vor wissenschaftlichem Größenwahn.
+        dhard: 'Ein New Yorker Polizist gerät zur falschen Zeit an den falschen Ort und tritt fast allein gegen
+          Geiselnehmer an. Das Muster: ein abgeschlossener Schauplatz, ein verletzlicher Held im Unterhemd
+          und Sprüche trotz Lebensgefahr.'
+        bfuture: Ein Schüler, ein exzentrischer Wissenschaftler und ein DeLorean, der durch die Zeit reist.
+          Komödie über Zeitparadoxa, Familiengeschichte und die Frage, was passiert, wenn man in die eigene
+          Vergangenheit eingreift.
+        rambo: Ein Vietnam-Veteran, der im Zivilleben nicht Fuß fasst und immer wieder in den Kampf gezogen
+          wird. Die Reihe beginnt als Drama um Kriegstrauma und wird zum Actionkino.
+        mblack: Eine Geheimbehörde regelt das Leben von Außerirdischen auf der Erde, im schwarzen Anzug und
+          mit einem Gerät, das Zeugen vergessen lässt. Science-Fiction-Komödie mit Buddy-Paar und kuriosen
+          Aliens.
+        fdestination: Jugendliche entkommen dem Tod, weil jemand eine Katastrophe vorausahnt, und der Tod holt
+          sich sein Opfer auf Umwegen. Die Reihe baut aus Alltagsgegenständen kunstvolle Unfallketten.
+        hgames: In einer Diktatur müssen Jugendliche aus den Distrikten in einer Fernsehshow gegeneinander
+          antreten. Dystopie über Medien, Ungleichheit und Widerstand, erzählt vor allem aus der Sicht von
+          Katniss Everdeen.
+        jwick: Ein Auftragsmörder im Ruhestand, eine Unterwelt mit eigenen Hotels, Münzen und Regeln. Die Reihe
+          lebt von lang choreografierten Kämpfen, in denen die Kamera dranbleibt und selten schneidet.
+        matrix: Ein Hacker erfährt, dass seine Welt eine Simulation ist, und schließt sich einer Rebellion
+          gegen die Maschinen an. Science-Fiction mit Kung-Fu, Philosophie und Zeitlupen-Kamerafahrten, die
+          das Actionkino der Zeit beeinflusst haben.
+        conjurig: Haunted-House-Horror um die Dämonologen Ed und Lorraine Warren, nach angeblich wahren Fällen,
+          dazu Ableger um die Puppe Annabelle, die Nonne und La Llorona. Wenig Blut, viel Atmosphäre und Schreckmomente.
+        ghostbusters: Ein paar Wissenschaftler gründen in New York ein Unternehmen, das Geister fängt. Komödie
+          mit Science-Fiction-Technik, Protonenstrahlern und einem trockenen Humor, während die Stadt im Chaos
+          versinkt.
+        bourne: Ein Mann ohne Gedächtnis findet heraus, dass er Agent war, und wird von der eigenen Behörde
+          gejagt. Handkamera, Nahkampf und Verfolgungsjagden zu Fuß und im Auto statt Gadgets.
+        mmax: 'Eine Welt nach dem Zusammenbruch, in der Benzin und Wasser knapp sind und Banden die Straßen
+          beherrschen. Ein einsamer Fahrer zieht durch: Action mit echten Autos, aufwendigen Stunts und wenig
+          Dialog.'
+        chucky: Eine Mörderpuppe, in die die Seele eines Serienmörders gefahren ist, und alle, die ihr in die
+          Quere kommen. Horror, der im Lauf der Reihe immer stärker mit schwarzem Humor spielt.
+        texaschainsaw: Eine Familie, die auf einsamen Landstraßen in Texas Reisende überfällt, mit Leatherface
+          und seiner Kettensäge. Roh wirkender Backwoods-Horror, der mehr auf Angst und Atmosphäre als auf
+          Handlung setzt.
+        apie: Vier Freunde an einer Highschool wollen unbedingt ihre Unschuld verlieren. Teenie-Komödie ohne
+          Scheu vor Peinlichkeiten, über Freundschaft und Erwachsenwerden, später mit Klassentreffen und Ablegern.
+        wturn: Wer in den Wäldern West Virginias von der Hauptstraße abbiegt, trifft auf Menschen, die Reisende
+          jagen. Backwoods-Slasher mit Fallen, Verfolgungen und viel Gewalt.
+        muppets: 'Puppen für Kinder und Erwachsene: Kermit, Miss Piggy und die Truppe der Muppet Show, die
+          Filme drehen, singen und im Chaos landen. Humor mit Wortspielen, Musiknummern und Gastauftritten
+          bekannter Stars.'
+        spark: 'Vier Kinder aus einer Kleinstadt in Colorado und ein Humor, der keine Tabus kennt. Die Filme
+          und Specials führen die Satire der Serie weiter: derb, politisch und bewusst grob gezeichnet.'
+        pactivity: 'Found-Footage-Horror: Kameras im Haus zeichnen auf, wie nachts etwas durch die Räume geht.
+          Günstig gedreht, mit langen ruhigen Einstellungen, in denen man auf das nächste Geräusch wartet.'
+        insidious: Ein Kind verliert sich im Schlaf in einer Zwischenwelt, dem Further, und ein Medium soll
+          helfen. Geisterhorror mit Schreckmomenten, in dem das Gespenstische im Alltag einer Familie beginnt.
+        avatar: Der Mond Pandora, auf dem die Na'vi leben und Menschen nach Rohstoffen suchen. Science-Fiction
+          mit Motion-Capture, 3D und Unterwasserwelten, die von Familie und der Verbindung zur Natur erzählt.
+        dune: Frank Herberts Wüstenplanet Arrakis, auf dem das kostbare Spice wächst und mächtige Häuser um
+          die Herrschaft ringen. Mehrfach verfilmt, als Kinofilm, Miniserie und Neuinszenierung.
+        narnia: Geschwister gelangen durch einen Kleiderschrank in ein verzaubertes Land, in dem Tiere sprechen
+          und der Löwe Aslan herrscht. Märchenfantasy nach den Romanen von Lewis über Mut, Treue und Versuchung.
+        landbeforetime: 'Junge Dinosaurier, die in einer Welt voller Gefahren zusammenhalten: Littlefoot, Cera,
+          Ducky, Petrie und Spike. Zeichentrickfilme mit Liedern, einfach erzählt, über Freundschaft und Zusammenhalt.'
+        onepiece: 'Die Kinofilme zum Piratenmanga von Eiichirō Oda: Ruffy und seine Strohhutbande auf der Suche
+          nach Schätzen, Freiheit und dem größten Abenteuer. Eigene Geschichten neben der Serienhandlung.'
+        conan: Ein Oberschüler wird durch ein Gift zum Kind und löst unter falschem Namen Kriminalfälle. Die
+          Filme bringen je einen eigenen Fall mit Rätsel, Verfolgungsjagd und einem großen Finale.
+        evilbong: 'Low-Budget-Horrorkomödien von Charles Band: Eine Bong mit Eigenleben zieht ihre Nutzer in
+          ein Reich voller Gefahren. Trash mit Kifferhumor und Gastauftritten anderer Figuren aus Bands Produktionen.'
+        hellraiser: Ein Rätselwürfel öffnet das Tor zu einer Dimension, aus der Wesen kommen, die Schmerz und
+          Lust nicht trennen. Body-Horror nach Clive Barker, mit Pinhead als bekanntestem Gesicht der Reihe.
+        asterix: Ein gallisches Dorf, das den Römern Widerstand leistet, dank Zaubertrank, Asterix' Schläue
+          und Obelix' Kraft. Comicverfilmungen als Zeichentrick und mit Schauspielern, die Geschichte mit Wortwitz
+          und Prügeleien verbinden.
+        tremors: Riesige Würmer im Boden, die ein Wüstenkaff in Nevada heimsuchen, und Bewohner, die sie mit
+          Hausmitteln und Gewehren bekämpfen. Monsterfilme mit trockenem Humor und einem Western-Ton.
+        mummy: Abenteuer um Fluch, Schatzsuche und untote Pharaonen, gespielt als Mischung aus Actionkomödie
+          und Gruselfilm. Dazu die Ableger um den Scorpion King, einen Krieger, der als Sandalenabenteuer erzählt
+          wird.
+        shrek: Ein mürrischer Oger in einem Märchenreich, in dem bekannte Figuren ständig auf ihre eigenen
+          Geschichten anspielen. Animationsfilme, die Märchenklischees parodieren, mit dem gestiefelten Kater
+          als Nebenfigur und später mit eigenen Abenteuern.
+        despicable: Ein Superschurke, der drei Waisenmädchen adoptiert, und gelbe Helfer, die in eigener Sprache
+          plappern und Chaos stiften. Animationskomödien mit Slapstick, die später auch den Minions eigene
+          Filme geben.
+        romero: 'George A. Romeros Zombiefilme, die das Genre geprägt haben: Untote greifen an, und die Überlebenden
+          werden einander fast gefährlicher als die Zombies. Horror mit Gesellschaftskritik an Konsum, Militär,
+          Klassen und Medien.'
+        umonsters: 'Die Horrorfiguren des Hollywood-Studios Universal ab den 1930er-Jahren: Frankenstein, Dracula,
+          der Wolfsmensch, die Mumie, der Unsichtbare und das Wesen aus dem Amazonas. Schwarz-Weiß-Gruselkino,
+          das viele Monsterbilder der Popkultur festlegte.'
+        wdead: Eine Zombie-Apokalypse, in der die Untoten fast zur Kulisse werden und die Entscheidungen der
+          Überlebenden im Mittelpunkt stehen. Serien rund um The Walking Dead und Ableger zu einzelnen Figuren
+          und Schauplätzen.
+    title_format: <<key_name>>

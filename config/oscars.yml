@@ -1,10 +1,4 @@
-##############################################################################
-#                    Academy Awards (Oscars) Collections                     #
-#                 Created by Yozora, Bullmoose20, & Sohjiro                  #
-#          EDITING THIS FILE MAY CAUSE PULLING NEW UPDATES TO FAIL           #
-#            https://kometa.wiki/en/latest/defaults/award/oscars             #
-##############################################################################
-
+# Adapted from Kometa defaults by Yozora, Bullmoose20 and Sohjiro. See THIRD_PARTY_NOTICES.md.
 external_templates:
   default: templates
   template_variables:
@@ -12,62 +6,48 @@ external_templates:
 
 collections:
   Oscars Best Picture Winners:
-    variables:
-      key: best_picture
-    template:
-      - name: shared
-        sort: Oscars !1
-        allowed_libraries: movie
-        image: award/oscars/best_picture_winner
-        translation_key: oscars_picture
-      - name: arr
-      - name: custom
+    summary: Die Filme, die bei den Oscars als bester Film ausgezeichnet wurden. Nicht immer die mutigste Wahl,
+      aber ein guter Blick darauf, was Hollywood in welchem Jahr für großes Kino hielt.
     imdb_award:
       event_id: ev0000003
       event_year: all
       category_filter:
-        - best motion picture of the year
-        - best picture
-        - best picture, production
-        - best picture, unique and artistic production
+      - best motion picture of the year
+      - best picture
+      - best picture, production
+      - best picture, unique and artistic production
       winning: true
+    collection_order: release
+    sync_mode: sync
 
   Oscars Best Director Winners:
-    variables:
-      key: best_director
-    template:
-      - name: shared
-        sort: Oscars !2
-        allowed_libraries: movie
-        image: award/oscars/best_director_winner
-        translation_key: oscars_director
-      - name: arr
-      - name: custom
+    summary: Die Filme, für die bei den Oscars der Regiepreis vergeben wurde. Die Liste zeigt, wessen Inszenierung
+      die Academy in welchem Jahr am meisten überzeugte.
     imdb_award:
       event_id: ev0000003
       event_year: all
       category_filter:
-        - best achievement in directing
-        - best director
-        - best director, comedy picture
-        - best director, dramatic picture
+      - best achievement in directing
+      - best director
+      - best director, comedy picture
+      - best director, dramatic picture
       winning: true
+    collection_order: release
+    sync_mode: sync
 
 dynamic_collections:
   Oscars Winners Awards:
     type: imdb_awards
-    sync: true
     data:
       event_id: ev0000003
       starting: latest-4
       ending: latest
     title_format: Oscars Winners <<key_name>>
     template:
-      - use_year_collections
-      - imdb_award
-      - shared
-      - arr
-      - custom
+    - Oscars Year Summary
+    - use_year_collections
+    - imdb_award
+    - shared
     template_variables:
       winning:
         default: true
@@ -81,3 +61,8 @@ dynamic_collections:
         default: oscars_year
       dynamic:
         default: true
+
+templates:
+  Oscars Year Summary:
+    summary: 'Die Gewinner der Oscar-Verleihung <<key_name>>: alle Filme, die dort in irgendeiner Kategorie
+      ausgezeichnet wurden, nicht nur der beste Film.'

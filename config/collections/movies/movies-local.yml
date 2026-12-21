@@ -1,0 +1,9 @@
+collections:
+  Letterboxd Fan Favorites:
+    sort_title: '!C Letterboxd Fan Favorites'
+    summary: Auf Letterboxd kann jedes Mitglied vier Lieblingsfilme im Profil zeigen. Die Reihenfolge richtet
+      sich danach, wie oft ein Film zu diesen vier gehört.
+    tmdb_list: https://www.themoviedb.org/list/8730415
+    sync_mode: sync
+    collection_mode: hide
+    collection_order: custom

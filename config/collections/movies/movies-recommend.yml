@@ -1,0 +1,43 @@
+templates:
+  Special Genre:
+    sort_title: '!030 <<collection_name>>'
+    collection_mode: hide
+    sync_mode: sync
+    collection_order: alpha
+    minimum_items: 3
+
+collections:
+  Top 10 Netflix Movies of today in Germany:
+    template:
+      name: Special Genre
+    mdblist_list: https://mdblist.com/lists/fs-corrupt/top-10-netflix-movies-of-today-in-germany
+    summary: Die Filme, die heute in Deutschland bei Netflix am meisten geschaut werden, nach einer MDBList-Liste.
+      Sie wechselt täglich.
+
+  Top 10 Disney Movies of today in Germany:
+    template:
+      name: Special Genre
+    mdblist_list: https://mdblist.com/lists/fs-corrupt/top-10-disney-movies-of-today-in-germany
+    summary: Die Filme, die heute in Deutschland bei Disney+ am meisten geschaut werden, nach einer MDBList-Liste.
+      Sie wechselt täglich.
+
+  Top 10 Amazon Prime Movies of today in Germany:
+    template:
+      name: Special Genre
+    mdblist_list: https://mdblist.com/lists/fs-corrupt/top-10-amazon-prime-movies-of-today-in-germany
+    summary: Die Filme, die heute in Deutschland bei Amazon Prime Video am meisten geschaut werden, nach einer
+      MDBList-Liste. Sie wechselt täglich.
+
+  Top 10 Apple TV Movies of today in Germany:
+    template:
+      name: Special Genre
+    mdblist_list: https://mdblist.com/lists/fs-corrupt/top-10-apple-tv-movies-of-today-in-germany
+    summary: Die Filme, die heute in Deutschland bei Apple TV am meisten geschaut werden, nach einer MDBList-Liste.
+      Sie wechselt täglich.
+
+  Top 10 Pirated Movies of The Week:
+    template:
+      name: Special Genre
+    mdblist_list: https://mdblist.com/lists/linaspurinis/top-10-pirated-movies-of-the-week-50
+    summary: Die Filme, die in dieser Woche in Tauschbörsen am meisten geteilt wurden, nach einer MDBList-Liste.
+      Sie wechselt jede Woche.

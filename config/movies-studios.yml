@@ -1,127 +1,160 @@
-#####################################
-#     Custom Collection Templates   #
-#####################################
 templates:
-  Original:
-    sort_title: "!AAA <<collection_name>>"
-    collection_order: release
-    collection_mode: hide   
-  Studios:
-    sort_title: "!AAB <<collection_name>>"
+  Special Genre:
+    sort_title: '!AAB <<collection_name>>'
     collection_order: release
     collection_mode: hide
 
+  Originals Genre:
+    sort_title: '!AAA <<collection_name>>'
+    collection_order: release
+    collection_mode: hide
+    filters:
+      tmdb_genre.not:
+      - Dokumentarfilm
+      - TV-Film
+      - Documentary
+      - TV Movie
+      tmdb_keyword.not:
+      - stand-up comedy
+      - concert film
+      - concert
+      - concert footage
+      - visual album
+
 collections:
-  # Originals
-  Netflix Originals:
-    template: { name: Original }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/netflix-originals?sort=rank,asc
-    summary: "Feature films by Netflix"   
-    collection_order: alpha 
   Disney+ Originals:
-    template: { name: Original }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/disney-originals?sort=rank,asc
-    summary: "Feature films by Disney+"   
-    collection_order: alpha   
-  AppleTV+ Originals:
-    template: { name: Original }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/appletv-originals?sort=rank,asc
-    summary: "Feature films by AppleTV+"   
-    collection_order: alpha        
-  Amazon Originals:
-    template: { name: Original }
-    trakt_list:
-      - https://trakt.tv/users/k0meta/lists/amazon-originals?sort=rank,asc
-    summary: "Feature films by Amazon"   
-    collection_order: alpha         
-
-  #Studios
-  Pixar Movies:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/draackje/lists/pixar-feature-films?sort=released,desc
-    summary: "Feature films by Pixar AnimationStudios"   
-    collection_order: alpha    
-
-  Walt Disney Pictures Movies:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/addvariety/lists/the-complete-walt-disney-animation-studios-collection?sort=released,asc
-    summary: "Feature films by Walt Disney PicturesStudios"   
+    template:
+      name: Originals Genre
+    tmdb_list: https://www.themoviedb.org/list/8712242
+    summary: Filme, die direkt für Disney+ entstanden sind oder dort exklusiv laufen. Der Dienst gehört zu
+      Disney und setzt auf Familienfilme, Animation und Ableger der eigenen Marken wie Marvel und Star Wars.
     collection_order: alpha
 
-  Disney Live-Action Remakes:  
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/aaron713/lists/disney-live-action-adaptations-and-remakes-of-disney-animated-films?sort=rank,asc
-    summary: "Disney Live-Action Remakes"   
-    collection_order: alpha  
+  AppleTV+ Originals:
+    template:
+      name: Originals Genre
+    tmdb_list: https://www.themoviedb.org/list/8712243
+    summary: Filme, die Apple für den eigenen Streamingdienst produziert oder finanziert hat. Das Programm
+      setzt auf bekannte Namen vor und hinter der Kamera und reicht von Drama bis Action.
+    collection_order: alpha
+
+  Amazon Originals:
+    template:
+      name: Originals Genre
+    tmdb_list: https://www.themoviedb.org/list/8712244
+    summary: Filme, die Amazon für Prime Video produziert oder exklusiv zeigt. Von Komödien über Thriller bis
+      zu größeren Genreproduktionen, oft mit bekannter Besetzung.
+    collection_order: alpha
+
+  Pixar Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712234
+    summary: Animationsfilme von Pixar, dem Studio, das mit Toy Story den ersten abendfüllenden Computeranimationsfilm
+      herausbrachte. Die Filme erzählen für Kinder und Erwachsene zugleich, oft über Freundschaft, Verlust
+      und Erwachsenwerden.
+    collection_order: alpha
+
+  Walt Disney Pictures Movies:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712238
+    summary: 'Filme von Walt Disney Pictures, dem Spielfilmstudio des Disney-Konzerns: Zeichentrickklassiker,
+      Realfilme und Familienabenteuer. Märchen, Musik und sprechende Tiere ziehen sich durchs Programm.'
+    collection_order: alpha
+
+  Disney Live-Action Remakes:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712246
+    summary: Neuverfilmungen von Disneys Zeichentrickklassikern mit echten Darstellern oder fotorealistischer
+      Computeranimation. Bekannte Geschichten, oft um neue Szenen und Lieder erweitert.
+    collection_order: alpha
 
   Dreamworks Movies:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/draackje/lists/dreamworks-feature-films?sort=released,desc
-    summary: "Feature films by Dreamworks Animation."   
-    collection_order: alpha    
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712235
+    summary: Animationsfilme von DreamWorks Animation, dem Studio hinter Shrek, Kung Fu Panda und Drachenzähmen
+      leicht gemacht. Frecher, popkultureller Humor und eine Vorliebe, Märchen und Actionfilme zu parodieren.
+    collection_order: alpha
 
   A24 Movies:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/fidel-cb/lists/a24-movies-and-tv-shows?sort=released,asc
-    summary: "Movies, TV Shows and Documentaries that A24 has produced/distributed."   
-    collection_order: alpha  
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712201
+    sync_mode: sync
+    summary: 'Filme des US-Verleihs A24: eigenwilliger Horror, kleine Dramen und Genrefilme, die nicht ins
+      übliche Studioschema passen. Viele Regiehandschriften, wenig Formel.'
+    collection_order: alpha
 
   Sony Pictures Animation:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/donxy/lists/sony-pictures-animation?sort=released,desc
-      - https://trakt.tv/users/oneluckydad/lists/sony-pictures-animation?sort=released,asc     
-    summary: "Movies, TV Shows and Documentaries that Sony Pictures Animation has produced."   
-    collection_order: alpha   
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712236
+    summary: Animation von Sony Pictures Animation, dem Studio hinter den Spider-Verse-Filmen, Hotel Transsilvanien
+      und Die Mitchells gegen die Maschinen. Auffällig ist der Mut zu eigenen Bildstilen, die näher an Comic
+      und Zeichnung liegen als an Hochglanz.
+    collection_order: alpha
 
-  Paramount PicturesStudios:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/boleg/lists/paramount-movies-2015-2023?sort=rank,asc
+  Paramount Pictures Studios:
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712240
     imdb_list:
-      - https://www.imdb.com/list/ls029950709/     
-    summary: "Feature films by Paramount PicturesStudios"   
+    - ls029950709
+    summary: Filme von Paramount Pictures, einem der ältesten Hollywoodstudios. Das Programm reicht vom Klassiker
+      über Action-Reihen bis zur Komödie.
     collection_order: alpha
 
   Universal Pictures:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/max-blade/lists/film-animation-classique-universal-pictures
-    summary: "Feature films by Universal Pictures"   
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712241
+    summary: Filme von Universal Pictures, einem der ältesten Hollywoodstudios. Von den klassischen Monsterfilmen
+      bis zu Blockbustern, Komödien und Animationsreihen.
     collection_order: alpha
 
   Warner Bros. Pictures:
-    template: { name: Studios }
+    template:
+      name: Special Genre
     imdb_list:
-      - https://www.imdb.com/list/ls099404144/
-    summary: "Feature films by Warner Bros. Pictures"   
-    collection_order: alpha  
+    - ls099404144
+    summary: Filme von Warner Bros., einem der großen Hollywoodstudios. Das Programm reicht von Gangsterfilmen
+      und Zeichentrick über Fantasy-Reihen bis zu Superheldenfilmen.
+    collection_order: alpha
 
   Studio Ghibli:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/draackje/lists/studio-ghibli-feature-films?sort=released,desc
-    summary: "Feature films by Studio Ghibli"   
-    collection_order: alpha    
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712237
+    summary: Zeichentrickfilme des japanischen Studios Ghibli, mitgegründet von Hayao Miyazaki und Isao Takahata.
+      Handgezeichnet, mit viel Natur und Alltag und Figuren, die nicht in Gut und Böse aufgehen.
+    collection_order: alpha
 
   Blumhouse Productions:
-    template: { name: Studios }
+    template:
+      name: Special Genre
     imdb_list:
-      - https://www.imdb.com/list/ls521124741/
-    summary: "Feature films by Blumhouse Productions"   
-    collection_order: alpha                      
+    - ls521124741
+    summary: 'Filme von Blumhouse Productions, dem Studio von Jason Blum. Das Modell: kleine Budgets, viel
+      Freiheit für die Regie und Horror, der gemessen am Aufwand viel einspielt.'
+    collection_order: alpha
 
   Legendary Pictures:
-    template: { name: Studios }
-    trakt_list:
-      - https://trakt.tv/users/rhwonderful/lists/legendary-pictures?sort=rank,asc
-    summary: "Feature films by Legendary Pictures"   
-    collection_order: alpha    
+    template:
+      name: Special Genre
+    tmdb_list: https://www.themoviedb.org/list/8712239
+    summary: Filme von Legendary Pictures, dem Studio hinter vielen Großproduktionen mit Monstern, Science-Fiction
+      und Fantasy, etwa Godzilla und Dune.
+    collection_order: alpha
+
+  Illumination Entertainment:
+    template:
+      name: Special Genre
+    imdb_list:
+    - ls020637773
+    - ls025893614
+    summary: Animationsfilme von Illumination, dem Studio hinter Ich – Einfach unverbesserlich und den Minions.
+      Schnelle, bunte Komödien mit viel Slapstick für die ganze Familie.
+    collection_order: alpha

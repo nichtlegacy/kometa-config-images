@@ -1,28 +1,14 @@
-##############################################################################
-#                          IMDb Charts Collections                           #
-#                 Created by Yozora, Bullmoose20, & Sohjiro                  #
-#          EDITING THIS FILE MAY CAUSE PULLING NEW UPDATES TO FAIL           #
-#             https://kometa.wiki/en/latest/defaults/chart/imdb              #
-##############################################################################
-
-external_templates:
-  default: templates
-  template_variables:
-    collection_section: "020"
-    image: chart/<<mapping_name_encoded>>
-
+# Adapted from Kometa defaults by Yozora, Bullmoose20 and Sohjiro. See THIRD_PARTY_NOTICES.md.
 templates:
   imdb_chart:
     imdb_chart: <<chart>>_<<library_type>>s
 
 collections:
   IMDb Popular:
-    variables:
-      key: popular
+    summary: Die Titel, die auf IMDb gerade am meisten Aufmerksamkeit bekommen, in der Reihenfolge der Seite.
+      Die Liste ändert sich laufend.
     template:
-      - name: imdb_chart
-        chart: popular
-      - name: shared
-        translation_key: imdb_popular
-      - name: arr
-      - name: custom
+      name: imdb_chart
+      chart: popular
+    sync_mode: sync
+    collection_order: custom

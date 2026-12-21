@@ -2,7 +2,7 @@
 #                            Video Format Overlay                            #
 #                 Created by Yozora, Bullmoose20, & Sohjiro                  #
 #                     Credit to Magic815 for base images                     #
-#          EDITING THIS FILE MAY CAUSE PULLING NEW UPDATES TO FAIL           #
+#                   Adapted from the Kometa overlay defaults                 #
 #        https://kometa.wiki/en/latest/defaults/overlays/video_format        #
 ##############################################################################
 
@@ -48,14 +48,13 @@ templates:
           - key: cam
             value: '(?i)\b(HQ|HD)?CAM\b'
           - key: telesync
-            value: '(?i)\b(TS|HDTS|TELESYNC)\b'       
+            value: '(?i)\b(TS|HDTS|TELESYNC)\b'
     ignore_blank_results: true
     plex_all: true
     filters:
       filepath.regex: <<regex_<<key>>>>
 
 overlays:
-
   REMUX:
     variables: {key: remux, weight: 60}
     template: [name: standard, name: video_format]

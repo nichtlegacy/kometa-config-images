@@ -1,0 +1,34 @@
+templates:
+  frame:
+    plex_all: true
+    filters:
+      filepath.regex: <<regex>>
+    overlay:
+      name: text(<<overlay_name>>)
+      font_size: 48
+      font_color: '#FFFFFF'
+      back_color: '#111827E6'
+      back_radius: 15
+      back_padding: 15
+      horizontal_align: right
+      horizontal_offset: 50
+      vertical_align: top
+      vertical_offset: 50
+      group: quality
+      weight: <<weight>>
+overlays:
+  REMUX:
+    template:
+      name: frame
+      regex: (?i)\bremux\b
+      weight: 60
+  TELESYNC:
+    template:
+      name: frame
+      regex: (?i)\b(TS|HDTS|TELESYNC)\b
+      weight: 9
+  CAM:
+    template:
+      name: frame
+      regex: (?i)\b(HQ|HD)?CAM\b
+      weight: 8

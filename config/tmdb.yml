@@ -1,42 +1,15 @@
-##############################################################################
-#                          TMDb Charts Collections                           #
-#                 Created by Yozora, Bullmoose20, & Sohjiro                  #
-#          EDITING THIS FILE MAY CAUSE PULLING NEW UPDATES TO FAIL           #
-#             https://kometa.wiki/en/latest/defaults/chart/tmdb              #
-##############################################################################
-
-external_templates:
-  default: templates
-  template_variables:
-    collection_section: "020"
-    image: chart/<<mapping_name_encoded>>
-
-templates:
-  tmdb:
-    default:
-      limit: 100
-      limit_<<key>>: <<limit>>
-      chart: <<key>>
-    tmdb_<<chart>>: <<limit_<<key>>>>
-
+# Adapted from Kometa defaults by Yozora, Bullmoose20 and Sohjiro. See THIRD_PARTY_NOTICES.md.
 collections:
   TMDb Popular:
-    variables:
-      key: popular
-    template:
-      - name: tmdb
-      - name: shared
-        translation_key: tmdb_popular
-      - name: arr
-      - name: custom
+    summary: Die Filme, die auf TMDb gerade am beliebtesten sind, nach dem Popularitätswert der Seite. Die
+      Liste ändert sich laufend.
+    tmdb_popular: 100
+    sync_mode: sync
+    collection_order: custom
 
   TMDb Top Rated:
-    variables:
-      key: top
-    template:
-      - name: tmdb
-        chart: top_rated
-      - name: shared
-        translation_key: tmdb_top
-      - name: arr
-      - name: custom
+    summary: Die bestbewerteten Filme auf TMDb, in der Reihenfolge der Seite. Grundlage sind die Wertungen
+      der dortigen Community.
+    tmdb_top_rated: 100
+    sync_mode: sync
+    collection_order: custom

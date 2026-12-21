@@ -1,0 +1,19 @@
+templates:
+  universe:
+    optional:
+    - tmdb_url
+    - mdblist_url
+    - tmdb_coll
+    - tmdb_mov
+    - filter_title_not
+    sort_title: '!040_<<key_name>>'
+    summary: <<summary>>
+    minimum_items: 2
+    sync_mode: sync
+    collection_order: <<collection_order>>
+    tmdb_list: <<tmdb_url>>
+    mdblist_list: <<mdblist_url>>
+    tmdb_collection: <<tmdb_coll>>
+    tmdb_movie: <<tmdb_mov>>
+    filters:
+      title.not: <<filter_title_not>>

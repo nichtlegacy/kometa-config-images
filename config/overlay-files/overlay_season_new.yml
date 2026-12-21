@@ -1,0 +1,17 @@
+overlays:
+  Season with new episodes:
+    builder_level: season
+    plex_search:
+      all:
+        episode_added: 7
+    overlay:
+      name: text(NEUE FOLGEN)
+      font_size: 48
+      font_color: '#FFFFFF'
+      back_color: '#111827E6'
+      back_radius: 15
+      back_padding: 15
+      horizontal_align: center
+      horizontal_offset: 0
+      vertical_align: top
+      vertical_offset: 50

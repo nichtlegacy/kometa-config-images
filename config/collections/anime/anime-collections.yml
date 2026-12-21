@@ -1,0 +1,533 @@
+templates:
+  Chart:
+    sort_title: '!010_<<collection_name>>'
+    sync_mode: sync
+    collection_order: custom
+
+  Theme:
+    sort_title: '!030_<<collection_name>>'
+    sync_mode: sync
+    collection_order: audience_rating.desc
+
+  Genre:
+    sort_title: '!020_<<collection_name>>'
+    sync_mode: sync
+    collection_order: audience_rating.desc
+
+  Universe:
+    sort_title: '!060_<<collection_name>>'
+    sync_mode: sync
+    collection_order: release
+    minimum_items: 2
+    tvdb_show: <<ids>>
+
+  Studio:
+    sort_title: '!040_<<collection_name>>'
+    smart_filter:
+      all:
+        studio: <<value>>
+      sort_by:
+      - audience_rating.desc
+      - title.asc
+
+  Era:
+    sort_title: '!050_<<collection_name>>'
+    smart_filter:
+      all:
+        year.gte: <<start>>
+        year.lte: <<end>>
+      sort_by:
+      - audience_rating.desc
+      - title.asc
+
+collections:
+  Top 100 Anime:
+    template:
+      name: Chart
+    mdblist_list: https://mdblist.com/lists/solo_streaming/myanimelist-top-rated
+    summary: Die bestbewerteten Anime-Serien auf MyAnimeList, in der Reihenfolge von MAL. Grundlage sind die
+      Wertungen der dortigen Community.
+
+  Top Rated Anime:
+    template:
+      name: Chart
+    anilist_top_rated: 200
+    summary: Die bestbewerteten Anime auf AniList, in der Reihenfolge der Seite. Grundlage sind die Wertungen
+      der dortigen Community.
+
+  Trending Anime:
+    template:
+      name: Chart
+    anilist_search:
+      sort_by: trending
+      score.gte: 70
+      popularity.gte: 20000
+      format: tv, short, ona
+      adult: false
+      limit: 50
+    summary: Anime, die gerade auf AniList im Trend liegen, ab 70 Prozent Wertung und 20.000 Zuschauern dort.
+      Die Liste ändert sich laufend.
+
+  Current Season Anime:
+    template:
+      name: Chart
+    anilist_search:
+      season: current
+      sort_by: popular
+      limit: 150
+    summary: Die Anime der laufenden Saison auf AniList, nach Beliebtheit sortiert. Mit jeder neuen Saison
+      wechselt die Auswahl.
+
+  New Episodes This Week:
+    sort_title: '!010_New Episodes This Week'
+    smart_filter:
+      all:
+        episode_air_date: 7
+      sort_by: episode_release.desc
+    summary: Anime mit einer neuen Folge aus den letzten sieben Tagen, die neuesten zuerst. Die Liste aktualisiert
+      sich fortlaufend.
+
+  Genre - Action:
+    summary: Kämpfe, Verfolgungsjagden und Duelle mit Übermenschen, Soldaten oder Kampfkünstlern. Meist geht
+      es um Training, wachsende Gegner und Freundschaften, die im Kampf entstehen.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Action
+      sort_by: popular
+      limit: 300
+
+  Genre - Adventure:
+    summary: Reisen in unbekannte Länder, Schatzsuchen und Entdeckungen. Eine Gruppe zieht los, trifft auf
+      Fremde und Gefahren und kommt anders zurück, als sie aufgebrochen ist.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Adventure
+      sort_by: popular
+      limit: 300
+
+  Genre - Comedy:
+    summary: 'Anime, die auf Gags setzen: überzogene Reaktionen, Missverständnisse und Figuren mit einer einzigen
+      großen Macke. Oft spielt die Komödie in Schule, Alltag oder Fantasywelt.'
+    template:
+      name: Genre
+    anilist_search:
+      genre: Comedy
+      sort_by: popular
+      limit: 300
+
+  Genre - Drama:
+    summary: Anime über Beziehungen, Verlust und Entscheidungen, meist ohne Kämpfe im Mittelpunkt. Gefühle
+      werden langsam aufgebaut, oft mit viel Raum für Schweigen und Alltagsbilder.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Drama
+      sort_by: popular
+      limit: 300
+
+  Genre - Fantasy:
+    summary: Magie, erfundene Welten, Königreiche und Fabelwesen. Meist treffen Figuren auf Regeln, die in
+      der eigenen Welt nicht gelten, und müssen sich darin zurechtfinden.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Fantasy
+      sort_by: popular
+      limit: 300
+
+  Genre - Sci-Fi:
+    summary: 'Raumschiffe, Roboter, Cyberspace und Zukunftsgesellschaften. Die Technik wirft Fragen auf: nach
+      Identität, Krieg, künstlicher Intelligenz und dem, was Menschsein ausmacht.'
+    template:
+      name: Genre
+    anilist_search:
+      genre: Sci-Fi
+      sort_by: popular
+      limit: 300
+
+  Genre - Mystery:
+    summary: Rätsel, Verdachtsmomente und Hinweise, die sich Folge für Folge zusammensetzen. Mal ein Kriminalfall,
+      mal ein unheimliches Geheimnis in einer kleinen Stadt.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Mystery
+      sort_by: popular
+      limit: 300
+
+  Genre - Supernatural:
+    summary: Geister, Dämonen und Kräfte, die es eigentlich nicht geben dürfte. Das Übernatürliche liegt neben
+      dem Alltag, und wer es sieht, wird oft hineingezogen.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Supernatural
+      sort_by: popular
+      limit: 300
+
+  Genre - Horror:
+    summary: Anime, die auf Unbehagen, Blut oder Angst vor dem Unbekannten setzen. Wenig Heldentum, viel Atmosphäre,
+      oft mit einer Bedrohung, die lange im Dunkeln bleibt.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Horror
+      sort_by: popular
+      limit: 300
+
+  Genre - Thriller:
+    summary: Spannung durch Verfolgung, Überwachung und Gegenspieler, die einen Schritt voraus sind. Entscheidungen
+      haben Folgen, und fast niemand sagt ganz die Wahrheit.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Thriller
+      sort_by: popular
+      limit: 300
+
+  Genre - Music:
+    summary: Bands, Orchester, Idols und Instrumente im Mittelpunkt. Die Figuren üben, treten auf und wachsen
+      daran, mit Konzertszenen, in denen die Animation dem Klang folgt.
+    template:
+      name: Genre
+    anilist_search:
+      genre: Music
+      sort_by: popular
+      limit: 300
+
+  Isekai:
+    template:
+      name: Theme
+    anilist_search:
+      tag: Isekai
+      sort_by: popular
+      limit: 300
+    summary: Jemand stirbt, wird beschworen oder fällt in ein Spiel und landet in einer anderen Welt. Oft mit
+      Fantasy-Regeln, Leveln und Fähigkeiten, und mit Wissen aus dem alten Leben als Vorteil.
+
+  Mecha:
+    template:
+      name: Theme
+    anilist_search:
+      genre: Mecha
+      sort_by: popular
+      limit: 300
+    summary: Anime mit riesigen Robotern, die von Piloten gesteuert werden, oft im Krieg, manchmal als Waffe
+      gegen Invasoren. Das Genre reicht von Militärdrama bis zur Familiengeschichte im Cockpit.
+
+  Slice of Life:
+    template:
+      name: Theme
+    anilist_search:
+      genre: Slice of Life
+      sort_by: popular
+      limit: 300
+    summary: 'Alltag ohne große Handlung: Schule, Wohnung, Essen, Freundschaft. Die Folgen leben von kleinen
+      Begebenheiten und davon, dass die Figuren sich nebenbei verändern.'
+
+  Iyashikei:
+    template:
+      name: Theme
+    anilist_search:
+      tag: Iyashikei
+      sort_by: popular
+      limit: 300
+    summary: 'Iyashikei heißt „heilend“: ruhige Anime ohne Druck, mit schönen Landschaften, langsamem Tempo
+      und freundlichen Figuren. Sie sollen entspannen, nicht aufregen.'
+
+  Psychological:
+    template:
+      name: Theme
+    anilist_search:
+      genre: Psychological
+      sort_by: popular
+      limit: 300
+    summary: 'Anime, in denen der Kopf das Schlachtfeld ist: Täuschung, Wahn, Moral und Machtspiele. Die Spannung
+      kommt aus Gedanken und Entscheidungen, selten aus Kämpfen.'
+
+  Sports Anime:
+    template:
+      name: Theme
+    anilist_search:
+      genre: Sports
+      sort_by: popular
+      limit: 300
+    summary: 'Anime um Mannschaften und Einzelkämpfer: Fußball, Volleyball, Basketball, Schach oder Boxen.
+      Es geht um Training, Rivalität und Spiele, die in langen Folgen ausgespielt werden.'
+
+  Romance Anime:
+    template:
+      name: Theme
+    anilist_search:
+      genre: Romance
+      sort_by: popular
+      limit: 300
+    summary: Anime über Verliebtheit, Missverständnisse und die Frage, wer es zuerst ausspricht. Von der Schulkomödie
+      bis zum Erwachsenendrama, oft mit Humor.
+
+  Harem:
+    template:
+      name: Theme
+    anilist_search:
+    - tag: Female Harem
+      min_tag_percent: 60
+      sort_by: popular
+      limit: 300
+    - tag: Male Harem
+      min_tag_percent: 60
+      sort_by: popular
+      limit: 150
+    - tag: Mixed Gender Harem
+      sort_by: popular
+      limit: 50
+    summary: Eine Hauptfigur, die von mehreren potenziellen Partnern umgeben ist. Das Genre spielt mit Missverständnissen
+      und Komik, oft in der Schule oder einer Fantasywelt.
+
+  Short & Bingeable:
+    template:
+      name: Theme
+    anilist_search:
+      format: tv
+      episodes.lte: 13
+      sort_by: score
+      limit: 300
+    summary: Anime, die in einer Staffel zu Ende erzählt werden. Eine abgeschlossene Geschichte, die sich an
+      einem Wochenende durchschauen lässt, ohne dass eine zweite Staffel nötig wäre.
+
+  Studio - Madhouse:
+    summary: Serien von Madhouse, dem Studio hinter Death Note und Hunter × Hunter. Das Programm reicht vom
+      düsteren Thriller bis zum Shōnen-Abenteuer.
+    template:
+      name: Studio
+      value: Madhouse
+
+  Studio - Kyoto Animation:
+    summary: Serien von Kyoto Animation, dem Studio hinter K-On! und Violet Evergarden. Sehr sorgfältig animierte
+      Alltagsszenen und Gesichter, mit Blick für leise Figurenmomente.
+    template:
+      name: Studio
+      value: Kyoto Animation
+
+  Studio - ufotable:
+    summary: Serien von ufotable, dem Studio hinter Fate/Zero und Demon Slayer. Bekannt für aufwendige Kampfszenen,
+      in denen Handzeichnung und Computergrafik ineinander übergehen.
+    template:
+      name: Studio
+      value: ufotable
+
+  Studio - BONES:
+    summary: 'Serien von BONES, dem Studio hinter Fullmetal Alchemist: Brotherhood und My Hero Academia. Actionreiche
+      Abenteuer mit flüssig animierten Kämpfen.'
+    template:
+      name: Studio
+      value: BONES
+
+  Studio - Production I.G:
+    summary: Serien von Production I.G, dem Studio hinter Ghost in the Shell, Haikyu!! und Psycho-Pass. Von
+      Cyberpunk-Thriller bis Sportserie, oft mit düsterem Unterton.
+    template:
+      name: Studio
+      value: Production I.G
+
+  Studio - Sunrise:
+    summary: Serien von Sunrise, dem Studio hinter Gundam, Cowboy Bebop und Code Geass. Schwerpunkt auf Mecha,
+      Science-Fiction und Action mit großen Figurenensembles.
+    template:
+      name: Studio
+      value: SUNRISE
+
+  Studio - Trigger:
+    summary: 'Serien von Trigger, dem Studio hinter Kill la Kill und Cyberpunk: Edgerunners. Überdrehte Farben,
+      harte Linien und viel Tempo.'
+    template:
+      name: Studio
+      value: TRIGGER
+
+  Studio - CloverWorks:
+    summary: Serien von CloverWorks, dem Studio hinter Horimiya, Bocchi the Rock! und The Promised Neverland.
+      Zwischen Komödie, Romanze und Fantasy, mit auffälliger visueller Gestaltung.
+    template:
+      name: Studio
+      value: CloverWorks
+
+  Studio - A-1 Pictures:
+    summary: 'Serien von A-1 Pictures, dem Studio hinter Sword Art Online und Kaguya-sama: Love is War. Breites
+      Programm aus Romanze, Fantasy, Komödie und Drama.'
+    template:
+      name: Studio
+      value: A-1 Pictures
+
+  Studio - Toei Animation:
+    summary: Serien von Toei Animation, einem der ältesten Animationsstudios Japans und Heimat von Dragon Ball,
+      One Piece und Sailor Moon. Lang laufende Serien und Filmreihen, oft für ein jüngeres Publikum.
+    template:
+      name: Studio
+      value: Toei Animation
+
+  Studio - WIT Studio:
+    summary: Serien von WIT Studio, dem Studio hinter den ersten Staffeln von Attack on Titan und hinter Vinland
+      Saga. Düstere, bewegte Actionserien mit aufwendig inszenierten Kämpfen.
+    template:
+      name: Studio
+      value: WIT STUDIO
+
+  Studio - MAPPA:
+    summary: Serien von MAPPA, dem Studio hinter Jujutsu Kaisen und Chainsaw Man. Düstere Action mit harten
+      Kämpfen und kräftigem Bildstil.
+    template:
+      name: Studio
+      value: MAPPA
+
+  Anime Classics (before 2000):
+    summary: Handgezeichnete Zelluloid-Animation, Kinofilme und Fernsehserien aus der Frühzeit des Mediums.
+      Die Ära prägte Mecha, Magical Girls und Weltraumepen und legte den Grundstein für den Anime heute.
+    template:
+      end: 1999
+      name: Era
+      start: 1960
+
+  Anime of the 2000s:
+    summary: Der Wechsel von Zelluloid zu digitaler Animation, dazu Late-Night-Serien und der internationale
+      Durchbruch des Mediums. Viele Shonen-Reihen laufen über Jahre und erscheinen als DVD-Boxen.
+    template:
+      end: 2009
+      name: Era
+      start: 2000
+
+  Anime of the 2010s:
+    summary: Streaming macht Anime weltweit zugänglich. Isekai und Slice of Life werden zu eigenen Strömungen,
+      und Studios erzählen Reihen in vielen kurzen Staffeln.
+    template:
+      end: 2019
+      name: Era
+      start: 2010
+
+  Anime of the 2020s:
+    summary: 'Anime im Streaming-Zeitalter: Simulcasts, Produktionen mit weltweitem Publikum und Serien, die
+      Manga fast in Echtzeit begleiten. Viel Fantasy und Shonen, mit aufwendigen Kampfszenen.'
+    template:
+      end: 2029
+      name: Era
+      start: 2020
+
+  Gundam Universe:
+    summary: Gundam begann als Mecha-Serie um einen jungen Piloten im Krieg zweier Fraktionen. Die Reihe behandelt
+      Krieg als Politik und Menschenbild, nicht als Heldenabenteuer, in vielen Zeitlinien.
+    template:
+      name: Universe
+      ids: 299497, 319976, 80784, 80785, 80675, 403849, 418364
+
+  Dragon Ball Universe:
+    summary: Ein Junge mit Schwanz, Kampfkünste und die Suche nach den Dragon Balls. Aus dem Abenteuer wurde
+      eine Reihe mit immer stärkeren Gegnern, Trainingsbögen und Transformationen.
+    template:
+      name: Universe
+      ids: 76666, 81472
+
+  Naruto Universe:
+    summary: Ein Außenseiter im Ninja-Dorf will Hokage werden und anerkannt sein. Die Reihe verbindet Kampf,
+      Teamarbeit und Freundschaften, mit Ninja-Technik, die sich von Gegner zu Gegner unterscheidet.
+    template:
+      name: Universe
+      ids: 78857, 79824
+
+  Fate Universe:
+    summary: Magier rufen Helden aus Mythos und Geschichte als Diener und treten im Kampf um den Heiligen Gral
+      an. Die Reihe hat Visual-Novel-Wurzeln und erzählt denselben Krieg in mehreren Varianten.
+    template:
+      name: Universe
+      ids: 275798, 278626, 436779
+
+  Fullmetal Alchemist Universe:
+    summary: Zwei Brüder suchen nach einem Weg, ihre Körper zurückzubekommen, in einer Welt, in der Alchemie
+      Gesetzen folgt. Die Geschichte verbindet Abenteuer, Militärpolitik und die Frage nach dem Preis von Wissen.
+    template:
+      name: Universe
+      ids: 75579, 85249
+
+  Hunter x Hunter Universe:
+    summary: 'Ein Junge wird Hunter, um seinen Vater zu finden. In einer Welt voller Prüfungen und Kampfregeln
+      kommt es auf Strategie an: Oft gewinnt, wer die Regeln besser nutzt, nicht, wer stärker ist.'
+    template:
+      name: Universe
+      ids: 79076, 252322
+
+  Steins;Gate Universe:
+    summary: Ein Hobbyforscher entdeckt, dass sich Nachrichten in die Vergangenheit schicken lassen. Die Geschichte
+      entwickelt sich zum Zeitreise-Thriller, in dem jede Änderung Folgen für Freunde hat.
+    template:
+      name: Universe
+      ids: 244061, 339268
+
+  Ghost in the Shell Universe:
+    summary: Cyberpunk in einer Welt, in der Körper und Gedächtnis ersetzbar sind. Eine Spezialeinheit jagt
+      Hacker und Verschwörungen und fragt dabei, was vom Menschen übrig bleibt, wenn das Netz alles verbindet.
+    template:
+      name: Universe
+      ids: 73749, 450475
+
+  Legend of the Galactic Heroes Universe:
+    summary: Zwei Machtblöcke im Raumkrieg, erzählt aus Sicht ihrer Feldherren. Die Reihe konzentriert sich
+      auf Strategie, Politik und die Frage, ob Demokratie oder Monarchie besser mit Macht umgeht.
+    template:
+      name: Universe
+      ids: 81618, 268996, 343237
+
+  Saiki K. Universe:
+    summary: Ein Schüler mit allen übernatürlichen Fähigkeiten will nur ein ruhiges, normales Leben. Die Serie
+      ist eine Comedy aus kurzen Episoden, in der Saiki jedes Chaos im Stillen kommentiert.
+    template:
+      name: Universe
+      ids: 313435, 439228
+
+  Spice and Wolf Universe:
+    summary: Ein reisender Händler trifft eine Wolfsgöttin in Gestalt einer jungen Frau. Zwischen Preisen,
+      Handelsrouten und Wortgefechten entsteht ein Fantasy-Abenteuer, in dem Wirtschaft Spannung erzeugt.
+    template:
+      name: Universe
+      ids: 81178, 417147
+
+  Horimiya Universe:
+    summary: Zwei Schüler, die in der Schule ein anderes Gesicht zeigen als zu Hause, lernen sich besser kennen.
+      Eine leise Liebesgeschichte mit Alltag, Schulfesten und Freundeskreis.
+    template:
+      name: Universe
+      ids: 388593, 436124
+
+  Tatami Galaxy Universe:
+    summary: Ein Student blickt auf seine Uni-Zeit zurück und durchlebt sie in immer neuen Varianten, jedes
+      Mal mit einem anderen Club. Schnelle Dialoge, grafisch eigenwillig, um die Frage, was ein gutes Studium
+      ausmacht.
+    template:
+      name: Universe
+      ids: 140751, 462498
+
+  BanG Dream! Universe:
+    summary: Mädchenbands, die zwischen Schule und Proben ihren eigenen Klang suchen. Die Reihe verbindet Anime
+      mit einem Franchise, in dem Bands tatsächlich Konzerte spielen und Lieder aufnehmen.
+    template:
+      name: Universe
+      ids: 433560, 439765
+
+  Pokémon Universe:
+    summary: Trainer reisen durch Regionen, fangen Taschenmonster und treten in Arenen und Ligen an. Aus dem
+      Videospiel entstanden Serien, Filme und Specials, die über viele Generationen hinweg neue Figuren einführen.
+    template:
+      name: Universe
+      ids: 76703, 72975, 424641, 383905, 273616, 316998, 373770, 409490, 419457, 415119, 431703, 428456, 438096
+
+  Yu-Gi-Oh! Universe:
+    summary: Duelle mit Sammelkarten als Zentrum der Handlung, von den Anfängen als Manga mit Schattenspielen
+      bis zu Ablegern mit neuen Figuren. Strategie, Monster und viel erklärende Regelkunde zwischen den Zügen.
+    template:
+      name: Universe
+      ids: 113561, 76894, 267996, 76113, 84911, 248049, 278975, 327245, 378520, 413549
+
+  Beyblade Universe:
+    summary: 'Teams lassen ihre Kreisel in Arenen gegeneinander antreten. Die Reihe nimmt ihr Spielzeug ernst:
+      Technik, Training und Rivalitäten bestimmen jede Staffel.'
+    template:
+      name: Universe
+      ids: 70799, 387655, 339076, 435020

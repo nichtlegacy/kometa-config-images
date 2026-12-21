@@ -1,64 +1,352 @@
 templates:
   Actor:
-    smart_filter:
-      all:
-        actor: tmdb
-      sort_by: title.asc
+    tmdb_actor: <<person>>
     tmdb_person: <<person>>
-    sort_title: "!201_<<collection_name>>"
-    url_poster: https://theposterdb.com/api/assets/<<poster>>
+    sort_title: '!Z_<<collection_name>>'
     sync_mode: sync
-    summary: <<collection_name>>'s Films
-    collection_mode: hide_items
+    collection_order: alpha
+    collection_mode: hide
 
 collections:
   Denzel Washington:
-    template: {name: Actor, person: 5292, poster: 116380}
+    summary: 'Männer mit Haltung: Polizisten, Anwälte, Soldaten und Gegenspieler mit kalter Ruhe. Washington
+      spielt selten laut, dafür mit Präsenz und genauer Betonung. In „Training Day“ wird derselbe Charme gefährlich.'
+    template:
+      name: Actor
+      person: 5292
+
   Samuel L. Jackson:
-    template: {name: Actor, person: 2231, poster: 48966}
+    summary: 'Vom Auftragskiller in „Pulp Fiction“ bis zu Nick Fury im Marvel-Universum: Jackson spielt Figuren
+      mit Autorität und trockenem Witz. Seine Dialoge haben Rhythmus, mit Tempo, Betonung und gezielt gesetzten
+      Flüchen.'
+    template:
+      name: Actor
+      person: 2231
+
   Morgan Freeman:
-    template: {name: Actor, person: 192, poster: 48939}
+    summary: Eine ruhige, tiefe Stimme, die Erzählern, Mentoren, Richtern und Gefangenen Gewicht gibt. Freeman
+      wirkt in „Die Verurteilten“ wie jemand, der schon alles gesehen hat und trotzdem zuhört.
+    template:
+      name: Actor
+      person: 192
+
   Nicolas Cage:
-    template: {name: Actor, person: 2963, poster: 116368}
+    summary: 'Zwischen Actionfilm, Drama und überdrehter Fantasy: Cage spielt am liebsten ohne Bremse. Seine
+      Figuren sind getrieben oder neben der Spur, und er hält selbst absurde Szenen mit voller Überzeugung
+      durch.'
+    template:
+      name: Actor
+      person: 2963
+
   Leonardo Di Caprio:
-    template: {name: Actor, person: 6193, poster: 116370}
+    summary: 'Vom jungen Romantiker in „Titanic“ zum Getriebenen in Scorseses Filmen: DiCaprio spielt oft Männer,
+      die zu viel wollen. Viele davon sind charmant, bis die Fassade bröckelt.'
+    template:
+      name: Actor
+      person: 6193
+
   Jason Statham:
-    template: {name: Actor, person: 976, poster: 310748}
+    summary: Der Mann fürs Grobe aus britischen Gaunerkomödien und Hollywood-Action. Statham liefert Kampfszenen,
+      die körperlich wirken, und eine trockene Art zu reden, die nie mehr will, als der Moment braucht.
+    template:
+      name: Actor
+      person: 976
+
   Mark Wahlberg:
-    template: {name: Actor, person: 13240, poster: 239138}
+    summary: 'Bodenständige Typen, die sich durchbeißen: Polizisten, Soldaten, Boxer, Gangster. Dazwischen
+      kann Wahlberg überraschend gut Komödie, etwa als bester Freund eines sprechenden Teddybären.'
+    template:
+      name: Actor
+      person: 13240
+
   Liam Neeson:
-    template: {name: Actor, person: 3896, poster: 125692}
+    summary: Der Mentor, der Vater, der Mann mit „besonderen Fähigkeiten“. Neeson kam vom ernsten Drama, etwa
+      „Schindlers Liste“, und wurde später zum Actionstar, ohne den ernsten Ton aufzugeben.
+    template:
+      name: Actor
+      person: 3896
+
   Keanu Reeves:
-    template: {name: Actor, person: 6384, poster: 436483}
+    summary: 'Wortkarge Figuren, die mehr tun als sagen: Neo, John Wick, Ted aus „Bill & Ted“. Reeves hat eine
+      ruhige, zurückhaltende Art, die Actionrollen eine ungewöhnliche Sanftheit gibt.'
+    template:
+      name: Actor
+      person: 6384
+
   Tom Cruise:
-    template: {name: Actor, person: 500, poster: 150195}
+    summary: 'Der Actionstar, der seine Stunts selbst macht. Cruise rennt, klettert und fliegt durch „Mission:
+      Impossible“ und „Top Gun“ und spielt Figuren, die auch in aussichtsloser Lage Tempo halten.'
+    template:
+      name: Actor
+      person: 500
+
   Matt Damon:
-    template: {name: Actor, person: 1892, poster: 47461}
+    summary: 'Der normale Typ in außergewöhnlicher Lage: Mathegenie aus Boston, Agent ohne Gedächtnis, gestrandeter
+      Astronaut. Damon spielt sie ohne Pose, mit Verstand und einem Sinn für Alltagshumor.'
+    template:
+      name: Actor
+      person: 1892
+
   Adam Sandler:
-    template: {name: Actor, person: 19292, poster: 53382}    
+    summary: 'Komödien um Männer, die laut, kindisch und im Kern gutmütig sind. Sandler kann auch anders: In
+      „Uncut Gems“ spielt er einen nervösen, gehetzten Mann, dem man kaum folgen mag und nicht wegsehen kann.'
+    template:
+      name: Actor
+      person: 19292
+
   Tom Hanks:
-    template: {name: Actor, person: 31, poster: 47480}    
+    summary: 'Der Jedermann des amerikanischen Kinos: Väter, Soldaten, Anwälte, Piloten, Gestrandete. Hanks
+      spielt Anstand und Zweifel so glaubwürdig, dass auch ungewöhnliche Geschichten nah am Menschen bleiben.'
+    template:
+      name: Actor
+      person: 31
+
   Jim Carrey:
-    template: {name: Actor, person: 206, poster: 464665}        
+    summary: Ein Gesicht wie aus Gummi und eine Komik, die körperlich ist und gern über die Stränge schlägt.
+      Carrey wechselt vom Slapstick in „Die Maske“ zu ernsten Rollen wie in „Die Truman Show“.
+    template:
+      name: Actor
+      person: 206
+
   Anne Hathaway:
-    template: {name: Actor, person: 1813, poster: 464632}     
+    summary: 'Von der Teenie-Komödie zu Musical, Science-Fiction und Drama: Anne Hathaway wechselt die Genres,
+      ohne sich auf einen Typ festlegen zu lassen. Oft spielt sie Frauen, die unterschätzt werden und es merken.'
+    template:
+      name: Actor
+      person: 1813
+
   Ryan Reynolds:
-    template: {name: Actor, person: 10859, poster: 125984}     
+    summary: 'Schnelle Sprüche und ein Schuss Selbstironie: Reynolds hat daraus eine Spielweise gemacht, am
+      deutlichsten als „Deadpool“. Daneben spielt er Romantik, Thriller und Komödie, meist mit einem Augenzwinkern.'
+    template:
+      name: Actor
+      person: 10859
+
   Robin Williams:
-    template: {name: Actor, person: 2157, poster: 116364}     
+    summary: 'Improvisation mit Tempo: Williams konnte in einer Szene ein Dutzend Stimmen durchspielen, vom
+      Flaschengeist in „Aladdin“ bis zum Lehrer im „Club der toten Dichter“. Genauso gut waren seine leisen,
+      verletzlichen Rollen.'
+    template:
+      name: Actor
+      person: 2157
+
   Ryan Gosling:
-    template: {name: Actor, person: 30614, poster: 136161}        
+    summary: 'Wortkarge Männer mit Innenleben: Stuntfahrer, Replikant, Jazzpianist. Gosling spielt zurückhaltend
+      und mit Blicken statt Worten, überrascht aber auch als Komiker, etwa als Ken in „Barbie“.'
+    template:
+      name: Actor
+      person: 30614
+
   Jeff Goldblum:
-    template: {name: Actor, person: 4785, poster: 125817}           
+    summary: Ein unverwechselbarer Rhythmus aus Pausen, Stottern und trockenem Staunen. Goldblum spielt Wissenschaftler,
+      Exzentriker und Schlitzohren, im Blockbuster wie im Autorenfilm, immer ein wenig neben dem Takt.
+    template:
+      name: Actor
+      person: 4785
+
   Arnold Schwarzenegger:
-    template: {name: Actor, person: 1100, poster: 47415}     
+    summary: 'Muskeln, österreichischer Akzent und trockene Einzeiler: Mit „Terminator“ und „Predator“ wurde
+      Schwarzenegger zum Gesicht des Actionkinos der Achtziger. Mit Selbstironie spielte er auch Komödien.'
+    template:
+      name: Actor
+      person: 1100
+
   Clint Eastwood:
-    template: {name: Actor, person: 190, poster: 447160}      
+    summary: Vom schweigsamen Revolverhelden der Italowestern zum Einzelgänger in eigenen Regiearbeiten wie
+      „Gran Torino“. Eastwood kommt mit wenig Mimik aus, ein Blick und eine knappe Zeile tragen die Szene.
+    template:
+      name: Actor
+      person: 190
+
   Ben Stiller:
-    template: {name: Actor, person: 7399, poster: 150150}      
+    summary: Neurotische, überforderte Männer in Komödien, in denen alles schiefgeht, was schiefgehen kann.
+      Stiller spielt Peinlichkeit sehr genau, meist als Reaktion auf eine Welt, die um ihn herum verrücktspielt.
+    template:
+      name: Actor
+      person: 7399
+
   Owen Wilson:
-    template: {name: Actor, person: 887, poster: 125611}              
+    summary: Entspannter Surfer-Tonfall und ein Lächeln, das alles leichtnimmt. Wilson spielt Sonnyboys und
+      Träumer, oft in Wes Andersons Filmen, und lieh in „Cars“ Lightning McQueen seine Stimme.
+    template:
+      name: Actor
+      person: 887
+
   Matthew McConaughey:
-    template: {name: Actor, person: 10297, poster: 252246}    
+    summary: Texanischer Charme, erst in Romanzen, dann in kantigen, riskanten Rollen. In „Dallas Buyers Club“
+      und „Interstellar“ spielt McConaughey Männer, die gegen Widerstand und Zeit ankämpfen, mit gedehnter,
+      ruhiger Stimme.
+    template:
+      name: Actor
+      person: 10297
+
   Jake Gyllenhaal:
-    template: {name: Actor, person: 131, poster: 252237}
+    summary: 'Ein Faible für unruhige Figuren: der Videoreporter in „Nightcrawler“, der Ermittler in „Prisoners“,
+      der Teenager in „Donnie Darko“. Gyllenhaal verändert Körper und Blick für jede Rolle.'
+    template:
+      name: Actor
+      person: 131
+
+  Robert De Niro:
+    summary: 'Der Method Actor des New Hollywood: Boxer, Taxifahrer, Mafiosi mit gefährlicher Spannung unter
+      der Oberfläche. Später kamen Komödien dazu, in denen er sein strenges Image mit Humor nimmt.'
+    template:
+      name: Actor
+      person: 380
+
+  Al Pacino:
+    summary: 'Vom stillen Mafiosohn zum heiseren Brüller: Pacino spielt Männer, die sich in Macht, Ehrgeiz
+      oder Zorn verlieren. Seine Szenen sind oft Monologe, die langsam anschwellen und dann losbrechen.'
+    template:
+      name: Actor
+      person: 1158
+
+  Jack Nicholson:
+    summary: 'Ein Grinsen mit Gefahr darin: Nicholson spielt Rebellen, Zyniker und Männer, bei denen die Vernunft
+      nachlässt. Er kann schleichend bedrohlich sein wie in „Shining“ oder komisch, und bleibt dabei lässig.'
+    template:
+      name: Actor
+      person: 514
+
+  Anthony Hopkins:
+    summary: 'Präzision und Stille: Hopkins spielt Gelehrte, Könige, Butler und einen Serienmörder mit derselben
+      genauen Sprache. Wenig Bewegung, eine kontrollierte Stimme, und dahinter das, was er nicht zeigt.'
+    template:
+      name: Actor
+      person: 4173
+
+  Joaquin Phoenix:
+    summary: 'Körperlich, unberechenbar, oft verletzlich: Phoenix spielt Außenseiter, einen römischen Kaiser,
+      den Joker und einen Mann, der sich in eine Computerstimme verliebt. Seine Figuren wirken selten ganz
+      bei sich.'
+    template:
+      name: Actor
+      person: 73421
+
+  Christian Bale:
+    summary: Der Brite Bale verwandelt sich für Rollen im Körper und im Akzent, vom Banker in „American Psycho“
+      bis zum Rennfahrer in „Le Mans 66“. Er spielt Besessene und Getriebene, oft mit amerikanischem Akzent.
+    template:
+      name: Actor
+      person: 3894
+
+  Gary Oldman:
+    summary: 'Verwandlungskünstler unter Maske und Perücke: Oldman spielt Polizisten, Terroristen, Churchill
+      und Sirius Black, und man erkennt ihn oft erst im Abspann. Seine Figuren sind erst leise und dann plötzlich
+      laut.'
+    template:
+      name: Actor
+      person: 64
+
+  Willem Dafoe:
+    summary: 'Ein markantes Gesicht, das zwischen Güte und Bedrohung kippt: der Green Goblin, Jesus in „Die
+      letzte Versuchung Christi“, ein Leuchtturmwärter. Dafoe spielt im Blockbuster wie im Arthouse mit gleicher
+      Hingabe.'
+    template:
+      name: Actor
+      person: 5293
+
+  Philip Seymour Hoffman:
+    summary: Hoffman spielte Außenseiter, Intriganten, Mentoren und Schriftsteller und fand in jeder Rolle
+      die Unsicherheit darunter. Am stärksten war er in kleinen Gesten und in Figuren, die sich selbst im Weg
+      stehen.
+    template:
+      name: Actor
+      person: 1233
+
+  Cate Blanchett:
+    summary: 'Ob Elfenkönigin, Elisabeth I., Bob-Dylan-Version oder Dirigentin: Blanchett tritt mit Haltung
+      und Stimme auf. Sie wechselt zwischen Hochkultur und Blockbuster, ohne dass sich die Rollen ähneln.'
+    template:
+      name: Actor
+      person: 112
+
+  Michelle Yeoh:
+    summary: Michelle Yeoh kommt vom Hongkong-Actionkino, wo sie ihre Stunts selbst drehte. Später folgten
+      Bond, Wuxia, Hollywood-Komödie und Multiversum-Chaos, mit einer Ruhe, die selbst Kampfszenen würdevoll
+      wirken lässt.
+    template:
+      name: Actor
+      person: 1620
+
+  Brad Pitt:
+    summary: 'Ein Leading Man, der gern die schrägen Rollen sucht: Tyler Durden, Aldo Raine, Cliff Booth. Pitt
+      spielt Chaoten, Kämpfer und Ermittler und nimmt sich dabei selbst nicht zu ernst.'
+    template:
+      name: Actor
+      person: 287
+
+  Charlize Theron:
+    summary: 'Aus Südafrika nach Hollywood, mit viel körperlichem Einsatz: Theron spielt Kriegerinnen, Agentinnen
+      und Frauen am Rand, am deutlichsten als Furiosa in „Mad Max: Fury Road“. Härte und Verletzlichkeit liegen
+      bei ihr nah beieinander.'
+    template:
+      name: Actor
+      person: 6885
+
+  Natalie Portman:
+    summary: 'Kluge, kontrollierte Frauen, die an ihrer Disziplin zu zerbrechen drohen: die Ballerina in „Black
+      Swan“, Jackie Kennedy, Padmé in „Star Wars“. Portman fiel schon als Jugendliche in „Léon“ auf.'
+    template:
+      name: Actor
+      person: 524
+
+  Emma Stone:
+    summary: 'Schnell, witzig und mit großen Gefühlen: Stone wechselt von High-School-Komödie und Zombie-Spaß
+      zu Musical und zu den absurden Filmen von Yorgos Lanthimos. Komisches Timing trifft bei ihr oft auf echte
+      Verletzlichkeit.'
+    template:
+      name: Actor
+      person: 54693
+
+  Julianne Moore:
+    summary: Julianne Moore spielt Frauen, die nach außen funktionieren und innen langsam zerbrechen, vom Vorstadt-Melodram
+      bis zur Science-Fiction. Sie spielt ohne Eitelkeit und lässt kleine Brüche in Stimme und Blick sprechen.
+    template:
+      name: Actor
+      person: 1231
+
+  Amy Adams:
+    summary: 'Wärme und Neugier: Adams spielt Märchenprinzessinnen, Reporterinnen, eine Sprachwissenschaftlerin
+      und eine Nonne. Auch im Comicfilm bringt sie eine glaubwürdige Menschlichkeit mit, ohne die Figur zu
+      überzeichnen.'
+    template:
+      name: Actor
+      person: 9273
+
+  Michael Caine:
+    summary: 'Cockney-Ton und ruhiger Witz: Caine spielt Agenten, Diebe, Butler und Mentoren, vom Swinging
+      London bis zu den Filmen von Christopher Nolan. Er sagt selten viel, aber immer genau.'
+    template:
+      name: Actor
+      person: 3895
+
+  Harrison Ford:
+    summary: 'Der Held, der eher improvisiert als plant: Han Solo, Indiana Jones, Rick Deckard. Ford spielt
+      Abenteurer mit schiefem Lächeln und lässt Erschöpfung und Verletzlichkeit auch im Actionfilm zu.'
+    template:
+      name: Actor
+      person: 3
+
+  Sean Connery:
+    summary: Der erste Bond im Kino, danach Mentor, Mönch, Spion, König. Connery spielte mit körperlicher Präsenz
+      und schottischem Akzent, den er nie ablegte, und gab Autoritätsfiguren eine trockene Wärme.
+    template:
+      name: Actor
+      person: 738
+
+  Christoph Waltz:
+    summary: 'Höfliche Bedrohung in mehreren Sprachen: Waltz spielt Gentlemen mit gefährlichem Unterton, Kopfgeldjäger
+      und Schurken, mit präziser Sprache und viel Zeit für jeden Satz. Mit Tarantino wurde er international
+      bekannt.'
+    template:
+      name: Actor
+      person: 27319
+
+  Javier Bardem:
+    summary: 'Der Spanier spielt Männer mit Abgründen: den Killer in „No Country for Old Men“, den Schurken
+      in „Skyfall“, den Dichter Reinaldo Arenas. Bardem arbeitet mit Körper und Blick, auch wenn er kaum etwas
+      sagt.'
+    template:
+      name: Actor
+      person: 3810

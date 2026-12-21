@@ -1,0 +1,6 @@
+# Release checklist
+
+1. Use a fresh checkout with no personal runtime or generated logs. Run the [offline checks](docs/troubleshooting.md#offline-validation) and `python3 scripts/build_starter.py`. Inspect the ZIP contents, extract to a fresh directory, and check both YAML files against the checkout. Run the setup commands up to the credential step. The starter requires no artwork files.
+2. Check local links and filenames on a case-sensitive filesystem. Review metadata, earlier revisions, existing external paths, third-party notices and the [social preview](docs/gallery/social-preview.png). The starter ZIP is separate from auto-generated archives of the entire repository. Resolve redistribution rights for the full tree before publication.
+3. Before publishing, verify the upstream branch, existing tags and open changes. Keep the existing repository history and published asset paths. Review the changelog and only link to companion projects after their public URLs work. Require green validation on the exact candidate.
+4. After approval, date the changelog, tag the verified revision and attach the starter ZIP with SHA-256 checksums. Download and recheck the published files. Do not upload a runtime directory.
