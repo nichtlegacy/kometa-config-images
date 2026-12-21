@@ -6,6 +6,7 @@
 <br>
 Try two collections in one movie library or explore the full set of rules, posters and overlays.
 
+[![Validation](https://github.com/nichtlegacy/kometa-config-images/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/nichtlegacy/kometa-config-images/actions/workflows/validate.yml)
 [![Kometa v2.5.5](https://img.shields.io/badge/Kometa-v2.5.5-345e75)](docs/installation.md)
 [![296 collection definitions](https://img.shields.io/badge/Definitions-296-476854)](docs/collections.md)
 [![114 posters](https://img.shields.io/badge/Posters-114-d79517)](docs/gallery/README.md)
@@ -97,7 +98,7 @@ For Revenge Movies, I picked the lone figure from Oldboy. The doorway draws the 
 
 For actors, directors and writers, I use the same head position and title treatment across the shelf. PosterOrbit exports each result to a folder such as `Christopher Nolan/poster.jpg`. Kometa reads the asset when the collection name and asset settings match.
 
-[See the poster workflow](docs/tools.md#posterorbit) · [Place a collection poster](docs/configuration.md#collection-posters)
+[Get PosterOrbit](https://github.com/nichtlegacy/posterorbit) · [See the poster workflow](docs/tools.md#posterorbit) · [Place a collection poster](docs/configuration.md#collection-posters)
 
 ## Overlays
 
@@ -117,7 +118,7 @@ The starter uses Plex and [TMDb list 8730414](https://www.themoviedb.org/list/87
 
 To combine two movie lists, I use **Kometa Lists** separately. If Friday's picks are `11, 12, 13` and Sunday's are `13, 11, 14`, a two-vote minimum keeps **11 and 13** on the first export. Kometa reads the result as a local `text_file`. You can try this without publishing a TMDb list.
 
-[Build Shared Picks from two files](docs/tools.md#kometa-lists) · [Compare list sources](docs/collections.md#list-sources)
+[Get Kometa Lists](https://github.com/nichtlegacy/kometa-lists) · [Build Shared Picks from two files](docs/tools.md#kometa-lists) · [Compare list sources](docs/collections.md#list-sources)
 
 ## Tools and workflow
 

@@ -1,6 +1,6 @@
 # Changelog
 
-## 2.0.0 (unreleased)
+## 2.0.0 (2026-12-21)
 
 - Start with one test library and two collections, or select modules for movies, shows, anime and documentaries. The examples target Kometa 2.5.5 and keep personal ratings intact.
 - Use Plex, TMDb, IMDb, MDBList and local episode orders without a Trakt account. Collection summaries are in German.

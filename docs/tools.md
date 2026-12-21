@@ -18,7 +18,7 @@ These scripts and design templates are separate from this pack. Use clean origin
 
 ## PosterOrbit
 
-PosterOrbit is a separate Python CLI and agent skill tested on macOS and Linux. Native Windows verification is pending. This configuration pack works on its own. The [two comparisons](../README.md#posterorbit) show examples from a Plex library.
+[PosterOrbit](https://github.com/nichtlegacy/posterorbit) is a separate Python CLI and agent skill tested on macOS and Linux. Native Windows verification is pending. This configuration pack works on its own. The [two comparisons](../README.md#posterorbit) show examples from a Plex library.
 
 1. For Revenge Movies, I compared Kill Bill, Oldboy and The Revenant at shelf size. The second image keeps the silhouette readable above the title.
 2. For people, start with a transparent portrait. Use `posterorbit people config/actors.yml config/directors.yml --photos cutouts --out staging --only "Christopher Nolan"` to check a single name. Remove the filter for the full batch. Supply your own authorized images.
@@ -38,7 +38,7 @@ An item can belong to a collection even when its row is hidden from Home. Check 
 
 ## Kometa Lists
 
-**Kometa Lists** is an optional movie list tool. The [Kometa Skill Library](https://github.com/nichtlegacy/kometa-skill) helps me compare sources. For two local lists, I use the following workflow with the CLI installed in its own environment.
+[Kometa Lists](https://github.com/nichtlegacy/kometa-lists) is an optional movie list tool. The [Kometa Skill Library](https://github.com/nichtlegacy/kometa-skill) helps me compare sources. For two local lists, I use the following workflow with the CLI installed in its own environment.
 
 In a fresh private directory, create the two inputs and a rule that requires both votes.
 
