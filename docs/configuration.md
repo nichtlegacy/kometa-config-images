@@ -40,6 +40,8 @@ Uncomment these lines inside the existing `settings` block in the full example.
   prioritize_assets: true
 ```
 
+Kometa 2.5.5 defaults to `prioritize_assets: false`. Setting it to `true` gives matching local artwork priority over a poster URL. Use library settings to limit the scope.
+
 Add `-v "$ASSETS:/assets:ro"` before the image name in the Docker command. Open the collection after the next run to confirm the artwork. For a PNG source, use `poster.png`. Renaming a PNG to JPG does not convert it.
 
 If two libraries need different posters for the same title, give each library a separate asset directory under its own `settings`. Keep your original images outside any folder an artwork automation can overwrite.

@@ -48,11 +48,18 @@ echo '{"count": 3, "ids": [11, 12, 13]}' > config/friday.json
 echo '{"count": 3, "ids": [13, 11, 14]}' > config/sunday.json
 echo '{"mode":"merge","min_lists":2,"sources":[{"file":"friday.json"},{"file":"sunday.json"}]}' > config/picks.json
 kometa-lists validate config/picks.json
+kometa-lists export config/picks.json -o exports/demo-picks.txt
+cat exports/demo-picks.txt
+```
+
+The first export contains `tmdb:11` and `tmdb:13` on separate lines, in that order. Merge retains earlier picks on later runs. For a changing ranking, use mirror mode with ordering enabled instead.
+
+Before connecting a library, replace the example IDs and update the counts in both input files. Export to a **new** file so the demo picks cannot carry over. Reserve this file for the real collection.
+
+```bash
 kometa-lists export config/picks.json -o exports/picks.txt
 cat exports/picks.txt
 ```
-
-The first export contains `tmdb:11` and `tmdb:13` on separate lines, in that order. Merge retains earlier picks on later runs. Use a fresh output file for a different collection. For a changing ranking, use mirror mode with ordering enabled instead. Replace the sample movie IDs before connecting a library.
 
 Mount the export **directory** with `-v "$PWD/exports:/lists:ro"` before the Docker image name. The exporter replaces its file atomically and creates it with owner-only permissions. Give Kometa the same numeric user ID and check its access. Put the following in a separate `shared-picks.yml` in your private Kometa runtime.
 

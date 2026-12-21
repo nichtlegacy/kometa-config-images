@@ -124,7 +124,7 @@ def check_gallery():
     originals = {p for p in (ROOT / "posters").rglob("*") if p.is_file()}
     linked = set()
     for page in ("collections", "universes", "persons"):
-        text = (pages / f"{page}.md").read_text()
+        text = (pages / f"{page}.md").read_text(encoding="utf-8")
         for href, src in re.findall(r'<a href="([^"]+)"><img src="([^"]+)"', text):
             original = (pages / unquote(href)).resolve()
             thumbnail = pages / unquote(src)
@@ -157,7 +157,7 @@ def main():
     require(short["collection_filtering"] == "user" and rules["unplayed"] is True
             and rules["duration.lte"] == 90, "invalid watch-state or runtime filter")
     for path in (CONFIG / "lists").glob("*.txt"):
-        ids = path.read_text().splitlines()
+        ids = path.read_text(encoding="utf-8").splitlines()
         require(ids and len(ids) == len(set(ids)) and
                 all(re.fullmatch(r"tvdb_episode:\d+_\d+_\d+", item) for item in ids),
                 f"{path.name}: invalid or duplicate episode IDs")

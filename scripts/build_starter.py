@@ -1,4 +1,4 @@
-"""Build only the two-collection starter from an unmodified example checkout."""
+"""Package the two-collection starter after validating the examples."""
 
 import subprocess
 import sys

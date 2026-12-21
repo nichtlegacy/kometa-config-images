@@ -17,4 +17,6 @@ jobs:
       - name: Validate files and build the starter offline
         run: |
           python scripts/build_starter.py
-          python -m zipfile -t dist/kometa-config-images-2.0.0-starter.zip
+          unzip -q dist/kometa-config-images-2.0.0-starter.zip -d "$RUNNER_TEMP/starter"
+          cmp config/config.example.yml "$RUNNER_TEMP/starter/config/config.example.yml"
+          cmp config/collections/movies/starter.yml "$RUNNER_TEMP/starter/config/collections/movies/starter.yml"
