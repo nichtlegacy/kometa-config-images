@@ -33,7 +33,7 @@ The [full catalog](docs/collections.md) covers **296 named definitions and seven
 [TV shows](#tv-show-lists) · [Episode order](#chronological-tv-orders) · [Anime](#anime) · [Studios](#studios-and-originals) · [Holidays](#holidays)<br>
 [Decades](#decades) · [Charts](#charts) · [Awards](#oscars) · [Formats](#resolution) · [Posters](#posters) · [Tools](#tools-and-workflow)
 
-Click an individual cover for the full-size artwork. Expand the lists below the shelves for the exact collection names. The Plex screenshots date from April 2025. The links point to the current rules.
+Expand a shelf to see the collections grouped by theme. Click a poster for the full-size artwork. Titles without a matching cover appear alongside the posters. The Plex screenshots date from April 2025. The links point to the current rules.
 
 ### Movie lists
 
@@ -58,37 +58,114 @@ Click an individual cover for the full-size artwork. Expand the lists below the 
 **Sunday Movies** shuffles easygoing picks, **Lost in Your 20s** follows people figuring out what comes next, and **Visually Insane** puts color, composition and editing first.
 
 <details>
-<summary><b>Explore all 75 movie lists by theme</b></summary>
+<summary><b>Explore 75 movie lists by theme · 50 posters</b></summary>
 
-**Twists, mysteries and altered realities**<br>
-Mindfuck Movies · Movies with a Twist · Mystery Movies · Time Travel Movies · Time Loop Movies · Conspiracy Movies · One Actor Movies
-
-**Crime and deception**<br>
-Heist Movies · Con Artist Movies · Mafia Movies · Gangster Movies · Serial Killers Movies · Hacker Movies · Spy Movies · Prison & Escape Movies · Revenge Movies
-
-**Action and adventure**<br>
-One Man Army Movies · Fight Movies · Car Movies · War Movies · Historical Epic Movies · Western Movies · Pirate Movies · Samurai & Ninja Movies · Treasure Hunt Movies · Survival Movies
-
-**Horror and disasters**<br>
-Horror Movies · Zombie Movies · Found Footage Movies · Slasher Horrors Movies · Slasher Movies 1990s-2000s · Disaster Movies · Apocalyptic & Post-Apocalyptic Movies
-
-**Other worlds**<br>
-Sci-Fi Movies · Space Movies · Alien & First Contact Movies · Dystopian Movies · Fantasy Movies · Superhero Movies
-
-**Growing up and looking back**<br>
-Coming-of-Age Movies · Teenie Movies · Nostalgia Movies · Y2K Vibes · Lost in Your 20s · Friendship & Bromance Movies · Girly Classics
-
-**Comedy and comfort**<br>
-Romantic Comedy Movies · Parody Movies · Dark Comedy Movies · Stoner Movies · Stoner Movies Top · Sunday Movies · Family Movies · Pet Movies · Disney Channel Original Movies
-
-**Adaptations and real lives**<br>
-Based on Video Games Movies · Based on Comics Movies · Based on Books Movies · Based on True Events Movies · Biopic Movies · Entrepreneurship Movies · Sport Movies
-
-**Animation, music and filmmaking**<br>
-Animated Movies · Anime Movies · Music Movies · Dance Movies · Movies About Movies · Visually Insane
-
-**Ratings, box office and lists to work through**<br>
-95%+ Rated Movies · 100% Rated Movies · Top 50 Grossing Films of All-Time · Top Grossing Films Annually · Movies You Must See Before You Die · Cult Classics · Letterboxd Top 500
+<table>
+<tr><th colspan="4" align="left">Twists, mysteries and altered realities  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Mindfuck-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Mindfuck-Movies.jpg" width="170" alt="The Mindfuck Movies poster."></a><br><b>Mindfuck Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Movies-with-a-Twist.jpg"><img src="docs/gallery/thumbs/Collections/Movies-with-a-Twist.jpg" width="170" alt="The Movies with a Twist poster."></a><br><b>Movies with a Twist</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Mystery-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Mystery-Movies.jpg" width="170" alt="The Mystery Movies poster."></a><br><b>Mystery Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Time-Travel.jpg"><img src="docs/gallery/thumbs/Collections/Time-Travel.jpg" width="170" alt="The Time Travel Movies poster."></a><br><b>Time Travel Movies</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Time-Loop-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Time-Loop-Movies.jpg" width="170" alt="The Time Loop Movies poster."></a><br><b>Time Loop Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/One-Actor-Movies.jpg"><img src="docs/gallery/thumbs/Collections/One-Actor-Movies.jpg" width="170" alt="The One Actor Movies poster."></a><br><b>One Actor Movies</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Conspiracy Movies</td>
+</tr>
+<tr><th colspan="4" align="left">Crime and deception  ·  9</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Heist-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Heist-Movies.jpg" width="170" alt="The Heist Movies poster."></a><br><b>Heist Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Mafia-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Mafia-Movies.jpg" width="170" alt="The Mafia Movies poster."></a><br><b>Mafia Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Gangster-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Gangster-Movies.jpg" width="170" alt="The Gangster Movies poster."></a><br><b>Gangster Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Serial-Killer-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Serial-Killer-Movies.jpg" width="170" alt="The Serial Killers Movies poster."></a><br><b>Serial Killers Movies</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Hacker-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Hacker-Movies.jpg" width="170" alt="The Hacker Movies poster."></a><br><b>Hacker Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Spy-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Spy-Movies.jpg" width="170" alt="The Spy Movies poster."></a><br><b>Spy Movies</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Con Artist Movies<br><br>Prison &amp; Escape Movies<br><br>Revenge Movies</td>
+</tr>
+<tr><th colspan="4" align="left">Action and adventure  ·  10</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/One-Man-Army.jpg"><img src="docs/gallery/thumbs/Collections/One-Man-Army.jpg" width="170" alt="The One Man Army Movies poster."></a><br><b>One Man Army Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Fight-Movies.png"><img src="docs/gallery/thumbs/Collections/Fight-Movies.jpg" width="170" alt="The Fight Movies poster."></a><br><b>Fight Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Car-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Car-Movies.jpg" width="170" alt="The Car Movies poster."></a><br><b>Car Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/War-Movies.jpg"><img src="docs/gallery/thumbs/Collections/War-Movies.jpg" width="170" alt="The War Movies poster."></a><br><b>War Movies</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Historical-Epics.jpg"><img src="docs/gallery/thumbs/Collections/Historical-Epics.jpg" width="170" alt="The Historical Epic Movies poster."></a><br><b>Historical Epic Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Western-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Western-Movies.jpg" width="170" alt="The Western Movies poster."></a><br><b>Western Movies</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Pirate Movies<br><br>Samurai &amp; Ninja Movies<br><br>Treasure Hunt Movies<br><br>Survival Movies</td>
+</tr>
+<tr><th colspan="4" align="left">Horror and disasters  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Horror-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Horror-Movies.jpg" width="170" alt="The Horror Movies poster."></a><br><b>Horror Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Zombie-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Zombie-Movies.jpg" width="170" alt="The Zombie Movies poster."></a><br><b>Zombie Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Found-Footage.jpg"><img src="docs/gallery/thumbs/Collections/Found-Footage.jpg" width="170" alt="The Found Footage Movies poster."></a><br><b>Found Footage Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Slasher-Horror-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Slasher-Horror-Movies.jpg" width="170" alt="The Slasher Horrors Movies poster."></a><br><b>Slasher Horrors Movies</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Slasher-Movies-1990s-2000s.jpg"><img src="docs/gallery/thumbs/Collections/Slasher-Movies-1990s-2000s.jpg" width="170" alt="The Slasher Movies 1990s-2000s poster."></a><br><b>Slasher Movies 1990s-2000s</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Disaster-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Disaster-Movies.jpg" width="170" alt="The Disaster Movies poster."></a><br><b>Disaster Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Apocalyptic_%20Post-Apocalyptic-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Apocalyptic_%20Post-Apocalyptic-Movies.jpg" width="170" alt="The Apocalyptic &amp; Post-Apocalyptic Movies poster."></a><br><b>Apocalyptic &amp; Post-Apocalyptic Movies</b></td>
+<td align="left"><b>List sources</b><br><br>Zombie Movies combines IMDb and TMDb lists. Disaster Movies pairs MDBList with TMDb.</td>
+</tr>
+<tr><th colspan="4" align="left">Other worlds  ·  6</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Fantasy-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Fantasy-Movies.jpg" width="170" alt="The Fantasy Movies poster."></a><br><b>Fantasy Movies</b></td>
+<td colspan="3"><b>Also in this theme</b><br><br>Sci-Fi Movies<br>Space Movies<br>Alien &amp; First Contact Movies<br>Dystopian Movies<br>Superhero Movies</td>
+</tr>
+<tr><th colspan="4" align="left">Growing up and looking back  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Coming-of-Age.jpg"><img src="docs/gallery/thumbs/Collections/Coming-of-Age.jpg" width="170" alt="The Coming-of-Age Movies poster."></a><br><b>Coming-of-Age Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Nostalgia-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Nostalgia-Movies.jpg" width="170" alt="The Nostalgia Movies poster."></a><br><b>Nostalgia Movies</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Teenie Movies<br>Y2K Vibes<br>Lost in Your 20s<br>Friendship &amp; Bromance Movies<br>Girly Classics</td>
+</tr>
+<tr><th colspan="4" align="left">Comedy and comfort  ·  9</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Romantic-Comedy.jpg"><img src="docs/gallery/thumbs/Collections/Romantic-Comedy.jpg" width="170" alt="The Romantic Comedy Movies poster."></a><br><b>Romantic Comedy Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Parody-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Parody-Movies.jpg" width="170" alt="The Parody Movies poster."></a><br><b>Parody Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Dark-Comedy.jpg"><img src="docs/gallery/thumbs/Collections/Dark-Comedy.jpg" width="170" alt="The Dark Comedy Movies poster."></a><br><b>Dark Comedy Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Stoner.jpg"><img src="docs/gallery/thumbs/Collections/Stoner.jpg" width="170" alt="The Stoner Movies poster."></a><br><b>Stoner Movies</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Stoner-Favorites.jpg"><img src="docs/gallery/thumbs/Collections/Stoner-Favorites.jpg" width="170" alt="The Stoner Movies Top poster."></a><br><b>Stoner Movies Top</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Family-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Family-Movies.jpg" width="170" alt="The Family Movies poster."></a><br><b>Family Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Pet-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Pet-Movies.jpg" width="170" alt="The Pet Movies poster."></a><br><b>Pet Movies</b></td>
+<td><b>Also included</b><br><br>Sunday Movies<br><br>Disney Channel Original Movies</td>
+</tr>
+<tr><th colspan="4" align="left">Adaptations and real lives  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Based-on-Video-Games.jpg"><img src="docs/gallery/thumbs/Collections/Based-on-Video-Games.jpg" width="170" alt="The Based on Video Games Movies poster."></a><br><b>Based on Video Games Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Based-on-Comics.jpg"><img src="docs/gallery/thumbs/Collections/Based-on-Comics.jpg" width="170" alt="The Based on Comics Movies poster."></a><br><b>Based on Comics Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Based-on-Books.jpg"><img src="docs/gallery/thumbs/Collections/Based-on-Books.jpg" width="170" alt="The Based on Books Movies poster."></a><br><b>Based on Books Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/True-Story.jpg"><img src="docs/gallery/thumbs/Collections/True-Story.jpg" width="170" alt="The Based on True Events Movies poster."></a><br><b>Based on True Events Movies</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Biopic-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Biopic-Movies.jpg" width="170" alt="The Biopic Movies poster."></a><br><b>Biopic Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Entrepreneurship.jpg"><img src="docs/gallery/thumbs/Collections/Entrepreneurship.jpg" width="170" alt="The Entrepreneurship Movies poster."></a><br><b>Entrepreneurship Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Sports-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Sports-Movies.jpg" width="170" alt="The Sport Movies poster."></a><br><b>Sport Movies</b></td>
+<td align="left"><b>List sources</b><br><br>Biopic Movies combines three IMDb lists. Based on True Events Movies uses a single TMDb list.</td>
+</tr>
+<tr><th colspan="4" align="left">Animation, music and filmmaking  ·  6</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Animation-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Animation-Movies.jpg" width="170" alt="The Animated Movies poster."></a><br><b>Animated Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Anime-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Anime-Movies.jpg" width="170" alt="The Anime Movies poster."></a><br><b>Anime Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Music-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Music-Movies.jpg" width="170" alt="The Music Movies poster."></a><br><b>Music Movies</b></td>
+<td><b>Also included</b><br><br>Dance Movies<br><br>Movies About Movies<br><br>Visually Insane</td>
+</tr>
+<tr><th colspan="4" align="left">Ratings, box office and lists to work through  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/95%25%2B%20Rated%20Movies.jpg"><img src="docs/gallery/thumbs/Collections/95%25%2B%20Rated%20Movies.jpg" width="170" alt="The 95%+ Rated Movies poster."></a><br><b>95%+ Rated Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/100%25%20Rated%20Movies.jpg"><img src="docs/gallery/thumbs/Collections/100%25%20Rated%20Movies.jpg" width="170" alt="The 100% Rated Movies poster."></a><br><b>100% Rated Movies</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Top-Grossing-All-Time.jpg"><img src="docs/gallery/thumbs/Collections/Top-Grossing-All-Time.jpg" width="170" alt="The Top 50 Grossing Films of All-Time poster."></a><br><b>Top 50 Grossing Films of All-Time</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Top-Grossing-Annually.jpg"><img src="docs/gallery/thumbs/Collections/Top-Grossing-Annually.jpg" width="170" alt="The Top Grossing Films Annually poster."></a><br><b>Top Grossing Films Annually</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/Must-See-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Must-See-Movies.jpg" width="170" alt="The Movies You Must See Before You Die poster."></a><br><b>Movies You Must See Before You Die</b></td>
+<td colspan="3"><b>Also in this theme</b><br><br>Cult Classics<br><br>Letterboxd Top 500</td>
+</tr>
+</table>
 
 </details>
 
@@ -117,42 +194,140 @@ I keep films and shows in their own libraries. **Star Wars Universe** uses the s
 The [shared template](config/templates/universe.yml) requires at least two matches. It also lets me give a franchise its own title, German summary and viewing order. The Marvel TV selections even split **Marvel Television** and **Marvel Studios** into separate collections.
 
 <details>
-<summary><b>Browse all 72 movie universes</b></summary>
+<summary><b>Browse 72 movie universes · 51 posters</b></summary>
 
-**Comics and superheroes**<br>
-Batman · Superman · DC Extended Universe · Marvel Cinematic Universe · In Association With Marvel · Spider-Verse · X-Men Universe
-
-**Space and science fiction**<br>
-Star Wars Universe · Star Trek · Dune Universe · Avatar Universe · Alien / Predator · The Matrix · Terminator · Planet of the Apes · Zurück in die Zukunft · Men in Black · Mad Max · The Hunger Games
-
-**Spies and action heroes**<br>
-James Bond · Mission Impossible · Jason Bourne · John Wick · Fast & Furious · Rocky / Creed · Stirb Langsam · Rambo
-
-**Adventure and fantasy**<br>
-Middle Earth · Wizarding World · The Chronicles of Narnia · Indiana Jones · Pirates of the Caribbean · Die Mumie & The Scorpion King · Jurassic Park · Godzilla & MonsterVerse · Transformers
-
-**Horror**<br>
-Halloween · Scream · Saw · Conjuring Universe · Final Destination · Chucky Universe · Freddy & Jason Universe · Hellraiser · Texas Chainsaw Massacre · Wrong Turn · Paranormal Activity · Insidious Universe · The Purge · Resident Evil · George A. Romero's Dead · Universal Monsters · The Walking Dead Universe · Evil Bong · Tremors
-
-**Animation and family films**<br>
-Pokémon Universe · Wallace & Gromit · The Muppets · In einem Land vor unserer Zeit · One Piece · Detektiv Conan · Asterix & Obelix · Shrek & Der gestiefelte Kater · Ich – Einfach unverbesserlich & Minions
-
-**Comedy**<br>
-Jackass · Cheech & Chong · Jay & Silent Bob · Three Flavours Cornetto Trilogy · Scary Movie · Ghostbusters · American Pie · South Park
+<table>
+<tr><th colspan="4" align="left">Comics and superheroes  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Batman.jpg"><img src="docs/gallery/thumbs/Universe/Batman.jpg" width="170" alt="The Batman poster."></a><br><b>Batman</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Superman.jpg"><img src="docs/gallery/thumbs/Universe/Superman.jpg" width="170" alt="The Superman poster."></a><br><b>Superman</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/DCEU.jpg"><img src="docs/gallery/thumbs/Universe/DCEU.jpg" width="170" alt="The DC Extended Universe poster."></a><br><b>DC Extended Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/MCU.jpg"><img src="docs/gallery/thumbs/Universe/MCU.jpg" width="170" alt="The Marvel Cinematic Universe poster."></a><br><b>Marvel Cinematic Universe</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Marvel%20In%20Association.jpg"><img src="docs/gallery/thumbs/Universe/Marvel%20In%20Association.jpg" width="170" alt="The In Association With Marvel poster."></a><br><b>In Association With Marvel</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/SpiderMan.jpg"><img src="docs/gallery/thumbs/Universe/SpiderMan.jpg" width="170" alt="The Spider-Verse poster."></a><br><b>Spider-Verse</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/XMen.jpg"><img src="docs/gallery/thumbs/Universe/XMen.jpg" width="170" alt="The X-Men Universe poster."></a><br><b>X-Men Universe</b></td>
+<td align="left"><b>How I sort these</b><br><br>Batman and Spider-Verse both follow release order.</td>
+</tr>
+<tr><th colspan="4" align="left">Space and science fiction  ·  12</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/StarWars.jpg"><img src="docs/gallery/thumbs/Universe/StarWars.jpg" width="170" alt="The Star Wars Universe poster."></a><br><b>Star Wars Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/StarTrek.jpg"><img src="docs/gallery/thumbs/Universe/StarTrek.jpg" width="170" alt="The Star Trek poster."></a><br><b>Star Trek</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/AVP.jpg"><img src="docs/gallery/thumbs/Universe/AVP.jpg" width="170" alt="The Alien / Predator poster."></a><br><b>Alien / Predator</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/The_Matrix.jpg"><img src="docs/gallery/thumbs/Universe/The_Matrix.jpg" width="170" alt="The The Matrix poster."></a><br><b>The Matrix</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Terminator.jpg"><img src="docs/gallery/thumbs/Universe/Terminator.jpg" width="170" alt="The Terminator poster."></a><br><b>Terminator</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Planet-of-the-Apes.jpg"><img src="docs/gallery/thumbs/Universe/Planet-of-the-Apes.jpg" width="170" alt="The Planet of the Apes poster."></a><br><b>Planet of the Apes</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Back_to_the_Future.jpg"><img src="docs/gallery/thumbs/Universe/Back_to_the_Future.jpg" width="170" alt="The Zurück in die Zukunft poster."></a><br><b>Zurück in die Zukunft</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Men_in_black.jpg"><img src="docs/gallery/thumbs/Universe/Men_in_black.jpg" width="170" alt="The Men in Black poster."></a><br><b>Men in Black</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Mad_Max.jpg"><img src="docs/gallery/thumbs/Universe/Mad_Max.jpg" width="170" alt="The Mad Max poster."></a><br><b>Mad Max</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/The_Hunger_Games.jpg"><img src="docs/gallery/thumbs/Universe/The_Hunger_Games.jpg" width="170" alt="The The Hunger Games poster."></a><br><b>The Hunger Games</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Dune Universe<br><br>Avatar Universe</td>
+</tr>
+<tr><th colspan="4" align="left">Spies and action heroes  ·  8</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/James%20Bond.jpg"><img src="docs/gallery/thumbs/Universe/James%20Bond.jpg" width="170" alt="The James Bond poster."></a><br><b>James Bond</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/MissionImpossible.jpg"><img src="docs/gallery/thumbs/Universe/MissionImpossible.jpg" width="170" alt="The Mission Impossible poster."></a><br><b>Mission Impossible</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Jason_Bourne.jpg"><img src="docs/gallery/thumbs/Universe/Jason_Bourne.jpg" width="170" alt="The Jason Bourne poster."></a><br><b>Jason Bourne</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/John_Wick.jpg"><img src="docs/gallery/thumbs/Universe/John_Wick.jpg" width="170" alt="The John Wick poster."></a><br><b>John Wick</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/FastFurious.jpg"><img src="docs/gallery/thumbs/Universe/FastFurious.jpg" width="170" alt="The Fast &amp; Furious poster."></a><br><b>Fast &amp; Furious</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/RockyCreed.jpg"><img src="docs/gallery/thumbs/Universe/RockyCreed.jpg" width="170" alt="The Rocky / Creed poster."></a><br><b>Rocky / Creed</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Stirb_Langsam.jpg"><img src="docs/gallery/thumbs/Universe/Stirb_Langsam.jpg" width="170" alt="The Stirb Langsam poster."></a><br><b>Stirb Langsam</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Rambo.jpg"><img src="docs/gallery/thumbs/Universe/Rambo.jpg" width="170" alt="The Rambo poster."></a><br><b>Rambo</b></td>
+</tr>
+<tr><th colspan="4" align="left">Adventure and fantasy  ·  9</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/MiddleEarth.jpg"><img src="docs/gallery/thumbs/Universe/MiddleEarth.jpg" width="170" alt="The Middle Earth poster."></a><br><b>Middle Earth</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/WizardingWorld.jpg"><img src="docs/gallery/thumbs/Universe/WizardingWorld.jpg" width="170" alt="The Wizarding World poster."></a><br><b>Wizarding World</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Indiana-Jones.jpg"><img src="docs/gallery/thumbs/Universe/Indiana-Jones.jpg" width="170" alt="The Indiana Jones poster."></a><br><b>Indiana Jones</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Pirates-of-the-Caribbean.jpg"><img src="docs/gallery/thumbs/Universe/Pirates-of-the-Caribbean.jpg" width="170" alt="The Pirates of the Caribbean poster."></a><br><b>Pirates of the Caribbean</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Jurassic_Park.jpg"><img src="docs/gallery/thumbs/Universe/Jurassic_Park.jpg" width="170" alt="The Jurassic Park poster."></a><br><b>Jurassic Park</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Monsterverse.jpg"><img src="docs/gallery/thumbs/Universe/Monsterverse.jpg" width="170" alt="The Godzilla &amp; MonsterVerse poster."></a><br><b>Godzilla &amp; MonsterVerse</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Transformers.jpg"><img src="docs/gallery/thumbs/Universe/Transformers.jpg" width="170" alt="The Transformers poster."></a><br><b>Transformers</b></td>
+<td><b>Also included</b><br><br>The Chronicles of Narnia<br><br>Die Mumie &amp; The Scorpion King</td>
+</tr>
+<tr><th colspan="4" align="left">Horror  ·  19</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Halloween.jpg"><img src="docs/gallery/thumbs/Universe/Halloween.jpg" width="170" alt="The Halloween poster."></a><br><b>Halloween</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Scream.jpg"><img src="docs/gallery/thumbs/Universe/Scream.jpg" width="170" alt="The Scream poster."></a><br><b>Scream</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Saw.jpg"><img src="docs/gallery/thumbs/Universe/Saw.jpg" width="170" alt="The Saw poster."></a><br><b>Saw</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/The_Conjuring_Universe.jpg"><img src="docs/gallery/thumbs/Universe/The_Conjuring_Universe.jpg" width="170" alt="The Conjuring Universe poster."></a><br><b>Conjuring Universe</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Final_Destination.jpg"><img src="docs/gallery/thumbs/Universe/Final_Destination.jpg" width="170" alt="The Final Destination poster."></a><br><b>Final Destination</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Chucky_Universe.jpg"><img src="docs/gallery/thumbs/Universe/Chucky_Universe.jpg" width="170" alt="The Chucky Universe poster."></a><br><b>Chucky Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Freddy-Jason.jpg"><img src="docs/gallery/thumbs/Universe/Freddy-Jason.jpg" width="170" alt="The Freddy &amp; Jason Universe poster."></a><br><b>Freddy &amp; Jason Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/The_Texas_Chainsaw_Massacre.jpg"><img src="docs/gallery/thumbs/Universe/The_Texas_Chainsaw_Massacre.jpg" width="170" alt="The Texas Chainsaw Massacre poster."></a><br><b>Texas Chainsaw Massacre</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Wrong_Turn.jpg"><img src="docs/gallery/thumbs/Universe/Wrong_Turn.jpg" width="170" alt="The Wrong Turn poster."></a><br><b>Wrong Turn</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/The-Purge.jpg"><img src="docs/gallery/thumbs/Universe/The-Purge.jpg" width="170" alt="The The Purge poster."></a><br><b>The Purge</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/ResidentEvil.jpg"><img src="docs/gallery/thumbs/Universe/ResidentEvil.jpg" width="170" alt="The Resident Evil poster."></a><br><b>Resident Evil</b></td>
+<td><b>More horror</b><br><br>Hellraiser<br><br>Paranormal Activity<br><br>Insidious Universe</td>
+</tr>
+<tr>
+<td colspan="2">George A. Romero's Dead<br>Universal Monsters<br>The Walking Dead Universe</td>
+<td colspan="2">Evil Bong<br>Tremors</td>
+</tr>
+<tr><th colspan="4" align="left">Animation and family films  ·  9</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Pokemon.jpg"><img src="docs/gallery/thumbs/Universe/Pokemon.jpg" width="170" alt="The Pokémon Universe poster."></a><br><b>Pokémon Universe</b></td>
+<td colspan="3"><b>Also in this theme</b><br><br>Wallace &amp; Gromit<br>The Muppets<br>In einem Land vor unserer Zeit<br>One Piece<br>Detektiv Conan<br>Asterix &amp; Obelix<br>Shrek &amp; Der gestiefelte Kater<br>Ich – Einfach unverbesserlich &amp; Minions</td>
+</tr>
+<tr><th colspan="4" align="left">Comedy  ·  8</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Jackass.jpg"><img src="docs/gallery/thumbs/Universe/Jackass.jpg" width="170" alt="The Jackass poster."></a><br><b>Jackass</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Cheech-Chong.jpg"><img src="docs/gallery/thumbs/Universe/Cheech-Chong.jpg" width="170" alt="The Cheech &amp; Chong poster."></a><br><b>Cheech &amp; Chong</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Jay-Silent-Bob.jpg"><img src="docs/gallery/thumbs/Universe/Jay-Silent-Bob.jpg" width="170" alt="The Jay &amp; Silent Bob poster."></a><br><b>Jay &amp; Silent Bob</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Cornetto-Trilogy.jpg"><img src="docs/gallery/thumbs/Universe/Cornetto-Trilogy.jpg" width="170" alt="The Three Flavours Cornetto Trilogy poster."></a><br><b>Three Flavours Cornetto Trilogy</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Scary%20Movie.jpg"><img src="docs/gallery/thumbs/Universe/Scary%20Movie.jpg" width="170" alt="The Scary Movie poster."></a><br><b>Scary Movie</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Ghostbusters.jpg"><img src="docs/gallery/thumbs/Universe/Ghostbusters.jpg" width="170" alt="The Ghostbusters poster."></a><br><b>Ghostbusters</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/American_Pie.jpg"><img src="docs/gallery/thumbs/Universe/American_Pie.jpg" width="170" alt="The American Pie poster."></a><br><b>American Pie</b></td>
+<td><b>Also included</b><br><br>South Park</td>
+</tr>
+</table>
 
 </details>
 
 <details>
-<summary><b>Browse all 21 TV universes</b></summary>
+<summary><b>Browse 21 TV universes · 10 posters</b></summary>
 
-**Marvel and DC**<br>
-DC Extended Universe · Marvel Cinematic Universe · Arrowverse · Marvel Animated Universe · DC Animated Universe · Marvel Cinematic Universe - Marvel Television · Marvel Cinematic Universe - Marvel Studios
-
-**Fantasy, science fiction and action**<br>
-Middle Earth · Star Trek · Star Wars Universe · MonsterVerse · Planet of the Apes · John Wick · The Walking Dead Universe · Dexter Universe · Game of Thrones Universe
-
-**Comedy and animation**<br>
-Pokémon Universe · Jackass · Nickelodeon Sitcom Universe · The Big Bang Theory Universe · SpongeBob Universe
+<table>
+<tr><th colspan="4" align="left">Marvel and DC  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/DCEU.jpg"><img src="docs/gallery/thumbs/Universe/DCEU.jpg" width="170" alt="The DC Extended Universe poster."></a><br><b>DC Extended Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/MCU.jpg"><img src="docs/gallery/thumbs/Universe/MCU.jpg" width="170" alt="The Marvel Cinematic Universe poster."></a><br><b>Marvel Cinematic Universe</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Arrowverse<br>Marvel Animated Universe<br>DC Animated Universe<br>Marvel Cinematic Universe - Marvel Television<br>Marvel Cinematic Universe - Marvel Studios</td>
+</tr>
+<tr><th colspan="4" align="left">Fantasy, science fiction and action  ·  9</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/MiddleEarth.jpg"><img src="docs/gallery/thumbs/Universe/MiddleEarth.jpg" width="170" alt="The Middle Earth poster."></a><br><b>Middle Earth</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/StarTrek.jpg"><img src="docs/gallery/thumbs/Universe/StarTrek.jpg" width="170" alt="The Star Trek poster."></a><br><b>Star Trek</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/StarWars.jpg"><img src="docs/gallery/thumbs/Universe/StarWars.jpg" width="170" alt="The Star Wars Universe poster."></a><br><b>Star Wars Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Monsterverse.jpg"><img src="docs/gallery/thumbs/Universe/Monsterverse.jpg" width="170" alt="The MonsterVerse poster."></a><br><b>MonsterVerse</b></td>
+</tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Planet-of-the-Apes.jpg"><img src="docs/gallery/thumbs/Universe/Planet-of-the-Apes.jpg" width="170" alt="The Planet of the Apes poster."></a><br><b>Planet of the Apes</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/John_Wick.jpg"><img src="docs/gallery/thumbs/Universe/John_Wick.jpg" width="170" alt="The John Wick poster."></a><br><b>John Wick</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>The Walking Dead Universe<br><br>Dexter Universe<br><br>Game of Thrones Universe</td>
+</tr>
+<tr><th colspan="4" align="left">Comedy and animation  ·  5</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Pokemon.jpg"><img src="docs/gallery/thumbs/Universe/Pokemon.jpg" width="170" alt="The Pokémon Universe poster."></a><br><b>Pokémon Universe</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Jackass.jpg"><img src="docs/gallery/thumbs/Universe/Jackass.jpg" width="170" alt="The Jackass poster."></a><br><b>Jackass</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Nickelodeon Sitcom Universe<br><br>The Big Bang Theory Universe<br><br>SpongeBob Universe</td>
+</tr>
+</table>
 
 </details>
 
@@ -167,7 +342,58 @@ Pokémon Universe · Jackass · Nickelodeon Sitcom Universe · The Big Bang Theo
 <details>
 <summary><b>See all 47 actors</b></summary>
 
-Adam Sandler · Al Pacino · Amy Adams · Anne Hathaway · Anthony Hopkins · Arnold Schwarzenegger · Ben Stiller · Brad Pitt · Cate Blanchett · Charlize Theron · Christian Bale · Christoph Waltz · Clint Eastwood · Denzel Washington · Emma Stone · Gary Oldman · Harrison Ford · Jack Nicholson · Jake Gyllenhaal · Jason Statham · Javier Bardem · Jeff Goldblum · Jim Carrey · Joaquin Phoenix · Julianne Moore · Keanu Reeves · Leonardo Di Caprio · Liam Neeson · Mark Wahlberg · Matt Damon · Matthew McConaughey · Michael Caine · Michelle Yeoh · Morgan Freeman · Natalie Portman · Nicolas Cage · Owen Wilson · Philip Seymour Hoffman · Robert De Niro · Robin Williams · Ryan Gosling · Ryan Reynolds · Samuel L. Jackson · Sean Connery · Tom Cruise · Tom Hanks · Willem Dafoe
+<table>
+<tr><th colspan="4" align="left">Actors by first name</th></tr>
+<tr>
+<td valign="top" width="25%">Adam Sandler<br>
+Al Pacino<br>
+Amy Adams<br>
+Anne Hathaway<br>
+Anthony Hopkins<br>
+Arnold Schwarzenegger<br>
+Ben Stiller<br>
+Brad Pitt<br>
+Cate Blanchett<br>
+Charlize Theron<br>
+Christian Bale<br>
+Christoph Waltz</td>
+<td valign="top" width="25%">Clint Eastwood<br>
+Denzel Washington<br>
+Emma Stone<br>
+Gary Oldman<br>
+Harrison Ford<br>
+Jack Nicholson<br>
+Jake Gyllenhaal<br>
+Jason Statham<br>
+Javier Bardem<br>
+Jeff Goldblum<br>
+Jim Carrey<br>
+Joaquin Phoenix</td>
+<td valign="top" width="25%">Julianne Moore<br>
+Keanu Reeves<br>
+Leonardo Di Caprio<br>
+Liam Neeson<br>
+Mark Wahlberg<br>
+Matt Damon<br>
+Matthew McConaughey<br>
+Michael Caine<br>
+Michelle Yeoh<br>
+Morgan Freeman<br>
+Natalie Portman<br>
+Nicolas Cage</td>
+<td valign="top" width="25%">Owen Wilson<br>
+Philip Seymour Hoffman<br>
+Robert De Niro<br>
+Robin Williams<br>
+Ryan Gosling<br>
+Ryan Reynolds<br>
+Samuel L. Jackson<br>
+Sean Connery<br>
+Tom Cruise<br>
+Tom Hanks<br>
+Willem Dafoe</td>
+</tr>
+</table>
 
 </details>
 
@@ -182,11 +408,42 @@ Adam Sandler · Al Pacino · Amy Adams · Anne Hathaway · Anthony Hopkins · Ar
 <details>
 <summary><b>Browse 27 directors and one writer</b></summary>
 
-**Directors**<br>
-John Carpenter · Wes Craven · Christopher Nolan · Quentin Tarantino · Steven Spielberg · Michael Bay · Martin Scorsese · Peter Jackson · Stanley Kubrick · Ridley Scott · David Fincher · Denis Villeneuve · Makoto Shinkai · Alfred Hitchcock · Akira Kurosawa · Francis Ford Coppola · David Lynch · George Lucas · James Cameron · Guillermo del Toro · Paul Thomas Anderson · George Miller · Bong Joon-ho · Hayao Miyazaki · Wes Anderson · Park Chan-wook · Tim Burton
-
-**Writer**<br>
-Stephen King
+<table>
+<tr><th colspan="3" align="left">Directors by first name</th></tr>
+<tr>
+<td valign="top" width="33%">Akira Kurosawa<br>
+Alfred Hitchcock<br>
+Bong Joon-ho<br>
+Christopher Nolan<br>
+David Fincher<br>
+David Lynch<br>
+Denis Villeneuve<br>
+Francis Ford Coppola<br>
+George Lucas</td>
+<td valign="top" width="33%">George Miller<br>
+Guillermo del Toro<br>
+Hayao Miyazaki<br>
+James Cameron<br>
+John Carpenter<br>
+Makoto Shinkai<br>
+Martin Scorsese<br>
+Michael Bay<br>
+Park Chan-wook</td>
+<td valign="top" width="33%">Paul Thomas Anderson<br>
+Peter Jackson<br>
+Quentin Tarantino<br>
+Ridley Scott<br>
+Stanley Kubrick<br>
+Steven Spielberg<br>
+Tim Burton<br>
+Wes Anderson<br>
+Wes Craven</td>
+</tr>
+<tr><th colspan="3" align="left">Writer</th></tr>
+<tr>
+<td colspan="3" valign="top" width="33%">Stephen King</td>
+</tr>
+</table>
 
 </details>
 
@@ -224,17 +481,47 @@ I browse entire series through **All Time Favorite Sitcoms**, **All Time Favorit
 <details>
 <summary><b>Explore all 28 show and episode lists</b></summary>
 
-**Shows**<br>
-All Time Favorite Sitcoms · All Time Favorite Nickelodeon Shows · Nostalgia Shows · Based on Video Games Shows · Based on Comics Shows · Based on Books Shows · Based on True Events Shows
+<table>
+<tr><th colspan="4" align="left">Shows  ·  7</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/All-Time-Favorite-Sitcoms.jpg"><img src="docs/gallery/thumbs/Collections/All-Time-Favorite-Sitcoms.jpg" width="170" alt="The All Time Favorite Sitcoms poster."></a><br><b>All Time Favorite Sitcoms</b></td>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Collections/All-Time-Favorite-Nick.jpg"><img src="docs/gallery/thumbs/Collections/All-Time-Favorite-Nick.jpg" width="170" alt="The All Time Favorite Nickelodeon Shows poster."></a><br><b>All Time Favorite Nickelodeon Shows</b></td>
+<td colspan="2"><b>Also in this theme</b><br><br>Nostalgia Shows<br>Based on Video Games Shows<br>Based on Comics Shows<br>Based on Books Shows<br>Based on True Events Shows</td>
+</tr>
+</table>
 
-**Episode selections**<br>
-Star Wars The Clone Wars Chronological Order · Halloween TV Episodes · Christmas TV Episodes · Weed TV Episodes
-
-**Sitcoms and drama**<br>
-The Middle Top 50 · Malcolm mittendrin Top 50 · Dr. House Top 50 · The Office (US) Top 50 · How I Met Your Mother Top 75 · Two and a Half Men Top 50 · Black Mirror Top 15 · iCarly Top 30 · The Big Bang Theory Top 50
-
-**Animation**<br>
-SpongeBob SquarePants Top 100 · Love, Death & Robots Top 10 · Simpsons Top 250 (S05+) · Family Guy Top 250 (S03-S23) · Phineas and Ferb Top 25 · South Park Top 50 · Rick and Morty Top 25 · Futurama Top 50
+<table>
+<tr><th colspan="2" align="left">Episode selections</th></tr>
+<tr>
+<td valign="top" width="50%">Star Wars The Clone Wars Chronological Order<br>
+Halloween TV Episodes</td>
+<td valign="top" width="50%">Christmas TV Episodes<br>
+Weed TV Episodes</td>
+</tr>
+<tr><th colspan="2" align="left">Sitcoms and drama</th></tr>
+<tr>
+<td valign="top" width="50%">The Middle Top 50<br>
+Malcolm mittendrin Top 50<br>
+Dr. House Top 50<br>
+The Office (US) Top 50<br>
+How I Met Your Mother Top 75</td>
+<td valign="top" width="50%">Two and a Half Men Top 50<br>
+Black Mirror Top 15<br>
+iCarly Top 30<br>
+The Big Bang Theory Top 50</td>
+</tr>
+<tr><th colspan="2" align="left">Animation</th></tr>
+<tr>
+<td valign="top" width="50%">SpongeBob SquarePants Top 100<br>
+Love, Death &amp; Robots Top 10<br>
+Simpsons Top 250 (S05+)<br>
+Family Guy Top 250 (S03-S23)</td>
+<td valign="top" width="50%">Phineas and Ferb Top 25<br>
+South Park Top 50<br>
+Rick and Morty Top 25<br>
+Futurama Top 50</td>
+</tr>
+</table>
 
 </details>
 
@@ -243,17 +530,54 @@ SpongeBob SquarePants Top 100 · Love, Death & Robots Top 10 · Simpsons Top 250
 <details>
 <summary><b>See the TV charts, decades, genres and networks</b></summary>
 
-**Charts**<br>
-Trending Shows · Best New Shows · TMDb Popular Shows · TMDb Top Rated Shows · TMDb Airing Today
+<table>
+<tr><th colspan="5" align="left">Networks</th></tr>
+<tr>
+<td align="center" width="20%"><img src="overlays/images/network/ABC.png" height="32" alt="The ABC logo."><br>ABC</td>
+<td align="center" width="20%"><img src="overlays/images/network/CBS.png" height="32" alt="The CBS logo."><br>CBS</td>
+<td align="center" width="20%"><img src="overlays/images/network/FOX.png" height="32" alt="The FOX logo."><br>FOX</td>
+<td align="center" width="20%"><img src="overlays/images/network/HBO.png" height="32" alt="The HBO logo."><br>HBO</td>
+<td align="center" width="20%"><img src="overlays/images/network/NBC.png" height="32" alt="The NBC logo."><br>NBC</td>
+</tr>
+<tr>
+<td align="center" width="20%"><img src="overlays/images/network/The%20CW.png" height="32" alt="The The CW logo."><br>The CW</td>
+<td align="center" width="20%"><img src="overlays/images/network/Nickelodeon.png" height="32" alt="The Nickelodeon logo."><br>Nickelodeon</td>
+<td align="center" width="20%"><img src="overlays/images/network/TV%20Tokyo.png" height="32" alt="The TV Tokyo logo."><br>TV Tokyo</td>
+<td align="center" width="20%"><img src="overlays/images/network/BBC%20One.png" height="32" alt="The BBC One logo."><br>BBC One</td>
+<td align="center" width="20%"><img src="overlays/images/network/FX.png" height="32" alt="The FX logo."><br>FX</td>
+</tr>
+</table>
 
-**Decades**<br>
-Decade - 1990s · Decade - 2000s · Decade - 2010s · Decade - 2020s
-
-**Genres**<br>
-Drama · Komödie · Animation · Krimi · Action · Mystery · Adventure · Familie · Science Fiction · Anime
-
-**Networks**<br>
-ABC · CBS · FOX · HBO · NBC · The CW · Nickelodeon · TV Tokyo · BBC One · FX
+<table>
+<tr><th colspan="2" align="left">Charts</th></tr>
+<tr>
+<td valign="top" width="50%">Trending Shows<br>
+Best New Shows<br>
+TMDb Popular Shows</td>
+<td valign="top" width="50%">TMDb Top Rated Shows<br>
+TMDb Airing Today</td>
+</tr>
+<tr><th colspan="2" align="left">Decades</th></tr>
+<tr>
+<td valign="top" width="50%">Decade - 1990s<br>
+Decade - 2000s</td>
+<td valign="top" width="50%">Decade - 2010s<br>
+Decade - 2020s</td>
+</tr>
+<tr><th colspan="2" align="left">Genres</th></tr>
+<tr>
+<td valign="top" width="50%">Drama<br>
+Komödie<br>
+Animation<br>
+Krimi<br>
+Action</td>
+<td valign="top" width="50%">Mystery<br>
+Adventure<br>
+Familie<br>
+Science Fiction<br>
+Anime</td>
+</tr>
+</table>
 
 </details>
 
@@ -295,23 +619,87 @@ I keep **Anime Movies** with the films. The separate [Anime show library](config
 <details>
 <summary><b>Explore all 58 anime collections</b></summary>
 
-**Charts and new releases**<br>
-Top 100 Anime · Top Rated Anime · Trending Anime · Current Season Anime · New Episodes This Week
+<table>
+<tr><th colspan="3" align="left">Charts and new releases</th></tr>
+<tr>
+<td valign="top" width="33%">Top 100 Anime<br>
+Top Rated Anime</td>
+<td valign="top" width="33%">Trending Anime<br>
+Current Season Anime</td>
+<td valign="top" width="33%">New Episodes This Week</td>
+</tr>
+<tr><th colspan="3" align="left">Genres</th></tr>
+<tr>
+<td valign="top" width="33%">Genre - Action<br>
+Genre - Adventure<br>
+Genre - Comedy<br>
+Genre - Drama</td>
+<td valign="top" width="33%">Genre - Fantasy<br>
+Genre - Sci-Fi<br>
+Genre - Mystery<br>
+Genre - Supernatural</td>
+<td valign="top" width="33%">Genre - Horror<br>
+Genre - Thriller<br>
+Genre - Music</td>
+</tr>
+<tr><th colspan="3" align="left">Themes and length</th></tr>
+<tr>
+<td valign="top" width="33%">Isekai<br>
+Mecha<br>
+Slice of Life</td>
+<td valign="top" width="33%">Iyashikei<br>
+Psychological<br>
+Sports Anime</td>
+<td valign="top" width="33%">Romance Anime<br>
+Harem<br>
+Short &amp; Bingeable</td>
+</tr>
+<tr><th colspan="3" align="left">Studios</th></tr>
+<tr>
+<td valign="top" width="33%">Studio - Madhouse<br>
+Studio - Kyoto Animation<br>
+Studio - ufotable<br>
+Studio - BONES</td>
+<td valign="top" width="33%">Studio - Production I.G<br>
+Studio - Sunrise<br>
+Studio - Trigger<br>
+Studio - CloverWorks</td>
+<td valign="top" width="33%">Studio - A-1 Pictures<br>
+Studio - Toei Animation<br>
+Studio - WIT Studio<br>
+Studio - MAPPA</td>
+</tr>
+<tr><th colspan="3" align="left">Eras</th></tr>
+<tr>
+<td valign="top" width="33%">Anime Classics (before 2000)<br>
+Anime of the 2000s</td>
+<td colspan="2" valign="top" width="33%">Anime of the 2010s<br>
+Anime of the 2020s</td>
+</tr>
+</table>
 
-**Genres**<br>
-Genre - Action · Genre - Adventure · Genre - Comedy · Genre - Drama · Genre - Fantasy · Genre - Sci-Fi · Genre - Mystery · Genre - Supernatural · Genre - Horror · Genre - Thriller · Genre - Music
-
-**Themes and length**<br>
-Isekai · Mecha · Slice of Life · Iyashikei · Psychological · Sports Anime · Romance Anime · Harem · Short & Bingeable
-
-**Studios**<br>
-Studio - Madhouse · Studio - Kyoto Animation · Studio - ufotable · Studio - BONES · Studio - Production I.G · Studio - Sunrise · Studio - Trigger · Studio - CloverWorks · Studio - A-1 Pictures · Studio - Toei Animation · Studio - WIT Studio · Studio - MAPPA
-
-**Eras**<br>
-Anime Classics (before 2000) · Anime of the 2000s · Anime of the 2010s · Anime of the 2020s
-
-**Franchises**<br>
-Gundam Universe · Dragon Ball Universe · Naruto Universe · Fate Universe · Fullmetal Alchemist Universe · Hunter x Hunter Universe · Steins;Gate Universe · Ghost in the Shell Universe · Legend of the Galactic Heroes Universe · Saiki K. Universe · Spice and Wolf Universe · Horimiya Universe · Tatami Galaxy Universe · BanG Dream! Universe · Pokémon Universe · Yu-Gi-Oh! Universe · Beyblade Universe
+<table>
+<tr><th colspan="3" align="left">Franchises</th></tr>
+<tr>
+<td width="25%" align="center" valign="top"><a href="posters/nichtlegacy/Universe/Pokemon.jpg"><img src="docs/gallery/thumbs/Universe/Pokemon.jpg" width="170" alt="The Pokémon Universe poster."></a><br><b>Pokémon Universe</b></td>
+<td valign="top" width="37%">Gundam Universe<br>
+Dragon Ball Universe<br>
+Naruto Universe<br>
+Fate Universe<br>
+Fullmetal Alchemist Universe<br>
+Hunter x Hunter Universe<br>
+Steins;Gate Universe<br>
+Ghost in the Shell Universe</td>
+<td valign="top" width="37%">Legend of the Galactic Heroes Universe<br>
+Saiki K. Universe<br>
+Spice and Wolf Universe<br>
+Horimiya Universe<br>
+Tatami Galaxy Universe<br>
+BanG Dream! Universe<br>
+Yu-Gi-Oh! Universe<br>
+Beyblade Universe</td>
+</tr>
+</table>
 
 </details>
 
@@ -326,14 +714,36 @@ The [16 studio and streaming collections](config/movies-studios.yml) cover **A24
 <details>
 <summary><b>Browse all 16 studio and streaming collections</b></summary>
 
-**Streaming**<br>
-Disney+ Originals · AppleTV+ Originals · Amazon Originals
+<table>
+<tr><th colspan="3" align="left">Streaming</th></tr>
+<tr>
+<td align="center" width="33%"><img src="overlays/images/network/Disney%2B.png" height="32" alt="The Disney+ logo."><br>Disney+ Originals</td>
+<td align="center" width="33%"><img src="overlays/images/network/Apple%20TV%2B.png" height="32" alt="The Apple TV+ logo."><br>AppleTV+ Originals</td>
+<td align="center" width="33%"><img src="overlays/images/network/Prime%20Video.png" height="32" alt="The Prime Video logo."><br>Amazon Originals</td>
+</tr>
+</table>
 
-**Animation and family films**<br>
-Pixar Movies · Walt Disney Pictures Movies · Disney Live-Action Remakes · Dreamworks Movies · Sony Pictures Animation · Studio Ghibli · Illumination Entertainment
-
-**Studios**<br>
-A24 Movies · Paramount Pictures Studios · Universal Pictures · Warner Bros. Pictures · Blumhouse Productions · Legendary Pictures
+<table>
+<tr><th colspan="2" align="left">Animation and family films</th></tr>
+<tr>
+<td valign="top" width="50%">Pixar Movies<br>
+Walt Disney Pictures Movies<br>
+Disney Live-Action Remakes<br>
+Dreamworks Movies</td>
+<td valign="top" width="50%">Sony Pictures Animation<br>
+Studio Ghibli<br>
+Illumination Entertainment</td>
+</tr>
+<tr><th colspan="2" align="left">Studios</th></tr>
+<tr>
+<td valign="top" width="50%">A24 Movies<br>
+Paramount Pictures Studios<br>
+Universal Pictures</td>
+<td valign="top" width="50%">Warner Bros. Pictures<br>
+Blumhouse Productions<br>
+Legendary Pictures</td>
+</tr>
+</table>
 
 </details>
 
@@ -350,9 +760,16 @@ A24 Movies · Paramount Pictures Studios · Universal Pictures · Warner Bros. P
 I keep [five holiday collections](config/movies-holidays.yml) in the library year-round. Agregarr controls when they appear on Home. **Halloween Movies** combines four IMDb lists and an MDBList selection, then filters out a few surprises like *Batman Forever*.
 
 <details>
-<summary><b>See the five holiday collections</b></summary>
+<summary><b>See the five holiday collections and their sources</b></summary>
 
-Halloween Movies · Christmas Movies · Valentine Movies · Independence Movies · Easter Movies
+<table>
+<tr><th>Poster</th><th align="left">Collection</th><th align="left">Sources</th></tr>
+<tr><td><a href="posters/nichtlegacy/Collections/Halloween-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Halloween-Movies.jpg" width="64" alt="The Halloween Movies poster."></a></td><td><b>Halloween Movies</b></td><td>4 IMDb lists and 1 selection from MDBList</td></tr>
+<tr><td><a href="posters/nichtlegacy/Collections/Christmas-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Christmas-Movies.jpg" width="64" alt="The Christmas Movies poster."></a></td><td><b>Christmas Movies</b></td><td>7 IMDb lists and 1 TMDb list</td></tr>
+<tr><td><a href="posters/nichtlegacy/Collections/Valentine-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Valentine-Movies.jpg" width="64" alt="The Valentine Movies poster."></a></td><td><b>Valentine Movies</b></td><td>3 IMDb lists</td></tr>
+<tr><td><a href="posters/nichtlegacy/Collections/Independence-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Independence-Movies.jpg" width="64" alt="The Independence Movies poster."></a></td><td><b>Independence Movies</b></td><td>2 IMDb lists</td></tr>
+<tr><td><a href="posters/nichtlegacy/Collections/Easter-Movies.jpg"><img src="docs/gallery/thumbs/Collections/Easter-Movies.jpg" width="64" alt="The Easter Movies poster."></a></td><td><b>Easter Movies</b></td><td>2 IMDb lists</td></tr>
+</table>
 
 </details>
 
@@ -363,9 +780,18 @@ Halloween Movies · Christmas Movies · Valentine Movies · Independence Movies 
 The [decade lists](config/movies-decades.yml) start in the 1960s and go through the 2020s. I gave **Best of 2000s Comedy** its own spot. The [rolling year search](config/collections/movies/movies-best-year.yml) also builds a separate IMDb selection for the current year and each of the previous two.
 
 <details>
-<summary><b>See all eight decade collections</b></summary>
+<summary><b>See all eight decade collections and their sources</b></summary>
 
-Best of 1960s · Best of 1970s · Best of 1980s · Best of 1990s · Best of 2000s · Best of 2000s Comedy · Best of 2010s · Best of 2020s
+| Collection | Source |
+| --- | --- |
+| Best of 1960s | TMDb list |
+| Best of 1970s | TMDb list |
+| Best of 1980s | TMDb list |
+| Best of 1990s | TMDb list |
+| Best of 2000s | TMDb list |
+| Best of 2000s Comedy | TMDb list |
+| Best of 2010s | TMDb list |
+| Best of 2020s | IMDb search |
 
 </details>
 
@@ -387,7 +813,14 @@ Best of 1960s · Best of 1970s · Best of 1980s · Best of 1990s · Best of 2000
 <details>
 <summary><b>See the five daily and weekly lists</b></summary>
 
-Top 10 Amazon Prime Movies of today in Germany · Top 10 Apple TV Movies of today in Germany · Top 10 Disney Movies of today in Germany · Top 10 Netflix Movies of today in Germany · Top 10 Pirated Movies of The Week
+<table>
+<tr><th>Service</th><th align="left">Collection</th><th>Period</th></tr>
+<tr><td align="center"><img src="overlays/images/network/Prime%20Video.png" height="32" alt="The Prime Video logo."></td><td>Top 10 Amazon Prime Movies of today in Germany</td><td>Daily</td></tr>
+<tr><td align="center"><img src="overlays/images/network/Apple%20TV%2B.png" height="32" alt="The Apple TV+ logo."></td><td>Top 10 Apple TV Movies of today in Germany</td><td>Daily</td></tr>
+<tr><td align="center"><img src="overlays/images/network/Disney%2B.png" height="32" alt="The Disney+ logo."></td><td>Top 10 Disney Movies of today in Germany</td><td>Daily</td></tr>
+<tr><td align="center"><img src="overlays/images/network/Netflix.png" height="32" alt="The Netflix logo."></td><td>Top 10 Netflix Movies of today in Germany</td><td>Daily</td></tr>
+<tr><td align="center">MDBList</td><td>Top 10 Pirated Movies of The Week</td><td>Weekly</td></tr>
+</table>
 
 </details>
 
