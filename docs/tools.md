@@ -18,7 +18,7 @@ These scripts and design templates are separate from this pack. Use clean origin
 
 ## PosterOrbit
 
-[PosterOrbit](https://github.com/nichtlegacy/posterorbit) is a separate Python CLI and agent skill tested on macOS and Linux. Native Windows verification is pending. This configuration pack works on its own. The [two comparisons](../README.md#posterorbit) show examples from a Plex library.
+[PosterOrbit](https://github.com/nichtlegacy/posterorbit) is a separate Python CLI and agent skill tested on macOS, Windows and Linux. This configuration pack works on its own. The [two comparisons](../README.md#posterorbit) show examples from a Plex library.
 
 1. For Revenge Movies, I compared Kill Bill, Oldboy and The Revenant at shelf size. The second image keeps the silhouette readable above the title.
 2. For people, start with a transparent portrait. Use `posterorbit people config/actors.yml config/directors.yml --photos cutouts --out staging --only "Christopher Nolan"` to check a single name. Remove the filter for the full batch. Supply your own authorized images.
